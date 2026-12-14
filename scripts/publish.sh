@@ -39,7 +39,7 @@ if gh release view "$tag" -R "$REPO" >/dev/null 2>&1; then
   echo "Release $tag exists: uploading files into it"
   gh release upload "$tag" "${files[@]}" -R "$REPO" --clobber
 else
-  args=(--title "$name $version" "${pre[@]}" --latest=false)
+  args=(--title "$name $version" ${pre[@]+"${pre[@]}"} --latest=false)
   if [[ -n "$notes" ]]; then args+=(--notes-file "$notes"); else args+=(--notes "Install guide and what's new: $page"); fi
   gh release create "$tag" "${files[@]}" -R "$REPO" "${args[@]}"
 fi
