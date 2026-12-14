@@ -44,6 +44,20 @@ File names the pages expect for the current versions:
 | `monieover-v1.0.0-preview.1` | `Monieover-1.0.0-preview.1.apk` |
 | `satchel-v0.1.0` | `Satchel_0.1.0_universal.dmg`, `Satchel_0.1.0_x64-setup.exe`, `Satchel_0.1.0_amd64.AppImage`, `Satchel_0.1.0_amd64.deb` |
 
+## Promo videos
+
+Each app page opens with a short promo (`assets/video/<app>.mp4`, 1280×720, about 1 MB, plus a `.jpg` poster). They are made with [Remotion](https://www.remotion.dev) in [promo/](promo/), built from the same screenshots the pages use.
+
+```sh
+cd promo
+npm install
+npm run studio            # preview and tweak in the browser
+npm run render            # render all three videos and posters
+npm run render -- satchel # just one
+```
+
+Captions, colors and which screenshots appear are set in `promo/src/apps.ts`; the animation is in `promo/src/Promo.tsx`. Remotion is free for individuals and companies of up to three people.
+
 ## Screenshots
 
 Phone screenshots come from each app's store folder. The Satchel shots are the real Svelte UI rendered in a browser with sample clipboard items on a mock desktop.

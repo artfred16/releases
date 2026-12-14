@@ -196,3 +196,7 @@ details p, details ul { color: var(--muted); margin: 10px 0 0; }
 
 footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--muted); font-size: 0.9rem; }
 footer .wrap { display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between; }
+
+/* Promo video under the hero */
+section.promo { border-top: 0; padding-top: 0; }
+.promo video { width: 100%; aspect-ratio: 16 / 9; display: block; border-radius: var(--radius); box-shadow: var(--shadow); background: #000; }
