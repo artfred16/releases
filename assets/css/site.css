@@ -64,7 +64,7 @@ pre code { background: none; border: 0; padding: 0; color: inherit; }
 .brand { font-weight: 700; text-decoration: none; letter-spacing: -0.01em; display: flex; align-items: center; gap: 10px; }
 .brand .dot { width: 22px; height: 22px; border-radius: 7px; background: conic-gradient(from 200deg, #f2a23e, #1f9d6b, #5b6cff, #f2a23e); }
 .top nav { margin-left: auto; display: flex; gap: 6px; flex-wrap: wrap; }
-.top nav a { text-decoration: none; color: var(--muted); padding: 6px 12px; border-radius: 999px; font-size: 0.95rem; }
+.top nav a { text-decoration: none; color: var(--muted); padding: 6px 14px; border-radius: 999px; font-size: 0.95rem; border: 1px solid var(--line); white-space: nowrap; }
 .top nav a:hover, .top nav a[aria-current='page'] { color: var(--ink); background: var(--tint); }
 
 /* Buttons */
@@ -118,9 +118,6 @@ pre code { background: none; border: 0; padding: 0; color: inherit; }
 @media (max-width: 820px) { .hero { grid-template-columns: 1fr; padding-top: 40px; } }
 .hero > * { min-width: 0; }
 @media (max-width: 640px) {
-  .top .wrap { height: auto; padding-top: 10px; padding-bottom: 10px; flex-wrap: wrap; gap: 8px; }
-  .top nav { margin-left: 0; width: 100%; flex-wrap: nowrap; overflow-x: auto; }
-  .top nav a { white-space: nowrap; font-size: 0.9rem; }
   .gallery figure img { height: 440px; }
   ol.steps > li { padding-left: 60px; }
 }
