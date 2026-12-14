@@ -7,29 +7,36 @@ Download page and release files for my apps:
 | **Whisker Shutter** | Private, on-device photo editor | Android (iOS soon) | [whisker/](whisker/) |
 | **Monieover** | Quick plus/minus money lists that add themselves up | Android | [monieover/](monieover/) |
 | **Satchel** | Clipboard manager with rich previews | macOS, Windows, Linux | [satchel/](satchel/) |
+| **Meowdo** | To-dos and reminders in the browser toolbar | Chrome extension (Edge, Brave) | [meowdo/](meowdo/) |
+| **Catsnip** | Snip, annotate and OCR screenshots | Chrome extension (Edge, Brave) | [catsnip/](catsnip/) |
+| **Tabbyshot** | Screenshots at many viewport sizes in one click | Chrome extension (Edge, Brave) | [tabbyshot/](tabbyshot/) |
 
-The site is served with GitHub Pages at **https://artfred16.github.io/releases/**. Each app page has screenshots, features, a download button and a step-by-step install guide (APK sideloading on Android; Gatekeeper, Accessibility, SmartScreen and Wayland on desktop).
+The site is served with GitHub Pages at **https://artfred16.github.io/releases/**. Each app page has screenshots, features, a download button and a step-by-step install guide (APK sideloading on Android; Gatekeeper, Accessibility, SmartScreen and Wayland on desktop; the Chrome Web Store or Load unpacked for the extensions).
 
 ## How it fits together
 
 - The source code lives in each app's own repo. This repo only holds the site and the built files.
+- The Chrome extensions install from the Chrome Web Store. Their `.zip` packages are also attached here for manual installs.
 - Built files are attached to GitHub Releases in this repo, one release per app version, tagged `<app>-v<version>`, for example `whisker-v1.0.1`.
 - Download buttons link straight to `https://github.com/artfred16/releases/releases/download/<tag>/<file>`.
 
 ```
-index.html              Landing page with the three apps
+index.html              Landing page with all the apps
 whisker/index.html      App pages
 monieover/index.html
 satchel/index.html
+meowdo/index.html       Chrome extensions
+catsnip/index.html
+tabbyshot/index.html
 assets/css/site.css     Shared styles (each page sets its own accent color)
-assets/site.js          OS tabs on the Satchel install guide
+assets/site.js          Tabs on the install guides (OS for Satchel, store or .zip for the extensions)
 assets/img/<app>/       Icons, feature graphics and screenshots
 scripts/publish.sh      Creates a release and uploads build files
 ```
 
 ## Publishing a new version
 
-1. Build the app (EAS for the Android APKs; `npm run tauri build` or the Satchel CI for desktop).
+1. Build the app (EAS for the Android APKs; `npm run tauri build` or the Satchel CI for desktop; `./build.sh` in the extension's repo for the `.zip`).
 2. Upload the files:
    ```sh
    scripts/publish.sh whisker 1.0.2 path/to/Whisker-Shutter-1.0.2.apk
@@ -43,6 +50,11 @@ File names the pages expect for the current versions:
 | `whisker-v1.0.1` | `Whisker-Shutter-1.0.1.apk` |
 | `monieover-v1.0.0-preview.1` | `Monieover-1.0.0-preview.1.apk` |
 | `satchel-v0.1.0` | `Satchel_0.1.0_universal.dmg`, `Satchel_0.1.0_x64-setup.exe`, `Satchel_0.1.0_amd64.AppImage`, `Satchel_0.1.0_amd64.deb` |
+| `meowdo-v1.1.0` | `meowdo-v1.1.0.zip` |
+| `catsnip-v1.1.0` | `catsnip-v1.1.0.zip` |
+| `tabbyshot-v1.2.0` | `tabbyshot-v1.2.0.zip` |
+
+For an extension, also update the Chrome Web Store version on its page. The store itself is updated from the extension's own repo.
 
 ## Promo videos
 
@@ -52,12 +64,16 @@ Each app page opens with a short promo (`assets/video/<app>.mp4`, 1280×720, abo
 cd promo
 npm install
 npm run studio            # preview and tweak in the browser
-npm run render            # render all three videos and posters
+npm run render            # render all the videos and posters
 npm run render -- satchel # just one
 ```
+
+The extension promos (Meowdo, Catsnip, Tabbyshot) render at about 2 MB, so after rendering they were re-encoded to about 1 MB with `ffmpeg -i in.mp4 -c:v libx264 -crf 27 -preset slow -pix_fmt yuv420p -movflags +faststart -an out.mp4`.
 
 Captions, colors and which screenshots appear are set in `promo/src/apps.ts`; the animation is in `promo/src/Promo.tsx`. Remotion is free for individuals and companies of up to three people.
 
 ## Screenshots
 
 Phone screenshots come from each app's store folder. The Satchel shots are the real Svelte UI rendered in a browser with sample clipboard items on a mock desktop.
+
+The extension shots are 1600×1000 with no captions, since the pages and promos add their own. Meowdo and Catsnip are rendered from the mockups in each repo's `promo/` folder with the headline hidden. Tabbyshot's are the raw captures in its `promo-src/` folder, placed on its indigo gradient. Icons are 512px renders of each repo's `icons/icon.svg` in headless Chrome.

@@ -6,19 +6,23 @@
 #   scripts/publish.sh whisker 1.0.1 ~/Downloads/Whisker-Shutter-1.0.1.apk
 #   scripts/publish.sh monieover 1.0.0-preview.1 Monieover-1.0.0-preview.1.apk --prerelease
 #   scripts/publish.sh satchel 0.1.0 Satchel_0.1.0_universal.dmg Satchel_0.1.0_x64-setup.exe ...
+#   scripts/publish.sh meowdo 1.1.0 ~/code/todos/dist/meowdo-v1.1.0.zip --notes notes.md
 #
 # The tag is <app>-v<version>, which is what the download links on the site point to.
 # Running it again for an existing tag uploads the files into that release (--clobber replaces same-named files).
 set -euo pipefail
 
 REPO="artfred16/releases"
-app="${1:?app: whisker | monieover | satchel}"; shift
+app="${1:?app: whisker | monieover | satchel | meowdo | catsnip | tabbyshot}"; shift
 version="${1:?version, e.g. 1.0.1}"; shift
 
 case "$app" in
   whisker)   name="Whisker Shutter" ;;
   monieover) name="Monieover" ;;
   satchel)   name="Satchel" ;;
+  meowdo)    name="Meowdo" ;;
+  catsnip)   name="Catsnip" ;;
+  tabbyshot) name="Tabbyshot" ;;
   *) echo "unknown app: $app" >&2; exit 1 ;;
 esac
 
