@@ -17,7 +17,7 @@ The site is served with GitHub Pages at **https://artfred16.github.io/releases/*
 
 - The source code lives in each app's own repo. This repo only holds the site and the built files.
 - The Chrome extensions install from the Chrome Web Store. Their `.zip` packages are also attached here for manual installs.
-- Built files are attached to GitHub Releases in this repo, one release per app version, tagged `<app>-v<version>`, for example `whisker-v1.0.1`.
+- Built files are attached to GitHub Releases in this repo, one release per app version, tagged `<app>-v<version>`, for example `whisker-v1.0.2`.
 - Download buttons link straight to `https://github.com/artfred16/releases/releases/download/<tag>/<file>`.
 
 ```
@@ -47,7 +47,7 @@ File names the pages expect for the current versions:
 
 | Tag | Files |
 | --- | --- |
-| `whisker-v1.0.1` | `Whisker-Shutter-1.0.1.apk` |
+| `whisker-v1.0.2` | `Whisker-Shutter-1.0.2.apk` |
 | `monieover-v1.0.0-preview.1` | `Monieover-1.0.0-preview.1.apk` |
 | `satchel-v0.1.0` | `Satchel_0.1.0_universal.dmg`, `Satchel_0.1.0_x64-setup.exe`, `Satchel_0.1.0_amd64.AppImage`, `Satchel_0.1.0_amd64.deb` |
 | `meowdo-v1.1.0` | `meowdo-v1.1.0.zip` |
