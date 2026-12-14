@@ -200,3 +200,22 @@ footer .wrap { display: flex; gap: 16px; flex-wrap: wrap; justify-content: space
 /* Promo video under the hero */
 section.promo { border-top: 0; padding-top: 0; }
 .promo video { width: 100%; aspect-ratio: 16 / 9; display: block; border-radius: var(--radius); box-shadow: var(--shadow); background: #000; }
+
+/* Buy Me a Coffee */
+.top nav { display: flex; gap: 8px; }
+.top nav a.coffee { background: #ffdd00; color: #1b1b1f; border-color: #e6c700; font-weight: 600; }
+.top nav a.coffee:hover { background: #ffe433; color: #1b1b1f; }
+.btn.coffee { background: #ffdd00; color: #1b1b1f; border-color: #e6c700; box-shadow: 0 6px 18px rgba(230, 199, 0, 0.35); white-space: nowrap; }
+.coffee-card {
+  display: grid; grid-template-columns: auto 1fr auto; gap: 20px; align-items: center;
+  background: var(--tint); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 28px;
+}
+.coffee-card .cup { width: 56px; height: 56px; border-radius: 14px; background: #ffdd00; display: grid; place-items: center; font-size: 1.7rem; }
+.coffee-card h2 { margin: 0 0 4px; font-size: 1.3rem; }
+.coffee-card p { margin: 0; color: var(--muted); }
+section.support.home { border-top: 0; padding-top: 0; padding-bottom: 64px; }
+@media (max-width: 640px) {
+  .coffee-card { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+  .top nav a.coffee { padding: 6px 10px; }
+}
+section.support.home > .wrap { padding: 0; max-width: none; }
