@@ -3,7 +3,7 @@
 import { execFileSync } from 'node:child_process'
 import { mkdirSync } from 'node:fs'
 
-const all = ['whisker', 'monieover', 'satchel']
+const all = ['whisker', 'monieover', 'satchel', 'meowdo', 'catsnip', 'tabbyshot']
 const ids = process.argv.slice(2).length ? process.argv.slice(2) : all
 mkdirSync('../assets/video', { recursive: true })
 const run = (...args) => execFileSync('npx', ['remotion', ...args], { stdio: 'inherit' })
