@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Satchel: clipboard manager for macOS, Windows and Linux</title>
+  <meta name="description" content="Everything you copy, one shortcut away, with rich previews for text, code, links, colors, images and files. Free and open source.">
+  <link rel="icon" href="../assets/img/satchel/icon.svg">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body style="--accent:#5b6cff;--accent-ink:#ffffff;--tint:color-mix(in srgb,#5b6cff 9%,var(--surface))">
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="../"><span class="dot"></span>Apps by Artfred</a>
+      <nav>
+        <a href="../whisker/">Whisker Shutter</a>
+        <a href="../monieover/">Monieover</a>
+        <a href="./" aria-current="page">Satchel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <img class="icon" src="../assets/img/satchel/icon.png" alt="Satchel icon">
+        <h1>Satchel</h1>
+        <p class="tagline">Everything you copy, one shortcut away.</p>
+        <p class="lede">Satchel keeps a history of what you copy and shows it with real previews: highlighted code, link cards, color swatches, rich text, images and files. Press <kbd>⌘⇧V</kbd> (<kbd>Ctrl+Shift+V</kbd> on Windows and Linux), pick an item, and it's pasted into the app you were using.</p>
+        <div class="cta">
+          <a class="btn primary" href="#download">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+            <span class="lbl">Download<small>version 0.1.0 beta</small></span>
+          </a>
+          <a class="btn ghost" href="#install">How to install</a>
+        </div>
+        <p class="fine">Free and open source · macOS 12+ · Windows 10+ · Linux · No telemetry</p>
+      </div>
+    </div>
+    <div class="wrap" style="padding-bottom:40px"><img src="../assets/img/satchel/01-panel.jpg" alt="Satchel's panel open on the right side of a Mac desktop" style="border-radius:16px;box-shadow:var(--shadow)"></div>
+
+    <section class="block">
+      <div class="wrap">
+        <h2>Screenshots</h2>
+        <p class="sub">Put the panel on any side of the screen or in the middle, as large cards or compact rows.</p>
+        <div class="gallery wide">
+          <figure><img src="../assets/img/satchel/02-compact.jpg" alt="Compact list in the center with a preview pane" loading="lazy"><figcaption>Compact rows with a preview pane</figcaption></figure>
+          <figure><img src="../assets/img/satchel/03-settings.jpg" alt="Settings window" loading="lazy" style="width:min(520px,86vw)"><figcaption>Settings</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <h2>What it does</h2>
+        <p class="sub">Fast to open, quick to paste, and private.</p>
+        <div class="features">
+          <div class="feature"><div class="em">👀</div><h3>Rich previews</h3><p>Code is syntax-highlighted, links show their site, colors show a swatch, and images and rich text look like the real thing.</p></div>
+          <div class="feature"><div class="em">⚡</div><h3>Keyboard first</h3><p><kbd>↵</kbd> pastes, <kbd>⇧↵</kbd> pastes as plain text, <kbd>⌘1</kbd>–<kbd>⌘9</kbd> paste the first nine, <kbd>Space</kbd> enlarges a preview.</p></div>
+          <div class="feature"><div class="em">🔎</div><h3>Search and filters</h3><p>Type to search everything you copied, or filter to Text, Images, Files or Pinned.</p></div>
+          <div class="feature"><div class="em">⭐</div><h3>Pins</h3><p>Pin what you paste often (an address, a command, a reply) so it stays at hand, even when you clear the history.</p></div>
+          <div class="feature"><div class="em">🪟</div><h3>Your layout</h3><p>Right, left, top, bottom or center. Cards or compact rows. Change your shortcut any time.</p></div>
+          <div class="feature"><div class="em">🔒</div><h3>Private</h3><p>History stays on your computer. Ignore apps like password managers, or pause capture with one click. No telemetry.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="download">
+      <div class="wrap">
+        <h2>Download</h2>
+        <p class="sub">Version 0.1.0 beta. Pick the file for your computer, then follow the install guide below.</p>
+        <div class="downloads">
+          <div class="dl">
+            <div class="os"></div>
+            <div><strong>macOS</strong><span>Apple Silicon and Intel in one app · macOS 12 Monterey or newer · <code>.dmg</code></span></div>
+            <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/satchel-v0.1.0/Satchel_0.1.0_universal.dmg">Download for Mac</a>
+          </div>
+          <div class="dl">
+            <div class="os">🪟</div>
+            <div><strong>Windows</strong><span>Windows 10 (1809) or newer · installer <code>.exe</code>, or <a href="https://github.com/artfred16/releases/releases/download/satchel-v0.1.0/Satchel_0.1.0_x64_en-US.msi">.msi</a> for managed installs</span></div>
+            <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/satchel-v0.1.0/Satchel_0.1.0_x64-setup.exe">Download for Windows</a>
+          </div>
+          <div class="dl">
+            <div class="os">🐧</div>
+            <div><strong>Linux (any distro)</strong><span>Ubuntu 22.04, Debian 12, Fedora 38 or newer · <code>.AppImage</code></span></div>
+            <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/satchel-v0.1.0/Satchel_0.1.0_amd64.AppImage">Download AppImage</a>
+          </div>
+          <div class="dl">
+            <div class="os">🐧</div>
+            <div><strong>Linux (Debian, Ubuntu)</strong><span>Installs system-wide with apt · <code>.deb</code></span></div>
+            <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/satchel-v0.1.0/Satchel_0.1.0_amd64.deb">Download .deb</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="install">
+      <div class="wrap" data-tabs>
+        <h2>How to install</h2>
+        <p class="sub">Satchel is a beta and isn't signed by Apple or Microsoft yet, so your computer warns you the first time. These steps get you past that safely.</p>
+        <div class="tabs" role="tablist">
+          <button role="tab" data-tab="macos">macOS</button>
+          <button role="tab" data-tab="windows">Windows</button>
+          <button role="tab" data-tab="linux">Linux</button>
+        </div>
+
+        <div class="panel" data-panel="macos">
+          <ol class="steps">
+            <li>
+              <h3>Open the .dmg and drag Satchel to Applications</h3>
+              <p>Double-click <code>Satchel_0.1.0_universal.dmg</code> in your Downloads. In the window that opens, drag the <span class="path">Satchel</span> icon onto the <span class="path">Applications</span> folder. Then eject the disk image.</p>
+            </li>
+            <li>
+              <h3>Open Satchel the first time</h3>
+              <p>Open <span class="path">Applications</span> and double-click Satchel. macOS will block it because it isn't from an identified developer. That's expected:</p>
+              <ul>
+                <li><strong>macOS 15 Sequoia or newer:</strong> click <span class="path">Done</span> on the warning. Open <span class="path">System Settings → Privacy &amp; Security</span>, scroll down to <em>"Satchel was blocked"</em> and click <span class="path">Open Anyway</span>. Enter your password, then click <span class="path">Open Anyway</span> again.</li>
+                <li><strong>macOS 12 to 14:</strong> right-click (or Control-click) Satchel in Applications, choose <span class="path">Open</span>, then click <span class="path">Open</span> in the dialog.</li>
+              </ul>
+              <p>You only do this once.</p>
+            </li>
+            <li>
+              <h3>Allow Accessibility so Satchel can paste</h3>
+              <p>Satchel's welcome window asks for this. It's needed to paste into the app you were using (Satchel presses <kbd>⌘V</kbd> for you).</p>
+              <ul>
+                <li>Click <span class="path">Open System Settings</span> on the welcome window's <em>Allow Accessibility</em> step, or go to <span class="path">System Settings → Privacy &amp; Security → Accessibility</span>.</li>
+                <li>Turn on the switch next to <span class="path">Satchel</span>. If it isn't listed, click <span class="path">+</span> and choose Satchel from Applications.</li>
+              </ul>
+              <p>Without it Satchel still works: it copies the item, and you press <kbd>⌘V</kbd> yourself.</p>
+            </li>
+            <li>
+              <h3>Press ⌘⇧V</h3>
+              <p>Copy a few things, then press <kbd>⌘⇧V</kbd> anywhere. Satchel also lives in the menu bar, with Open Satchel, Pause capture, Settings and Quit.</p>
+            </li>
+          </ol>
+          <div class="callout warn">
+            <p><strong>Prefer the Terminal?</strong> After dragging Satchel to Applications, this removes the download quarantine so it opens normally:</p>
+            <pre><code>xattr -dr com.apple.quarantine /Applications/Satchel.app</code></pre>
+          </div>
+          <div class="callout">
+            <p><strong>Updating on macOS:</strong> Satchel tells you when a new version is out and links to this page. Download it, drag it to Applications and replace the old one. Then turn Satchel's Accessibility switch off and on again (beta builds aren't signed by Apple, so macOS asks again after each update).</p>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="windows" hidden>
+          <ol class="steps">
+            <li>
+              <h3>Run the installer</h3>
+              <p>Double-click <code>Satchel_0.1.0_x64-setup.exe</code> in your Downloads.</p>
+            </li>
+            <li>
+              <h3>Get past SmartScreen</h3>
+              <p>Windows may show <em>"Windows protected your PC"</em>. Click <span class="path">More info</span>, then <span class="path">Run anyway</span>. Windows shows this for new apps that aren't signed yet.</p>
+            </li>
+            <li>
+              <h3>Finish the setup</h3>
+              <p>Click through the installer. Satchel starts when it's done and shows a short welcome window. Its icon sits in the system tray (click <span class="path">^</span> by the clock if you don't see it).</p>
+            </li>
+            <li>
+              <h3>Press Ctrl+Shift+V</h3>
+              <p>Copy a few things, then press <kbd>Ctrl+Shift+V</kbd> anywhere to open Satchel. Pick an item and it's pasted.</p>
+            </li>
+          </ol>
+          <div class="callout">
+            <p><strong>Updating on Windows:</strong> Satchel checks once a day and asks before installing anything. Click <span class="path">Install</span> in the banner and it updates itself.</p>
+            <p><strong>Using the .msi instead?</strong> It installs the same app and is handy for IT-managed machines. Run it and follow the same steps.</p>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="linux" hidden>
+          <ol class="steps">
+            <li>
+              <h3>Install</h3>
+              <p><strong>AppImage (any distro):</strong> make it executable and run it. Moving it to <code>~/Applications</code> first keeps things tidy.</p>
+              <pre><code>mkdir -p ~/Applications
+mv ~/Downloads/Satchel_0.1.0_amd64.AppImage ~/Applications/
+chmod +x ~/Applications/Satchel_0.1.0_amd64.AppImage
+~/Applications/Satchel_0.1.0_amd64.AppImage</code></pre>
+              <p>If it says <em>libfuse.so.2</em> is missing, install FUSE 2: <code>sudo apt install libfuse2</code> (Ubuntu 24.04: <code>libfuse2t64</code>), or <code>sudo dnf install fuse-libs</code> on Fedora.</p>
+              <p><strong>.deb (Debian, Ubuntu):</strong></p>
+              <pre><code>sudo apt install ~/Downloads/Satchel_0.1.0_amd64.deb</code></pre>
+              <p>Then open Satchel from your app menu.</p>
+            </li>
+            <li>
+              <h3>Press Ctrl+Shift+V</h3>
+              <p>On X11 the shortcut works right away. Satchel also shows a tray icon with Open Satchel, Pause capture, Settings and Quit.</p>
+            </li>
+            <li>
+              <h3>On Wayland, bind a shortcut to <code>satchel --toggle</code></h3>
+              <p>Wayland doesn't let apps grab global shortcuts, so add one in your desktop's keyboard settings. In GNOME: <span class="path">Settings → Keyboard → View and Customize Shortcuts → Custom Shortcuts → +</span>.</p>
+              <ul>
+                <li>Command for the <code>.deb</code>: <code>/usr/bin/satchel --toggle</code></li>
+                <li>Command for the AppImage: the full path, e.g. <code>/home/you/Applications/Satchel_0.1.0_amd64.AppImage --toggle</code></li>
+                <li>Shortcut: <kbd>Ctrl+Shift+V</kbd> (or anything you like)</li>
+              </ul>
+            </li>
+          </ol>
+          <div class="callout">
+            <p><strong>Updating on Linux:</strong> the AppImage updates itself when you click <span class="path">Install</span> in Satchel's banner. The <code>.deb</code> shows a link to this page instead, so you install the new <code>.deb</code> with apt.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <h2>Questions</h2>
+        <p class="sub">&nbsp;</p>
+        <details><summary>Does Satchel send my clipboard anywhere?</summary><p>No. Your history is stored only on your computer. The only network call is a once-a-day check for a new version, which you can turn off in Settings. With it off, Satchel makes no network calls at all.</p></details>
+        <details><summary>How do I keep passwords out of the history?</summary><p>Add your password manager under <span class="path">Settings → Privacy → Ignored apps</span>. Anything copied from it is skipped. You can also tick <span class="path">Pause capture</span> for a while.</p></details>
+        <details><summary>Where is the history stored, and how do I clear it?</summary>
+          <ul>
+            <li>macOS: <code>~/Library/Application Support/app.satchel/</code></li>
+            <li>Windows: <code>%APPDATA%\app.satchel\</code></li>
+            <li>Linux: <code>~/.local/share/app.satchel/</code></li>
+          </ul>
+          <p>To clear it, use <span class="path">Settings → History → Clear history</span>. Untick <span class="path">Keep pinned</span> to remove everything.</p>
+        </details>
+        <details><summary>Clicking an item copies it but doesn't paste (macOS)</summary><p>Satchel needs the Accessibility permission to paste for you. Check <span class="path">System Settings → Privacy &amp; Security → Accessibility</span>. If Satchel is already on, switch it off and on again (needed after each update).</p></details>
+        <details><summary>Why is Satchel "unsigned"?</summary><p>Code signing certificates from Apple and Microsoft cost money every year, and Satchel is a free beta. The app is open source, so anyone can read exactly what it does.</p></details>
+      </div>
+    </section>
+
+    <section class="block changelog">
+      <div class="wrap">
+        <h2>What's new</h2>
+        <p class="sub">&nbsp;</p>
+        <h3>Version 0.1.0 beta</h3>
+        <p class="date">December 2026</p>
+        <ul>
+          <li>First public beta for macOS, Windows and Linux</li>
+          <li>Card and compact layouts, on any side of the screen or centered</li>
+          <li>Rich previews for code, links, colors, rich text, images and files</li>
+          <li>Search, filters, pins and quick paste with <kbd>⌘1</kbd>–<kbd>⌘9</kbd></li>
+          <li>Ignored apps, pause capture and a daily update check you can turn off</li>
+          <li>Settings → About with links to the website, source and issues</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Satchel · © 2026 Artfred · Open source</span>
+      <span><a href="https://github.com/artfred16/satchel">Source code</a> · <a href="https://github.com/artfred16/satchel/issues">Report a bug</a> · <a href="https://github.com/artfred16/releases/releases?q=satchel">All versions</a></span>
+    </div>
+  </footer>
+  <script src="../assets/site.js"></script>
+</body>
+</html>
