@@ -40,6 +40,7 @@ code, kbd {
   border: 1px solid var(--line);
   border-radius: 6px;
   padding: 0.1em 0.4em;
+  overflow-wrap: anywhere; /* long inline paths wrap instead of overflowing on phones */
 }
 pre {
   background: #17171c;
@@ -49,7 +50,7 @@ pre {
   overflow-x: auto;
   font-size: 0.9rem;
 }
-pre code { background: none; border: 0; padding: 0; color: inherit; }
+pre code { background: none; border: 0; padding: 0; color: inherit; overflow-wrap: normal; }
 
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 
@@ -86,7 +87,7 @@ pre code { background: none; border: 0; padding: 0; color: inherit; }
 .home-hero { padding: 88px 0 48px; text-align: center; }
 .home-hero h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); letter-spacing: -0.03em; line-height: 1.1; margin: 0 0 16px; }
 .home-hero p { color: var(--muted); font-size: 1.2rem; max-width: 620px; margin: 0 auto; }
-.apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; padding-bottom: 80px; }
+.apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 22px; padding-bottom: 80px; }
 .app-card {
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column;
@@ -162,6 +163,7 @@ section.block > .wrap > p.sub { color: var(--muted); margin: 0 0 28px; }
 ol.steps { list-style: none; counter-reset: step; padding: 0; margin: 0; display: grid; gap: 14px; }
 ol.steps > li {
   counter-increment: step; position: relative; padding: 18px 20px 18px 70px;
+  min-width: 0; /* let wide <pre> blocks scroll inside the step instead of widening the page */
   background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
 }
 ol.steps > li::before {
@@ -217,5 +219,17 @@ section.support.home { border-top: 0; padding-top: 0; padding-bottom: 64px; }
 @media (max-width: 640px) {
   .coffee-card { grid-template-columns: 1fr; text-align: center; justify-items: center; }
   .top nav a.coffee { padding: 6px 10px; }
+}
+/* Keep the 60px top bar on one line on phones: the brand never wraps, the nav
+   never wraps, and the Portfolio pill (also in every footer) is dropped. */
+.brand { white-space: nowrap; flex: none; }
+.top nav { flex-wrap: nowrap; }
+@media (max-width: 560px) {
+  .top nav a:not(.coffee) { display: none; }
+}
+@media (max-width: 360px) {
+  .top .wrap { padding: 0 16px; gap: 12px; }
+  .brand { font-size: 0.92rem; gap: 8px; }
+  .top nav a.coffee { padding: 5px 9px; font-size: 0.85rem; }
 }
 section.support.home > .wrap { padding: 0; max-width: none; }
