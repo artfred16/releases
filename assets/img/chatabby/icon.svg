@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 100 824 824">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3c5"/><stop offset="1" stop-color="#0b7285"/></linearGradient></defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+  <!-- hero: speech bubble with cat ears -->
+  <path d="M274 440 L280 260 L430 370 Z M750 440 L744 260 L594 370 Z" fill="#fff" stroke="#fff" stroke-width="50" stroke-linejoin="round"/>
+  <rect x="206" y="330" width="612" height="410" rx="180" fill="#fff"/>
+  <path d="M640 690 L744 836 L770 640 Z" fill="#fff" stroke="#fff" stroke-width="34" stroke-linejoin="round"/>
+  <!-- typing dots, doubling as eyes and nose -->
+  <circle cx="356" cy="536" r="50" fill="#0b5563"/><circle cx="512" cy="536" r="50" fill="#ffcf3f"/><circle cx="668" cy="536" r="50" fill="#0b5563"/>
+</svg>

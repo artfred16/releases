@@ -7,6 +7,7 @@ Download page and release files for my apps:
 | **Whisker Shutter** | Private, on-device photo editor | Android (iOS soon) | [whisker/](whisker/) |
 | **Monieover** | Quick plus/minus money lists that add themselves up | Android | [monieover/](monieover/) |
 | **Satchel** | Clipboard manager with rich previews | macOS, Windows, Linux | [satchel/](satchel/) |
+| **Chatabby** | Messenger and WhatsApp accounts side by side, with floating calls | macOS (Apple silicon) | [chatabby/](chatabby/) |
 | **Meowdo** | To-dos and reminders in the browser toolbar | Chrome extension (Edge, Brave) | [meowdo/](meowdo/) |
 | **Catsnip** | Snip, annotate and OCR screenshots | Chrome extension (Edge, Brave) | [catsnip/](catsnip/) |
 | **Tabbyshot** | Screenshots at many viewport sizes in one click | Chrome extension (Edge, Brave) | [tabbyshot/](tabbyshot/) |
@@ -25,6 +26,7 @@ index.html              Landing page with all the apps
 whisker/index.html      App pages
 monieover/index.html
 satchel/index.html
+chatabby/index.html
 meowdo/index.html       Chrome extensions
 catsnip/index.html
 tabbyshot/index.html
@@ -36,7 +38,7 @@ scripts/publish.sh      Creates a release and uploads build files
 
 ## Publishing a new version
 
-1. Build the app (EAS for the Android APKs; `npm run tauri build` or the Satchel CI for desktop; `./build.sh` in the extension's repo for the `.zip`).
+1. Build the app (EAS for the Android APKs; `npm run tauri build` or the Satchel CI for Satchel; `npm run dist:mac` for Chatabby; `./build.sh` in the extension's repo for the `.zip`).
 2. Upload the files:
    ```sh
    scripts/publish.sh whisker 1.0.2 path/to/Whisker-Shutter-1.0.2.apk
@@ -50,6 +52,7 @@ File names the pages expect for the current versions:
 | `whisker-v1.0.2` | `Whisker-Shutter-1.0.2.apk` |
 | `monieover-v1.0.0-preview.1` | `Monieover-1.0.0-preview.1.apk` |
 | `satchel-v0.1.0` | `Satchel_0.1.0_universal.dmg`, `Satchel_0.1.0_x64-setup.exe`, `Satchel_0.1.0_amd64.AppImage`, `Satchel_0.1.0_amd64.deb` |
+| `chatabby-v0.1.1` | `Chatabby-0.1.1-arm64.dmg` |
 | `meowdo-v1.1.0` | `meowdo-v1.1.0.zip` |
 | `catsnip-v1.1.0` | `catsnip-v1.1.0.zip` |
 | `tabbyshot-v1.2.0` | `tabbyshot-v1.2.0.zip` |
@@ -74,6 +77,6 @@ Captions, colors and which screenshots appear are set in `promo/src/apps.ts`; th
 
 ## Screenshots
 
-Phone screenshots come from each app's store folder. The Satchel shots are the real Svelte UI rendered in a browser with sample clipboard items on a mock desktop.
+Phone screenshots come from each app's store folder. The Satchel shots are the real Svelte UI rendered in a browser with sample clipboard items on a mock desktop. The Chatabby shots are the real interface with sample chats (`npm run demo` in its repo); its floating call picture is an illustration.
 
 The extension shots are 1600×1000 with no captions, since the pages and promos add their own. Meowdo and Catsnip are rendered from the mockups in each repo's `promo/` folder with the headline hidden. Tabbyshot's are the raw captures in its `promo-src/` folder, placed on its indigo gradient. Icons are 512px renders of each repo's `icons/icon.svg` in headless Chrome.
