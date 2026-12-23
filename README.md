@@ -7,7 +7,7 @@ Download page and release files for my apps:
 | **Whisker Shutter** | Private, on-device photo editor | Android (iOS soon) | [whisker/](whisker/) |
 | **Monieover** | Quick plus/minus money lists that add themselves up | Android | [monieover/](monieover/) |
 | **Satchel** | Clipboard manager with rich previews | macOS, Windows, Linux | [satchel/](satchel/) |
-| **Chatabby** | Messenger and WhatsApp accounts side by side, with floating calls | macOS (Apple silicon) | [chatabby/](chatabby/) |
+| **Chatabby** | Messenger and WhatsApp accounts side by side, with floating calls | macOS, Windows, Linux | [chatabby/](chatabby/) |
 | **Meowdo** | To-dos and reminders in the browser toolbar | Chrome extension (Edge, Brave) | [meowdo/](meowdo/) |
 | **Catsnip** | Snip, annotate and OCR screenshots | Chrome extension (Edge, Brave) | [catsnip/](catsnip/) |
 | **Tabbyshot** | Screenshots at many viewport sizes in one click | Chrome extension (Edge, Brave) | [tabbyshot/](tabbyshot/) |
@@ -31,14 +31,14 @@ meowdo/index.html       Chrome extensions
 catsnip/index.html
 tabbyshot/index.html
 assets/css/site.css     Shared styles (each page sets its own accent color)
-assets/site.js          Tabs on the install guides (OS for Satchel, store or .zip for the extensions)
+assets/site.js          Tabs on the install guides (OS for Satchel and Chatabby, store or .zip for the extensions)
 assets/img/<app>/       Icons, feature graphics and screenshots
 scripts/publish.sh      Creates a release and uploads build files
 ```
 
 ## Publishing a new version
 
-1. Build the app (EAS for the Android APKs; `npm run tauri build` or the Satchel CI for Satchel; `npm run dist:mac` for Chatabby; `./build.sh` in the extension's repo for the `.zip`).
+1. Build the app (EAS for the Android APKs; `npm run tauri build` or the Satchel CI for Satchel; Chatabby's `RELEASING.md`; `./build.sh` in the extension's repo for the `.zip`).
 2. Upload the files:
    ```sh
    scripts/publish.sh whisker 1.0.2 path/to/Whisker-Shutter-1.0.2.apk
@@ -52,7 +52,7 @@ File names the pages expect for the current versions:
 | `whisker-v1.0.2` | `Whisker-Shutter-1.0.2.apk` |
 | `monieover-v1.0.0-preview.1` | `Monieover-1.0.0-preview.1.apk` |
 | `satchel-v0.1.0` | `Satchel_0.1.0_universal.dmg`, `Satchel_0.1.0_x64-setup.exe`, `Satchel_0.1.0_amd64.AppImage`, `Satchel_0.1.0_amd64.deb` |
-| `chatabby-v0.1.1` | `Chatabby-0.1.1-arm64.dmg` |
+| `chatabby-v0.1.2` | `Chatabby-0.1.2-mac-universal.dmg`, `Chatabby-0.1.2-win-x64.exe`, `Chatabby-0.1.2-linux-x86_64.AppImage`, `Chatabby-0.1.2-linux-amd64.deb` |
 | `meowdo-v1.1.0` | `meowdo-v1.1.0.zip` |
 | `catsnip-v1.1.0` | `catsnip-v1.1.0.zip` |
 | `tabbyshot-v1.2.0` | `tabbyshot-v1.2.0.zip` |

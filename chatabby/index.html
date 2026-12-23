@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chatabby: Messenger and WhatsApp accounts in one Mac app</title>
-  <meta name="description" content="Keep several Messenger and WhatsApp accounts side by side, with video calls that shrink to a floating window. Free for Mac.">
+  <title>Chatabby: Messenger and WhatsApp accounts in one desktop app</title>
+  <meta name="description" content="Keep several Messenger and WhatsApp accounts side by side, with video calls that shrink to a floating window. Free for Mac, Windows and Linux.">
   <link rel="icon" href="../assets/img/chatabby/icon.svg">
   <link rel="stylesheet" href="../assets/css/site.css">
 </head>
@@ -22,15 +22,15 @@
         <img class="icon" src="../assets/img/chatabby/icon.png" alt="Chatabby icon">
         <h1>Chatabby</h1>
         <p class="tagline">All your chats and calls, one cozy app.</p>
-        <p class="lede">Meta retired the Messenger desktop app. Chatabby gives your chats a home on your Mac again: several Messenger and WhatsApp accounts side by side, and video calls that shrink to a small floating window while you do something else.</p>
+        <p class="lede">Meta retired the Messenger desktop app. Chatabby gives your chats a home on your desktop again: several Messenger and WhatsApp accounts side by side, and video calls that shrink to a small floating window while you do something else.</p>
         <div class="cta">
           <a class="btn primary" href="#download">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
-            <span class="lbl">Download<small>version 0.1.1 beta</small></span>
+            <span class="lbl">Download<small>version 0.1.2 beta</small></span>
           </a>
           <a class="btn ghost" href="#install">How to install</a>
         </div>
-        <p class="fine">Free · Mac with Apple silicon · macOS 13+ · No tracking</p>
+        <p class="fine">Free · macOS 13+ · Windows 10+ · Linux · No tracking</p>
       </div>
     </div>
 
@@ -57,12 +57,12 @@
         <h2>What it does</h2>
         <p class="sub">Your chats, out of the browser tabs.</p>
         <div class="features">
-          <div class="feature"><div class="em">🐱</div><h3>Accounts side by side</h3><p>Add as many Messenger and WhatsApp accounts as you like. Each one stays signed in separately. Switch with <kbd>⌘1</kbd> to <kbd>⌘9</kbd>.</p></div>
+          <div class="feature"><div class="em">🐱</div><h3>Accounts side by side</h3><p>Add as many Messenger and WhatsApp accounts as you like. Each one stays signed in separately. Switch with <kbd>⌘1</kbd> to <kbd>⌘9</kbd> (<kbd>Ctrl</kbd> on Windows and Linux).</p></div>
           <div class="feature"><div class="em">📹</div><h3>Floating calls</h3><p>Look away from a Messenger video call and it shrinks to a small window that stays on top. Pick its size, drag it anywhere, click to expand.</p></div>
           <div class="feature"><div class="em">🎧</div><h3>Your camera, mic and speaker</h3><p>Choose each one, test them first, and change them in the middle of a call.</p></div>
           <div class="feature"><div class="em">🖥️</div><h3>Share and snap</h3><p>Share a screen or a single window. Take a screenshot, then paste it into the chat. Nothing is sent until you send it.</p></div>
           <div class="feature"><div class="em">🔔</div><h3>Notifications that make sense</h3><p>Unread badges for every account, and each notification says which one it is from. Mute one account, or turn on Do Not Disturb.</p></div>
-          <div class="feature"><div class="em">🔒</div><h3>Private</h3><p>No server, no tracking, no ads. Your logins stay on your Mac, and your chats go only between you and each service.</p></div>
+          <div class="feature"><div class="em">🔒</div><h3>Private</h3><p>No server, no tracking, no ads. Your logins stay on your computer, and your chats go only between you and each service.</p></div>
         </div>
       </div>
     </section>
@@ -70,50 +70,121 @@
     <section class="block" id="download">
       <div class="wrap">
         <h2>Download</h2>
-        <p class="sub">Version 0.1.1 beta. Follow the install guide below the first time.</p>
+        <p class="sub">Version 0.1.2 beta. Pick the file for your computer, then follow the install guide below.</p>
         <div class="downloads">
           <div class="dl">
             <div class="os"></div>
-            <div><strong>macOS</strong><span>Apple silicon (M1 or newer) · macOS 13 Ventura or newer · <code>.dmg</code></span></div>
-            <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/chatabby-v0.1.1/Chatabby-0.1.1-arm64.dmg">Download for Mac</a>
+            <div><strong>macOS</strong><span>Apple silicon and Intel in one app · macOS 13 Ventura or newer · <code>.dmg</code></span></div>
+            <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/chatabby-v0.1.2/Chatabby-0.1.2-mac-universal.dmg">Download for Mac</a>
+          </div>
+          <div class="dl">
+            <div class="os">🪟</div>
+            <div><strong>Windows</strong><span>Windows 10 or newer, 64-bit · new, not yet tested on a real PC · installer <code>.exe</code></span></div>
+            <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/chatabby-v0.1.2/Chatabby-0.1.2-win-x64.exe">Download for Windows</a>
+          </div>
+          <div class="dl">
+            <div class="os">🐧</div>
+            <div><strong>Linux (any distro)</strong><span>64-bit Intel or AMD · <code>.AppImage</code></span></div>
+            <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/chatabby-v0.1.2/Chatabby-0.1.2-linux-x86_64.AppImage">Download AppImage</a>
+          </div>
+          <div class="dl">
+            <div class="os">🐧</div>
+            <div><strong>Linux (Debian, Ubuntu)</strong><span>64-bit Intel or AMD · installs with apt · <code>.deb</code></span></div>
+            <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/chatabby-v0.1.2/Chatabby-0.1.2-linux-amd64.deb">Download .deb</a>
           </div>
         </div>
       </div>
     </section>
 
     <section class="block" id="install">
-      <div class="wrap">
+      <div class="wrap" data-tabs>
         <h2>How to install</h2>
-        <p class="sub">Chatabby is a beta and isn't signed by Apple yet, so your Mac warns you the first time. These steps get you past that safely.</p>
-        <ol class="steps">
-          <li>
-            <h3>Open the .dmg and drag Chatabby to Applications</h3>
-            <p>Double-click <code>Chatabby-0.1.1-arm64.dmg</code> in your Downloads, then drag the <span class="path">Chatabby</span> icon onto the <span class="path">Applications</span> folder.</p>
-          </li>
-          <li>
-            <h3>Open Chatabby the first time</h3>
-            <p>Double-click Chatabby in <span class="path">Applications</span>. macOS will block it because it isn't from an identified developer. That's expected:</p>
-            <ul>
-              <li><strong>macOS 15 Sequoia or newer:</strong> click <span class="path">Done</span> on the warning. Open <span class="path">System Settings → Privacy &amp; Security</span>, scroll down to <em>"Chatabby was blocked"</em> and click <span class="path">Open Anyway</span>.</li>
-              <li><strong>macOS 13 and 14:</strong> right-click Chatabby in Applications, choose <span class="path">Open</span>, then click <span class="path">Open</span> in the dialog.</li>
-            </ul>
-            <p>You only do this once per version.</p>
-          </li>
-          <li>
-            <h3>Add your first account</h3>
-            <p>Choose Messenger or WhatsApp and sign in on the service's own page. For WhatsApp, scan the code with your phone. Passkeys don't work here, so use your password or phone for Facebook.</p>
-          </li>
-          <li>
-            <h3>Allow the camera and microphone</h3>
-            <p>macOS asks the first time you call. Sharing your screen and taking screenshots also need <span class="path">Screen Recording</span>. Turn it on when Chatabby asks, then quit and reopen the app.</p>
-          </li>
-        </ol>
-        <div class="callout warn">
-          <p><strong>Prefer the Terminal?</strong> After dragging Chatabby to Applications, this removes the download quarantine so it opens normally:</p>
-          <pre><code>xattr -dr com.apple.quarantine /Applications/Chatabby.app</code></pre>
+        <p class="sub">Chatabby is a beta and isn't signed by Apple or Microsoft yet, so your computer may warn you the first time. These steps get you past that safely.</p>
+        <div class="tabs" role="tablist">
+          <button role="tab" data-tab="macos">macOS</button>
+          <button role="tab" data-tab="windows">Windows</button>
+          <button role="tab" data-tab="linux">Linux</button>
         </div>
-        <div class="callout">
-          <p><strong>Updating:</strong> new versions are posted on this page. Download the new one, drag it to Applications and replace the old one. Your accounts stay signed in, but macOS may ask for the camera, microphone and screen permissions again.</p>
+
+        <div class="panel" data-panel="macos">
+          <ol class="steps">
+            <li>
+              <h3>Open the .dmg and drag Chatabby to Applications</h3>
+              <p>Double-click <code>Chatabby-0.1.2-mac-universal.dmg</code> in your Downloads, then drag the <span class="path">Chatabby</span> icon onto the <span class="path">Applications</span> folder.</p>
+            </li>
+            <li>
+              <h3>Open Chatabby the first time</h3>
+              <p>Double-click Chatabby in <span class="path">Applications</span>. macOS will block it because it isn't from an identified developer. That's expected:</p>
+              <ul>
+                <li><strong>macOS 15 Sequoia or newer:</strong> click <span class="path">Done</span> on the warning. Open <span class="path">System Settings → Privacy &amp; Security</span>, scroll down to <em>"Chatabby was blocked"</em> and click <span class="path">Open Anyway</span>.</li>
+                <li><strong>macOS 13 and 14:</strong> right-click Chatabby in Applications, choose <span class="path">Open</span>, then click <span class="path">Open</span> in the dialog.</li>
+              </ul>
+              <p>You only do this once per version.</p>
+            </li>
+            <li>
+              <h3>Add your first account</h3>
+              <p>Choose Messenger or WhatsApp and sign in on the service's own page. For WhatsApp, scan the code with your phone. Passkeys don't work here, so use your password or phone for Facebook.</p>
+            </li>
+            <li>
+              <h3>Allow the camera and microphone</h3>
+              <p>macOS asks the first time you call. Sharing your screen and taking screenshots also need <span class="path">Screen Recording</span>. Turn it on when Chatabby asks, then quit and reopen the app.</p>
+            </li>
+          </ol>
+          <div class="callout warn">
+            <p><strong>Prefer the Terminal?</strong> After dragging Chatabby to Applications, this removes the download quarantine so it opens normally:</p>
+            <pre><code>xattr -dr com.apple.quarantine /Applications/Chatabby.app</code></pre>
+          </div>
+          <div class="callout">
+            <p><strong>Updating:</strong> Chatabby tells you when a new version is out. Download it here, drag it to Applications and replace the old one. Your accounts stay signed in. Coming from 0.1.1, macOS asks for the camera, microphone and screen permissions one more time.</p>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="windows" hidden>
+          <ol class="steps">
+            <li>
+              <h3>Run the installer</h3>
+              <p>Double-click <code>Chatabby-0.1.2-win-x64.exe</code> in your Downloads.</p>
+            </li>
+            <li>
+              <h3>Get past SmartScreen</h3>
+              <p>Windows may show <em>"Windows protected your PC"</em>. Click <span class="path">More info</span>, then <span class="path">Run anyway</span>. Windows shows this for new apps that aren't signed yet.</p>
+            </li>
+            <li>
+              <h3>Add your first account</h3>
+              <p>Choose Messenger or WhatsApp and sign in on the service's own page. For WhatsApp, scan the code with your phone. Passkeys don't work here, so use your password or phone for Facebook.</p>
+            </li>
+          </ol>
+          <div class="callout warn">
+            <p><strong>New on Windows:</strong> this version hasn't been tested on a real Windows computer yet. If something is off, please <a href="https://github.com/artfred16/releases/issues">report it</a>.</p>
+          </div>
+          <div class="callout">
+            <p><strong>Updating:</strong> Chatabby tells you when a new version is out. Download it here and run the installer over the old one. Your accounts stay signed in.</p>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="linux" hidden>
+          <ol class="steps">
+            <li>
+              <h3>Install</h3>
+              <p><strong>AppImage (any distro):</strong> make it executable and run it.</p>
+              <pre><code>chmod +x ~/Downloads/Chatabby-0.1.2-linux-x86_64.AppImage
+~/Downloads/Chatabby-0.1.2-linux-x86_64.AppImage</code></pre>
+              <p>If it says <em>libfuse.so.2</em> is missing, install FUSE 2: <code>sudo apt install libfuse2</code> (Ubuntu 24.04: <code>libfuse2t64</code>), or <code>sudo dnf install fuse-libs</code> on Fedora.</p>
+              <p><strong>.deb (Debian, Ubuntu):</strong></p>
+              <pre><code>sudo apt install ~/Downloads/Chatabby-0.1.2-linux-amd64.deb</code></pre>
+              <p>Then open Chatabby from your app menu. On Ubuntu 24.04 or newer, prefer the <code>.deb</code>.</p>
+            </li>
+            <li>
+              <h3>Add your first account</h3>
+              <p>Choose Messenger or WhatsApp and sign in on the service's own page. For WhatsApp, scan the code with your phone. Passkeys don't work here, so use your password or phone for Facebook.</p>
+            </li>
+          </ol>
+          <div class="callout">
+            <p><strong>On Wayland:</strong> the desktop may not let apps keep a window on top or use shortcuts from other apps. If the floating call window gets covered, sign in with an X11 session.</p>
+          </div>
+          <div class="callout">
+            <p><strong>Updating:</strong> Chatabby tells you when a new version is out. Download it here and install it the same way.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -123,11 +194,11 @@
         <h2>Questions</h2>
         <p class="sub">&nbsp;</p>
         <details><summary>Is this made by Meta, Messenger or WhatsApp?</summary><p>No. Chatabby is an independent app and isn't endorsed by them. It opens each service's official website in its own separate space and adds the desktop features around it.</p></details>
-        <details><summary>Can you see my messages or password?</summary><p>No. You sign in on the service's own page, and Chatabby has no server to send anything to.</p></details>
+        <details><summary>Can you see my messages or password?</summary><p>No. You sign in on the service's own page, and Chatabby has no server to send anything to. Apart from the chat services, it only asks GitHub once a day whether a new version is out, and you can turn that off in Settings.</p></details>
         <details><summary>Do WhatsApp calls float too?</summary><p>Not reliably yet. Floating works for calls that open in their own window, as Messenger's do.</p></details>
         <details><summary>Can I use Messenger without a Facebook account?</summary><p>No. Messenger on a computer now needs a Facebook account.</p></details>
-        <details><summary>I closed the window. Is it still running?</summary><p>Yes, so messages can still reach you. Look for the cat in the menu bar, or press <kbd>⌘Q</kbd> to quit.</p></details>
-        <details><summary>Is there a Windows or Intel Mac version?</summary><p>Not yet.</p></details>
+        <details><summary>I closed the window. Is it still running?</summary><p>Yes, so messages can still reach you. Look for the cat in the menu bar (the system tray on Windows and Linux), where you can also quit.</p></details>
+        <details><summary>How do I get dark mode?</summary><p>Click the moon in the side rail, or choose it under <span class="path">Settings → General</span>. Messenger has its own dark mode in your Facebook display settings. Set it to Automatic to follow Chatabby.</p></details>
       </div>
     </section>
 
@@ -135,6 +206,15 @@
       <div class="wrap">
         <h2>What's new</h2>
         <p class="sub">&nbsp;</p>
+        <h3>Version 0.1.2 beta</h3>
+        <p class="date">December 2026</p>
+        <ul>
+          <li>Now for Intel Macs, Windows and Linux too</li>
+          <li>Light and dark mode switch in the side rail</li>
+          <li>Do Not Disturb has a bell icon, so it no longer looks like dark mode</li>
+          <li>Tells you when a new version is out (you can turn this off)</li>
+          <li>macOS permissions now carry over between versions</li>
+        </ul>
         <h3>Version 0.1.1 beta</h3>
         <p class="date">December 2026</p>
         <ul>
@@ -167,5 +247,6 @@
       <span><a href="https://github.com/artfred16/releases/issues">Report a bug</a> · <a href="https://github.com/artfred16/releases/releases?q=chatabby">All versions</a></span>
     </div>
   </footer>
+  <script src="../assets/site.js"></script>
 </body>
 </html>

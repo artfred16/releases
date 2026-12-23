@@ -93,7 +93,7 @@ export const APPS: AppPromo[] = [
     muted: '#9CC3C9',
     accent: '#FFCF3F',
     accentInk: '#0B3B45',
-    platforms: 'Free for Mac',
+    platforms: 'Free for Mac, Windows and Linux',
     shots: [
       { src: 'chatabby/01-accounts.jpg', title: 'Every account, one window', sub: 'Messenger and WhatsApp, side by side.' },
       { src: 'chatabby/02-floating.jpg', title: 'Calls that float', sub: 'Look away and the call shrinks to a corner.' },
