@@ -52,7 +52,7 @@ File names the pages expect for the current versions:
 | `whisker-v1.0.2` | `Whisker-Shutter-1.0.2.apk` |
 | `monieover-v1.0.0-preview.1` | `Monieover-1.0.0-preview.1.apk` |
 | `satchel-v0.1.0` | `Satchel_0.1.0_universal.dmg`, `Satchel_0.1.0_x64-setup.exe`, `Satchel_0.1.0_amd64.AppImage`, `Satchel_0.1.0_amd64.deb` |
-| `chatabby-v0.1.2` | `Chatabby-0.1.2-mac-universal.dmg`, `Chatabby-0.1.2-win-x64.exe`, `Chatabby-0.1.2-linux-x86_64.AppImage`, `Chatabby-0.1.2-linux-amd64.deb` |
+| `chatabby-v0.1.5` | `Chatabby-0.1.5-mac-universal.dmg`, `Chatabby-0.1.5-win-x64.exe`, `Chatabby-0.1.5-linux-x86_64.AppImage`, `Chatabby-0.1.5-linux-amd64.deb` |
 | `meowdo-v1.1.0` | `meowdo-v1.1.0.zip` |
 | `catsnip-v1.1.0` | `catsnip-v1.1.0.zip` |
 | `tabbyshot-v1.2.0` | `tabbyshot-v1.2.0.zip` |
