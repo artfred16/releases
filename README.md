@@ -8,6 +8,7 @@ Download page and release files for my apps:
 | **Monieover** | Quick plus/minus money lists that add themselves up | Android | [monieover/](monieover/) |
 | **Satchel** | Clipboard manager with rich previews | macOS, Windows, Linux | [satchel/](satchel/) |
 | **Chatabby** | Messenger and WhatsApp accounts side by side, with floating calls | macOS, Windows, Linux | [chatabby/](chatabby/) |
+| **Purraoke** | Karaoke with a shared queue and phone remotes, by request | Google TV, Android, macOS, Windows, Linux | [purraoke/](purraoke/) |
 | **Meowdo** | To-dos and reminders in the browser toolbar | Chrome extension (Edge, Brave) | [meowdo/](meowdo/) |
 | **Catsnip** | Snip, annotate and OCR screenshots | Chrome extension (Edge, Brave) | [catsnip/](catsnip/) |
 | **Tabbyshot** | Screenshots at many viewport sizes in one click | Chrome extension (Edge, Brave) | [tabbyshot/](tabbyshot/) |
@@ -19,6 +20,7 @@ The site is served with GitHub Pages at **https://artfred16.github.io/releases/*
 - The source code lives in each app's own repo. This repo only holds the site and the built files.
 - The Chrome extensions install from the Chrome Web Store. Their `.zip` packages are also attached here for manual installs.
 - Built files are attached to GitHub Releases in this repo, one release per app version, tagged `<app>-v<version>`, for example `whisker-v1.0.2`.
+- Purraoke has no release here. Its page links to a private Google Drive folder, where people ask for access.
 - Download buttons link straight to `https://github.com/artfred16/releases/releases/download/<tag>/<file>`.
 
 ```
@@ -27,6 +29,7 @@ whisker/index.html      App pages
 monieover/index.html
 satchel/index.html
 chatabby/index.html
+purraoke/index.html
 meowdo/index.html       Chrome extensions
 catsnip/index.html
 tabbyshot/index.html

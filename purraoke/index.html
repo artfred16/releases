@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Purraoke: karaoke night on your computer</title>
-  <meta name="description" content="Karaoke on your Mac, Windows or Linux computer. Search while a song plays, and let friends add songs from their phones by scanning a QR code. Free.">
+  <title>Purraoke: karaoke night on your TV, computer or phone</title>
+  <meta name="description" content="Karaoke on your Google TV, Android phone, Mac, Windows or Linux computer. Search while a song plays, and let friends add songs from their phones by scanning a QR code. Free.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="../assets/img/purraoke/icon.svg">
   <link rel="stylesheet" href="../assets/css/site.css">
@@ -51,7 +51,7 @@
         <img class="icon" src="../assets/img/purraoke/icon.png" alt="Purraoke icon">
         <h1>Purraoke</h1>
         <p class="tagline">Everyone gets a turn.</p>
-        <p class="lede">Karaoke night on your computer. Purraoke finds karaoke videos on YouTube and plays them full screen, lets you look for the next song while this one plays, and lets everyone in the room add songs from their own phone.</p>
+        <p class="lede">Karaoke night on your TV, computer or phone. Purraoke finds karaoke videos on YouTube and plays them full screen, lets you look for the next song while this one plays, and lets everyone in the room add songs from their own phone.</p>
         <div class="cta">
           <a class="btn primary" href="#download">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
@@ -121,6 +121,8 @@
           <button role="tab" data-tab="macos">macOS</button>
           <button role="tab" data-tab="windows">Windows</button>
           <button role="tab" data-tab="linux">Linux</button>
+          <button role="tab" data-tab="android">Android</button>
+          <button role="tab" data-tab="tv">Google TV</button>
         </div>
 
         <div class="panel" data-panel="macos">
@@ -193,6 +195,56 @@
             <p><strong>Updating:</strong> get the new version from the same Drive folder and install it the same way.</p>
           </div>
         </div>
+
+        <div class="panel" data-panel="android" hidden>
+          <ol class="steps">
+            <li>
+              <h3>Download the APK on your phone or tablet</h3>
+              <p>Open the Drive folder on the device and download <code>Purraoke-1.0.0-android.apk</code>. You need Android 9 or newer.</p>
+            </li>
+            <li>
+              <h3>Allow the install</h3>
+              <p>Open the downloaded file. Android asks whether Drive, your browser or your file manager may install apps: tap <span class="path">Settings</span>, turn on <span class="path">Allow from this source</span> and go back. If Play Protect warns you, that's because the app isn't from the Play Store.</p>
+            </li>
+            <li>
+              <h3>Sing</h3>
+              <p>Tap <span class="path">Search for a song</span>. Hold the device sideways for a full-screen video. To let friends add songs, choose <span class="path">Connect a phone</span> and have them scan the code on the same Wi-Fi.</p>
+            </li>
+          </ol>
+          <div class="callout">
+            <p><strong>iPhone or iPad?</strong> Purraoke can't be installed there, but you can join someone else's party by scanning their QR code.</p>
+          </div>
+          <div class="callout">
+            <p><strong>Updating:</strong> get the new version from the same Drive folder and install it over the old one. Your queue and settings are kept.</p>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="tv" hidden>
+          <ol class="steps">
+            <li>
+              <h3>Get the APK onto the TV</h3>
+              <p>It's the same file as for phones: <code>Purraoke-1.0.0-android.apk</code>. Download it on a phone or computer, then either copy it to a USB stick, or send it over Wi-Fi with an app such as <em>Send files to TV</em>, installed on both devices.</p>
+            </li>
+            <li>
+              <h3>Open it with a file manager</h3>
+              <p>If your TV doesn't have one, install a file manager from the TV's Play Store. Find the APK on the USB stick or in <span class="path">Downloads</span> and open it.</p>
+            </li>
+            <li>
+              <h3>Allow the install</h3>
+              <p>When the TV asks, open <span class="path">Settings</span>, turn on installing unknown apps for that file manager, go back and choose <span class="path">Install</span>. The names differ a little between TVs.</p>
+            </li>
+            <li>
+              <h3>Sing</h3>
+              <p>Open Purraoke from your apps. While a song plays, press <span class="path">Up</span> to search, <span class="path">Down</span> for the queue and <span class="path">OK</span> to pause. Friends can scan the QR code on the screen to add songs from their phones on the same Wi-Fi.</p>
+            </li>
+          </ol>
+          <div class="callout warn">
+            <p><strong>Not every TV works:</strong> you need Google TV or Android TV, version 9 or newer. Samsung, LG and Roku TVs can't install it.</p>
+          </div>
+          <div class="callout">
+            <p><strong>Updating:</strong> get the new version from the same Drive folder and install it over the old one. Your queue and settings are kept.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -215,7 +267,7 @@
         <h3>Version 1.0.0</h3>
         <p class="date">December 2026</p>
         <ul>
-          <li>First version for Mac, Windows and Linux</li>
+          <li>First version for Google TV, Android, Mac, Windows and Linux</li>
           <li>Search and queue songs while one plays</li>
           <li>Phones join by QR code to add and control songs</li>
           <li>Recommended songs, favorites and five color themes</li>
