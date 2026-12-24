@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 100 824 824"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b83bd6"/><stop offset="1" stop-color="#4c0d73"/></linearGradient><mask id="h" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024"><path d="M250 420L238 176L432 290ZM774 420L786 176L592 290Z" fill="#fff" stroke="#fff" stroke-width="50" stroke-linejoin="round"/><rect x="192" y="262" width="640" height="520" rx="250" fill="#fff"/></mask></defs>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/><g transform="translate(512 512) scale(0.96) translate(-502 -524)"><g transform="translate(478 490) scale(.94) translate(-512 -490)"><g mask="url(#h)"><rect width="1024" height="1024" fill="#fffaf3"/>
+<path d="M150 90H470C500 250 480 330 440 400C400 470 300 480 150 450Z" fill="#ff9a3c"/>
+<path d="M590 90H880V400C780 420 730 380 690 340C630 320 590 290 590 200Z" fill="#43263f"/></g>
+<path d="M312 318L304 246L370 288ZM712 318L720 246L654 288Z" fill="#ff9dc4" stroke="#ff9dc4" stroke-width="20" stroke-linejoin="round"/>
+<path d="M312 478q56-76 112 0M600 478q56-76 112 0" fill="none" stroke="#3b0a33" stroke-width="40" stroke-linecap="round"/>
+<ellipse cx="290" cy="570" rx="46" ry="28" fill="#ff8fb8"/><ellipse cx="734" cy="570" rx="46" ry="28" fill="#ff8fb8"/>
+<path d="M484 520H540L512 548Z" fill="#ff5b94" stroke="#ff5b94" stroke-width="14" stroke-linejoin="round"/><g transform="translate(478 636) scale(1)"><ellipse rx="92" ry="84" fill="#3b0a33"/><path d="M-66 32Q0-28 66 32Q48 76 0 78Q-48 76-66 32Z" fill="#ff5b94"/></g></g><g transform="translate(612 650) rotate(-45) scale(0.86)">
+<path d="M-54 70H54L38 330Q36 352 0 352Q-36 352-38 330Z" fill="#fffaf3" stroke="#3b0a33" stroke-width="48" stroke-linejoin="round" paint-order="stroke"/>
+<rect x="-13" y="160" width="26" height="62" rx="13" fill="#ff5b94"/>
+<circle r="112" fill="#ffd93f" stroke="#3b0a33" stroke-width="48" paint-order="stroke"/>
+<path d="M-74-62L52 64M-26-98L92 20M74-62L-52 64M26-98L-92 20" stroke="#d99a12" stroke-width="16" stroke-linecap="round"/>
+<path d="M-102 44Q0 84 102 44L84 96Q0 128-84 96Z" fill="#ff5b94" stroke="#3b0a33" stroke-width="16" stroke-linejoin="round"/></g></g></svg>

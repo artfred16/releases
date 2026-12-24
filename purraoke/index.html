@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Purraoke: karaoke night on your computer</title>
+  <meta name="description" content="Karaoke on your Mac, Windows or Linux computer. Search while a song plays, and let friends add songs from their phones by scanning a QR code. Free.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../assets/img/purraoke/icon.svg">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <style>
+    #ask { width: min(460px, calc(100vw - 32px)); padding: 26px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); color: inherit; }
+    #ask::backdrop { background: rgb(0 0 0 / .55); }
+    #ask h2 { margin: 0 0 10px; font-size: 1.35rem; }
+    #ask p { margin: 0 0 16px; }
+    #ask label { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; }
+    #ask input { width: 20px; height: 20px; flex: none; margin: 2px 0 0; accent-color: var(--accent); }
+    #ask .cta { margin-top: 20px; }
+    #ask button { font: inherit; font-weight: 600; cursor: pointer; }
+    #goOn:disabled { opacity: .45; cursor: not-allowed; }
+  </style>
+</head>
+<body style="--accent:#8a2bab;--accent-ink:#ffffff;--tint:color-mix(in srgb,#8a2bab 9%,var(--surface))">
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="../"><span class="dot"></span>Apps by Artfred</a>
+      <nav><a class="coffee" href="https://buymeacoffee.com/artfred16">☕ Buy me a coffee</a><a href="https://artfred16.github.io/">Portfolio ↗</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap" style="padding-top:24px">
+      <div class="callout warn" role="note" style="margin:0">
+        <p><strong>⚠️ Read this first.</strong> Purraoke plays YouTube videos outside YouTube's own player, which YouTube's terms don't allow. It is a personal project for singing at home, not for bars, events or any business. It isn't made or approved by YouTube or Google. Use it at your own risk, under the <a href="#terms">terms below</a>. It may stop working at any time.</p>
+      </div>
+      <details id="terms" style="margin-top:10px;scroll-margin-top:84px">
+        <summary>Terms of use and disclaimer</summary>
+        <ul>
+          <li><strong>As is.</strong> Purraoke is free and comes without any warranty. It may have bugs, stop working or be taken down without notice.</li>
+          <li><strong>Your responsibility.</strong> You decide whether and how to use it. You are responsible for following YouTube's terms, copyright and the laws where you live. Playing songs in public may need a licence.</li>
+          <li><strong>No liability.</strong> As far as the law allows, Artfred is not liable for any loss, damage, account problem or claim that comes from downloading or using Purraoke.</li>
+          <li><strong>Not affiliated.</strong> Purraoke isn't made, approved or supported by YouTube or Google. YouTube is a trademark of Google LLC.</li>
+          <li><strong>Videos and music.</strong> Purraoke doesn't host any videos. They belong to their owners. If you own the rights to something and have a concern, <a href="https://github.com/artfred16/releases/issues">contact me here</a>.</li>
+          <li><strong>Licence.</strong> The software is under the <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>, and its source code is in the same folder. Nothing here limits the rights that licence gives you.</li>
+        </ul>
+        <p>If you don't agree with this, please don't download or use Purraoke.</p>
+      </details>
+    </div>
+    <div class="wrap hero">
+      <div>
+        <img class="icon" src="../assets/img/purraoke/icon.png" alt="Purraoke icon">
+        <h1>Purraoke</h1>
+        <p class="tagline">Everyone gets a turn.</p>
+        <p class="lede">Karaoke night on your computer. Purraoke finds karaoke videos on YouTube and plays them full screen, lets you look for the next song while this one plays, and lets everyone in the room add songs from their own phone.</p>
+        <div class="cta">
+          <a class="btn primary" href="#download">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+            <span class="lbl">Get Purraoke<small>version 1.0.0, by request</small></span>
+          </a>
+          <a class="btn ghost" href="#install">How to install</a>
+        </div>
+        <p class="fine">Free · macOS 11+ (Apple silicon) · Windows 10+ · Linux · Android 9+ · No tracking</p>
+      </div>
+    </div>
+
+    <section class="block promo">
+      <div class="wrap">
+        <video src="../assets/video/purraoke.mp4" poster="../assets/video/purraoke.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Purraoke promo video"></video>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <h2>Screenshots</h2>
+        <p class="sub">Shown with sample songs.</p>
+        <div class="gallery wide">
+          <figure><img src="../assets/img/purraoke/01-search.jpg" alt="Search results under a playing song" loading="lazy"><figcaption>Find the next song while this one plays</figcaption></figure>
+          <figure><img src="../assets/img/purraoke/02-phones.jpg" alt="The phone page beside the QR code on the computer" loading="lazy"><figcaption>Scan the code and add songs from your phone</figcaption></figure>
+          <figure><img src="../assets/img/purraoke/03-playing.jpg" alt="A song with the player controls" loading="lazy"><figcaption>Move the mouse for the controls</figcaption></figure>
+          <figure><img src="../assets/img/purraoke/04-home.jpg" alt="The home screen with recent and favorite songs" loading="lazy"><figcaption>Songs you sang and songs you love</figcaption></figure>
+          <figure><img src="../assets/img/purraoke/05-colors.jpg" alt="The home screen in the Ocean theme" loading="lazy"><figcaption>Five color themes. This one is Ocean</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <h2>What it does</h2>
+        <p class="sub">One queue, shared by everyone in the room.</p>
+        <div class="features">
+          <div class="feature"><div class="em">🎤</div><h3>Search while you sing</h3><p>Search opens over the bottom of the video, so the song never stops. Click a song to add it to the queue, or hold to play it now.</p></div>
+          <div class="feature"><div class="em">📱</div><h3>Every phone is a remote</h3><p>Friends on the same Wi-Fi scan a QR code and add, remove, pause or skip songs in their phone’s browser. Works on Android and iPhone, with nothing to install.</p></div>
+          <div class="feature"><div class="em">✨</div><h3>What to sing next</h3><p>Suggestions like the songs in your queue show up under the search results, and again when the queue runs out.</p></div>
+          <div class="feature"><div class="em">⏯️</div><h3>Picks up where you stopped</h3><p>Close Purraoke in the middle of a song and the queue is still there next time, with a button to resume.</p></div>
+          <div class="feature"><div class="em">⌨️</div><h3>Made for the keyboard too</h3><p><kbd>/</kbd> to search, <kbd>Space</kbd> to pause, <kbd>N</kbd> for the next song, <kbd>F</kbd> for full screen and <kbd>M</kbd> to mute.</p></div>
+          <div class="feature"><div class="em">🔒</div><h3>Private</h3><p>No account and no tracking. Your queue and settings stay on your computer. It talks to YouTube to find and play songs.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="download">
+      <div class="wrap">
+        <h2>Download</h2>
+        <p class="sub">Version 1.0.0. Purraoke is shared with friends on Google Drive. Ask for access with your Google account, and I'll approve people I know. I will see your name and email address.</p>
+        <div class="downloads">
+          <div class="dl">
+            <div class="os">🔒</div>
+            <div><strong>Purraoke folder on Google Drive</strong><span>Mac (Apple silicon) · Windows 10+ · Ubuntu 24.04, Debian 12+ · Android 9+ and Google TV · install guide · source code (GPL-3.0)</span></div>
+            <a class="btn primary" href="DRIVE_LINK">Request access</a>
+          </div>
+        </div>
+        <p class="sub" style="margin-top:14px">By downloading, you agree to the <a href="#terms">terms of use</a>. The Windows and Linux versions haven't been tested on real computers yet.</p>
+      </div>
+    </section>
+
+    <section class="block" id="install">
+      <div class="wrap" data-tabs>
+        <h2>How to install</h2>
+        <p class="sub">Purraoke isn't signed by Apple or Microsoft yet, so your computer may warn you the first time. These steps get you past that safely.</p>
+        <div class="tabs" role="tablist">
+          <button role="tab" data-tab="macos">macOS</button>
+          <button role="tab" data-tab="windows">Windows</button>
+          <button role="tab" data-tab="linux">Linux</button>
+        </div>
+
+        <div class="panel" data-panel="macos">
+          <ol class="steps">
+            <li>
+              <h3>Open the .dmg and drag Purraoke to Applications</h3>
+              <p>Double-click <code>Purraoke-1.0.0-mac-arm64.dmg</code> in your Downloads, then drag the <span class="path">Purraoke</span> icon onto the <span class="path">Applications</span> folder.</p>
+            </li>
+            <li>
+              <h3>Open Purraoke the first time</h3>
+              <p>Double-click Purraoke in <span class="path">Applications</span>. macOS will block it because it isn't from an identified developer. That's expected:</p>
+              <ul>
+                <li><strong>macOS 15 Sequoia or newer:</strong> click <span class="path">Done</span> on the warning. Open <span class="path">System Settings → Privacy &amp; Security</span>, scroll down to <em>"Purraoke was blocked"</em> and click <span class="path">Open Anyway</span>.</li>
+                <li><strong>macOS 11 to 14:</strong> right-click Purraoke in Applications, choose <span class="path">Open</span>, then click <span class="path">Open</span> in the dialog.</li>
+              </ul>
+            </li>
+            <li>
+              <h3>Sing</h3>
+              <p>Choose <span class="path">Search for a song</span>. To let friends add songs, choose <span class="path">Connect a phone</span> and have them scan the code on the same Wi-Fi. If macOS asks about the network, allow it, or phones can't connect.</p>
+            </li>
+          </ol>
+          <div class="callout warn">
+            <p><strong>Prefer the Terminal?</strong> After dragging Purraoke to Applications, this removes the download quarantine so it opens normally:</p>
+            <pre><code>xattr -dr com.apple.quarantine /Applications/Purraoke.app</code></pre>
+          </div>
+          <div class="callout">
+            <p><strong>Updating:</strong> get the new version from the same Drive folder, drag it to Applications and replace the old one. Your queue and settings are kept.</p>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="windows" hidden>
+          <ol class="steps">
+            <li>
+              <h3>Run the installer</h3>
+              <p>Double-click <code>Purraoke-1.0.0-windows-x64.exe</code> in your Downloads.</p>
+            </li>
+            <li>
+              <h3>Get past SmartScreen</h3>
+              <p>Windows may show <em>"Windows protected your PC"</em>. Click <span class="path">More info</span>, then <span class="path">Run anyway</span>. Windows shows this for new apps that aren't signed yet.</p>
+            </li>
+            <li>
+              <h3>Sing</h3>
+              <p>Choose <span class="path">Search for a song</span>. To let friends add songs, choose <span class="path">Connect a phone</span> and have them scan the code on the same Wi-Fi. If Windows asks about the firewall, allow Purraoke, or phones can't connect.</p>
+            </li>
+          </ol>
+          <div class="callout warn">
+            <p><strong>New on Windows:</strong> this version hasn't been tested on a real Windows computer yet. If something is off, please <a href="https://github.com/artfred16/releases/issues">report it</a>.</p>
+          </div>
+          <div class="callout">
+            <p><strong>Updating:</strong> get the new version from the same Drive folder and run the installer over the old one. Your queue and settings are kept.</p>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="linux" hidden>
+          <ol class="steps">
+            <li>
+              <h3>Install</h3>
+              <pre><code>sudo apt install ~/Downloads/Purraoke-1.0.0-linux-x64.deb</code></pre>
+              <p>This also installs the video player it needs, <code>libmpv2</code>. Then open Purraoke from your app menu.</p>
+            </li>
+            <li>
+              <h3>Sing</h3>
+              <p>Choose <span class="path">Search for a song</span>. To let friends add songs, choose <span class="path">Connect a phone</span> and have them scan the code on the same Wi-Fi. If your computer has a firewall, allow Purraoke, or phones can't connect.</p>
+            </li>
+          </ol>
+          <div class="callout warn">
+            <p><strong>New on Linux:</strong> this version hasn't been tested on a real Linux computer yet. If something is off, please <a href="https://github.com/artfred16/releases/issues">report it</a>.</p>
+          </div>
+          <div class="callout">
+            <p><strong>Updating:</strong> get the new version from the same Drive folder and install it the same way.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <h2>Questions</h2>
+        <p class="sub">&nbsp;</p>
+        <details><summary>Is this made by YouTube?</summary><p>No. Purraoke is an independent app and isn’t endorsed by YouTube or Google. It plays videos outside YouTube’s own player, which YouTube’s terms don’t allow, so decide for yourself whether to use it.</p></details>
+        <details><summary>A phone can’t open the page after scanning.</summary><p>The phone must be on the same Wi-Fi as the computer, not on mobile data or a guest network. If it is, allow Purraoke in your computer’s firewall.</p></details>
+        <details><summary>Songs stopped playing. What now?</summary><p>YouTube changes from time to time, and then Purraoke needs an update. Check this page for a newer version.</p></details>
+        <details><summary>Does it run on Intel Macs?</summary><p>Not yet. It needs a Mac with Apple silicon (M1 or newer).</p></details>
+        <details><summary>Can I use it without the internet?</summary><p>No. The songs come from YouTube as you play them.</p></details>
+      </div>
+    </section>
+
+    <section class="block changelog">
+      <div class="wrap">
+        <h2>What's new</h2>
+        <p class="sub">&nbsp;</p>
+        <h3>Version 1.0.0</h3>
+        <p class="date">December 2026</p>
+        <ul>
+          <li>First version for Mac, Windows and Linux</li>
+          <li>Search and queue songs while one plays</li>
+          <li>Phones join by QR code to add and control songs</li>
+          <li>Recommended songs, favorites and five color themes</li>
+          <li>The queue is kept when you close the app, and you can resume the song you stopped</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block support" id="support">
+      <div class="wrap">
+        <div class="coffee-card">
+          <div class="cup" aria-hidden="true">☕</div>
+          <div>
+            <h2>Enjoying Purraoke?</h2>
+            <p>Purraoke is free, and I build it in my spare time. If it made your karaoke night, a coffee helps me keep it updated and make the next app.</p>
+          </div>
+          <a class="btn coffee" href="https://buymeacoffee.com/artfred16">Buy me a coffee</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Purraoke · © 2026 Artfred · <a href="https://artfred16.github.io/">Portfolio</a></span>
+      <span><a href="https://github.com/artfred16/releases/issues">Report a bug</a></span>
+    </div>
+  </footer>
+  <dialog id="ask" aria-labelledby="askTitle">
+    <h2 id="askTitle">Before you ask for access</h2>
+    <p>Purraoke plays YouTube videos outside YouTube's own player, which YouTube's terms don't allow. It comes without any warranty, and you use it at your own risk.</p>
+    <label><input type="checkbox" id="agree"> <span>I have read and agree to the <a href="#terms" id="readTerms">terms of use</a>.</span></label>
+    <div class="cta">
+      <button class="btn primary" id="goOn" type="button" disabled>Continue to Google Drive</button>
+      <button class="btn ghost" id="cancel" type="button">Cancel</button>
+    </div>
+  </dialog>
+  <script src="../assets/site.js"></script>
+<script>
+    // A link to the terms also opens them.
+    document.querySelectorAll('a[href="#terms"]').forEach((a) => a.addEventListener('click', () => { document.getElementById('terms').open = true; }));
+    // The Drive link asks first.
+    const ask = document.getElementById('ask'), agree = document.getElementById('agree'), goOn = document.getElementById('goOn');
+    let file = null;
+    document.querySelectorAll('.downloads a.btn').forEach((a) => a.addEventListener('click', (event) => {
+      event.preventDefault();
+      file = a.href;
+      agree.checked = false;
+      goOn.disabled = true;
+      ask.showModal();
+    }));
+    agree.onchange = () => { goOn.disabled = !agree.checked; };
+    goOn.onclick = () => { ask.close(); location.href = file; };
+    document.getElementById('cancel').onclick = () => ask.close();
+    document.getElementById('readTerms').addEventListener('click', () => ask.close());
+    if (location.hash === '#terms') document.getElementById('terms').open = true;
+  </script>
+</body>
+</html>
