@@ -8,6 +8,6 @@ document.querySelectorAll('[data-tabs]').forEach((root) => {
   }
   buttons.forEach((b) => b.addEventListener('click', () => show(b.dataset.tab)))
   const ua = navigator.userAgent
-  const guess = /Windows/.test(ua) ? 'windows' : /Linux/.test(ua) && !/Android/.test(ua) ? 'linux' : 'macos'
+  const guess = /Android/.test(ua) ? 'android' : /Windows/.test(ua) ? 'windows' : /Linux/.test(ua) ? 'linux' : 'macos'
   show(buttons.some((b) => b.dataset.tab === guess) ? guess : buttons[0].dataset.tab)
 })

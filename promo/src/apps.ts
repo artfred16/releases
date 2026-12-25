@@ -133,10 +133,11 @@ export const APPS: AppPromo[] = [
     muted: '#DDB0C4',
     accent: '#FFCF3F',
     accentInk: '#3A0B24',
-    platforms: 'Free for Mac',
+    platforms: 'Free for Mac and Android',
     shots: [
       { src: 'pawnorama/01-desktop.jpg', title: 'Wallpapers that move', sub: 'Painted cats that breathe, blink and swish their tails.' },
       { src: 'pawnorama/04-fireside.jpg', title: 'Always behind your icons', sub: 'It pauses when a window covers your desktop.' },
+      { src: 'pawnorama/05-android.jpg', title: 'Now on Android too', sub: 'Live wallpapers for tablets and phones.' },
       { src: 'pawnorama/02-gallery.jpg', title: 'New ones keep coming', sub: 'They show up in the Gallery without an app update.' },
       { src: 'pawnorama/03-galleries.jpg', title: 'Share your own gallery', sub: 'Or use your own videos, GIFs and web pages.' },
     ],

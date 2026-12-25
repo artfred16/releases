@@ -192,6 +192,7 @@ details p, details ul { color: var(--muted); margin: 10px 0 0; }
 
 /* Changelog */
 .changelog h3 { margin: 0 0 4px; }
+.changelog ul + h3 { margin-top: 24px; }
 .changelog .date { color: var(--muted); font-size: 0.9rem; margin: 0 0 10px; }
 .changelog ul { margin: 0; padding-left: 20px; }
 .changelog li { margin: 4px 0; }
