@@ -59,7 +59,7 @@ File names the pages expect for the current versions:
 | --- | --- |
 | `whisker-v1.0.2` | `Whisker-Shutter-1.0.2.apk` |
 | `monieover-v1.0.0-preview.1` | `Monieover-1.0.0-preview.1.apk` |
-| `scratchpawd-v0.1.0` | `Scratchpawd-0.1.0.apk` |
+| `scratchpawd-v0.1.1` | `Scratchpawd-0.1.1.apk` |
 | `satchel-v0.1.0` | `Satchel_0.1.0_universal.dmg`, `Satchel_0.1.0_x64-setup.exe`, `Satchel_0.1.0_amd64.AppImage`, `Satchel_0.1.0_amd64.deb` |
 | `chatabby-v0.1.5` | `Chatabby-0.1.5-mac-universal.dmg`, `Chatabby-0.1.5-win-x64.exe`, `Chatabby-0.1.5-linux-x86_64.AppImage`, `Chatabby-0.1.5-linux-amd64.deb` |
 | `pawnorama-v0.1.0` | `Pawnorama-0.1.0-universal.dmg`, `Pawnorama-0.1.0.apk` |
