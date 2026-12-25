@@ -6,6 +6,7 @@ Download page and release files for my apps:
 | --- | --- | --- | --- |
 | **Whisker Shutter** | Private, on-device photo editor | Android (iOS soon) | [whisker/](whisker/) |
 | **Monieover** | Quick plus/minus money lists that add themselves up | Android | [monieover/](monieover/) |
+| **Scratchpawd** | Handwritten notes, and writing on PDF and Word files | Android tablets | [scratchpawd/](scratchpawd/) |
 | **Satchel** | Clipboard manager with rich previews | macOS, Windows, Linux | [satchel/](satchel/) |
 | **Chatabby** | Messenger and WhatsApp accounts side by side, with floating calls | macOS, Windows, Linux | [chatabby/](chatabby/) |
 | **Pawnorama** | Live wallpapers with a gallery of painted cats | macOS | [pawnorama/](pawnorama/) |
@@ -29,6 +30,7 @@ The site is served with GitHub Pages at **https://artfred16.github.io/releases/*
 index.html              Landing page with all the apps
 whisker/index.html      App pages
 monieover/index.html
+scratchpawd/index.html
 satchel/index.html
 chatabby/index.html
 pawnorama/index.html    Also holds the online gallery the app reads, in pawnorama/gallery/
@@ -44,7 +46,7 @@ scripts/publish.sh      Creates a release and uploads build files
 
 ## Publishing a new version
 
-1. Build the app (EAS for the Android APKs; `npm run tauri build` or the Satchel CI for Satchel; Chatabby's and Pawnorama's `RELEASING.md`; `./build.sh` in the extension's repo for the `.zip`).
+1. Build the app (EAS for the Whisker Shutter and Monieover APKs; a signed local Gradle build for Scratchpawd; `npm run tauri build` or the Satchel CI for Satchel; Chatabby's and Pawnorama's `RELEASING.md`; `./build.sh` in the extension's repo for the `.zip`).
 2. Upload the files:
    ```sh
    scripts/publish.sh whisker 1.0.2 path/to/Whisker-Shutter-1.0.2.apk
@@ -57,6 +59,7 @@ File names the pages expect for the current versions:
 | --- | --- |
 | `whisker-v1.0.2` | `Whisker-Shutter-1.0.2.apk` |
 | `monieover-v1.0.0-preview.1` | `Monieover-1.0.0-preview.1.apk` |
+| `scratchpawd-v0.1.0` | `Scratchpawd-0.1.0.apk` |
 | `satchel-v0.1.0` | `Satchel_0.1.0_universal.dmg`, `Satchel_0.1.0_x64-setup.exe`, `Satchel_0.1.0_amd64.AppImage`, `Satchel_0.1.0_amd64.deb` |
 | `chatabby-v0.1.5` | `Chatabby-0.1.5-mac-universal.dmg`, `Chatabby-0.1.5-win-x64.exe`, `Chatabby-0.1.5-linux-x86_64.AppImage`, `Chatabby-0.1.5-linux-amd64.deb` |
 | `pawnorama-v0.1.0` | `Pawnorama-0.1.0-universal.dmg` |
@@ -84,6 +87,6 @@ Captions, colors and which screenshots appear are set in `promo/src/apps.ts`; th
 
 ## Screenshots
 
-Phone screenshots come from each app's store folder. The Satchel shots are the real Svelte UI rendered in a browser with sample clipboard items on a mock desktop. The Chatabby shots are the real interface with sample chats (`npm run demo` in its repo); its floating call picture is an illustration. The Pawnorama shots are the real window drawn by the app's own code, placed on its wallpapers with a sample menu bar.
+Phone screenshots come from each app's store folder. The Scratchpawd shots are the real app in an Android tablet emulator with sample notes. The Satchel shots are the real Svelte UI rendered in a browser with sample clipboard items on a mock desktop. The Chatabby shots are the real interface with sample chats (`npm run demo` in its repo); its floating call picture is an illustration. The Pawnorama shots are the real window drawn by the app's own code, placed on its wallpapers with a sample menu bar.
 
 The extension shots are 1600×1000 with no captions, since the pages and promos add their own. Meowdo and Catsnip are rendered from the mockups in each repo's `promo/` folder with the headline hidden. Tabbyshot's are the raw captures in its `promo-src/` folder, placed on its indigo gradient. Icons are 512px renders of each repo's `icons/icon.svg` in headless Chrome.
