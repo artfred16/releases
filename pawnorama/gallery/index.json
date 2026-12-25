@@ -58,6 +58,36 @@
       "minAppVersion": "0.1.0"
     },
     {
+      "id": "coco-and-gojo-cuddle",
+      "title": "Coco and Gojo",
+      "author": "Artfred",
+      "licence": "All rights reserved. Made for Pawnorama.",
+      "category": "Cats",
+      "kind": "video",
+      "still": "coco-and-gojo-cuddle/still.jpg",
+      "preview": "coco-and-gojo-cuddle/preview.mp4",
+      "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/coco-and-gojo-cuddle.mp4",
+      "size": 19007663,
+      "sha256": "41e7d0ffe6cb3c5e208d08290d5315a07091510ffcf98e00506a1daf0e39bbcc",
+      "minAppVersion": "0.1.0",
+      "focusX": 0.52
+    },
+    {
+      "id": "coco-and-gojo-playing",
+      "title": "Coco and Gojo at play",
+      "author": "Artfred",
+      "licence": "All rights reserved. Made for Pawnorama.",
+      "category": "Cats",
+      "kind": "video",
+      "still": "coco-and-gojo-playing/still.jpg",
+      "preview": "coco-and-gojo-playing/preview.mp4",
+      "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/coco-and-gojo-playing.mp4",
+      "size": 18670041,
+      "sha256": "be6683a5653a2a9650dde9e5552ed0b2c43bfc2074598dcd88a02a566aa0d928",
+      "minAppVersion": "0.1.0",
+      "focusX": 0.47
+    },
+    {
       "id": "autumn-porch",
       "title": "Autumn porch",
       "author": "Artfred",
