@@ -8,6 +8,7 @@ Download page and release files for my apps:
 | **Monieover** | Quick plus/minus money lists that add themselves up | Android | [monieover/](monieover/) |
 | **Satchel** | Clipboard manager with rich previews | macOS, Windows, Linux | [satchel/](satchel/) |
 | **Chatabby** | Messenger and WhatsApp accounts side by side, with floating calls | macOS, Windows, Linux | [chatabby/](chatabby/) |
+| **Pawnorama** | Live wallpapers with a gallery of painted cats | macOS | [pawnorama/](pawnorama/) |
 | **Purraoke** | Karaoke with a shared queue and phone remotes, by request | Google TV, Android, macOS, Windows, Linux | [purraoke/](purraoke/) |
 | **Meowdo** | To-dos and reminders in the browser toolbar | Chrome extension (Edge, Brave) | [meowdo/](meowdo/) |
 | **Catsnip** | Snip, annotate and OCR screenshots | Chrome extension (Edge, Brave) | [catsnip/](catsnip/) |
@@ -20,6 +21,7 @@ The site is served with GitHub Pages at **https://artfred16.github.io/releases/*
 - The source code lives in each app's own repo. This repo only holds the site and the built files.
 - The Chrome extensions install from the Chrome Web Store. Their `.zip` packages are also attached here for manual installs.
 - Built files are attached to GitHub Releases in this repo, one release per app version, tagged `<app>-v<version>`, for example `whisker-v1.0.2`.
+- `pawnorama-gallery` is not an app version. It holds the full videos listed in `pawnorama/gallery/index.json`. Never delete it.
 - Purraoke has no release here. Its page links to a private Google Drive folder, where people ask for access.
 - Download buttons link straight to `https://github.com/artfred16/releases/releases/download/<tag>/<file>`.
 
@@ -29,6 +31,7 @@ whisker/index.html      App pages
 monieover/index.html
 satchel/index.html
 chatabby/index.html
+pawnorama/index.html    Also holds the online gallery the app reads, in pawnorama/gallery/
 purraoke/index.html
 meowdo/index.html       Chrome extensions
 catsnip/index.html
@@ -41,7 +44,7 @@ scripts/publish.sh      Creates a release and uploads build files
 
 ## Publishing a new version
 
-1. Build the app (EAS for the Android APKs; `npm run tauri build` or the Satchel CI for Satchel; Chatabby's `RELEASING.md`; `./build.sh` in the extension's repo for the `.zip`).
+1. Build the app (EAS for the Android APKs; `npm run tauri build` or the Satchel CI for Satchel; Chatabby's and Pawnorama's `RELEASING.md`; `./build.sh` in the extension's repo for the `.zip`).
 2. Upload the files:
    ```sh
    scripts/publish.sh whisker 1.0.2 path/to/Whisker-Shutter-1.0.2.apk
@@ -56,6 +59,7 @@ File names the pages expect for the current versions:
 | `monieover-v1.0.0-preview.1` | `Monieover-1.0.0-preview.1.apk` |
 | `satchel-v0.1.0` | `Satchel_0.1.0_universal.dmg`, `Satchel_0.1.0_x64-setup.exe`, `Satchel_0.1.0_amd64.AppImage`, `Satchel_0.1.0_amd64.deb` |
 | `chatabby-v0.1.5` | `Chatabby-0.1.5-mac-universal.dmg`, `Chatabby-0.1.5-win-x64.exe`, `Chatabby-0.1.5-linux-x86_64.AppImage`, `Chatabby-0.1.5-linux-amd64.deb` |
+| `pawnorama-v0.1.0` | `Pawnorama-0.1.0-universal.dmg` |
 | `meowdo-v1.1.0` | `meowdo-v1.1.0.zip` |
 | `catsnip-v1.1.0` | `catsnip-v1.1.0.zip` |
 | `tabbyshot-v1.2.0` | `tabbyshot-v1.2.0.zip` |
@@ -80,6 +84,6 @@ Captions, colors and which screenshots appear are set in `promo/src/apps.ts`; th
 
 ## Screenshots
 
-Phone screenshots come from each app's store folder. The Satchel shots are the real Svelte UI rendered in a browser with sample clipboard items on a mock desktop. The Chatabby shots are the real interface with sample chats (`npm run demo` in its repo); its floating call picture is an illustration.
+Phone screenshots come from each app's store folder. The Satchel shots are the real Svelte UI rendered in a browser with sample clipboard items on a mock desktop. The Chatabby shots are the real interface with sample chats (`npm run demo` in its repo); its floating call picture is an illustration. The Pawnorama shots are the real window drawn by the app's own code, placed on its wallpapers with a sample menu bar.
 
 The extension shots are 1600×1000 with no captions, since the pages and promos add their own. Meowdo and Catsnip are rendered from the mockups in each repo's `promo/` folder with the headline hidden. Tabbyshot's are the raw captures in its `promo-src/` folder, placed on its indigo gradient. Icons are 512px renders of each repo's `icons/icon.svg` in headless Chrome.

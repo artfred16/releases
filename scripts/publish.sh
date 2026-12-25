@@ -13,7 +13,7 @@
 set -euo pipefail
 
 REPO="artfred16/releases"
-app="${1:?app: whisker | monieover | satchel | chatabby | meowdo | catsnip | tabbyshot}"; shift
+app="${1:?app: whisker | monieover | satchel | chatabby | pawnorama | meowdo | catsnip | tabbyshot}"; shift
 version="${1:?version, e.g. 1.0.1}"; shift
 
 case "$app" in
@@ -21,6 +21,7 @@ case "$app" in
   monieover) name="Monieover" ;;
   satchel)   name="Satchel" ;;
   chatabby)  name="Chatabby" ;;
+  pawnorama) name="Pawnorama" ;;
   meowdo)    name="Meowdo" ;;
   catsnip)   name="Catsnip" ;;
   tabbyshot) name="Tabbyshot" ;;
