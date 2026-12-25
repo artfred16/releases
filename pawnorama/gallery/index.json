@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "items": [
+    {
+      "id": "bakery-morning",
+      "title": "Bakery morning",
+      "author": "Artfred",
+      "licence": "All rights reserved. Made for Pawnorama.",
+      "category": "Cats",
+      "kind": "video",
+      "still": "bakery-morning/still.jpg",
+      "preview": "bakery-morning/preview.mp4",
+      "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/bakery-morning.mp4",
+      "size": 9669892,
+      "sha256": "364d55c9ed80898bf482248ac4c3be7e3e4bd599cba2eaf47c3174e04421d0eb",
+      "minAppVersion": "0.1.0"
+    },
+    {
+      "id": "firefly-riverbank",
+      "title": "Firefly riverbank",
+      "author": "Artfred",
+      "licence": "All rights reserved. Made for Pawnorama.",
+      "category": "Cats",
+      "kind": "video",
+      "still": "firefly-riverbank/still.jpg",
+      "preview": "firefly-riverbank/preview.mp4",
+      "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/firefly-riverbank.mp4",
+      "size": 16157228,
+      "sha256": "4f874d40799dd6bec4e6ce361acebe484b73592b666ecdff261bf8aac3486a51",
+      "minAppVersion": "0.1.0"
+    },
+    {
+      "id": "snow-doorway",
+      "title": "Snow at the doorway",
+      "author": "Artfred",
+      "licence": "All rights reserved. Made for Pawnorama.",
+      "category": "Cats",
+      "kind": "video",
+      "still": "snow-doorway/still.jpg",
+      "preview": "snow-doorway/preview.mp4",
+      "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/snow-doorway.mp4",
+      "size": 15857641,
+      "sha256": "13b5df7fa7b32fc0e5cfcc66ab6446f8d372d391e8c0478318abe46a5de1c997",
+      "minAppVersion": "0.1.0"
+    },
+    {
+      "id": "sunset-train",
+      "title": "Sunset train nap",
+      "author": "Artfred",
+      "licence": "All rights reserved. Made for Pawnorama.",
+      "category": "Cats",
+      "kind": "video",
+      "still": "sunset-train/still.jpg",
+      "preview": "sunset-train/preview.mp4",
+      "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/sunset-train.mp4",
+      "size": 14366270,
+      "sha256": "d20dab2ba5d8e3f8fd888328d41b2a6e49e0e6bad2904acb91576d919cdc7641",
+      "minAppVersion": "0.1.0"
+    }
+  ]
+}
