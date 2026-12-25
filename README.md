@@ -9,7 +9,7 @@ Download page and release files for my apps:
 | **Scratchpawd** | Handwritten notes, and writing on PDF and Word files | Android tablets | [scratchpawd/](scratchpawd/) |
 | **Satchel** | Clipboard manager with rich previews | macOS, Windows, Linux | [satchel/](satchel/) |
 | **Chatabby** | Messenger and WhatsApp accounts side by side, with floating calls | macOS, Windows, Linux | [chatabby/](chatabby/) |
-| **Pawnorama** | Live wallpapers with a gallery of painted cats | macOS, Windows, Android | [pawnorama/](pawnorama/) |
+| **Pawnorama** | Live wallpapers with a gallery of painted scenes: city, nature and cats | macOS, Windows, Android | [pawnorama/](pawnorama/) |
 | **Purraoke** | Karaoke with a shared queue and phone remotes, by request | Google TV, Android, macOS, Windows, Linux | [purraoke/](purraoke/) |
 | **Meowdo** | To-dos and reminders in the browser toolbar | Chrome extension (Edge, Brave) | [meowdo/](meowdo/) |
 | **Catsnip** | Snip, annotate and OCR screenshots | Chrome extension (Edge, Brave) | [catsnip/](catsnip/) |
