@@ -116,7 +116,8 @@ export const APPS: AppPromo[] = [
     accentInk: '#0B3B45',
     platforms: 'Free for Mac, Windows and Linux',
     shots: [
-      { src: 'chatabby/01-accounts.jpg', title: 'Every account, one window', sub: 'Messenger and WhatsApp, side by side.' },
+      { src: 'chatabby/01-accounts.jpg', title: 'Every account, one window', sub: 'Side by side, each signed in separately.' },
+      { src: 'chatabby/04-services.jpg', title: 'New: four more services', sub: 'Instagram, Threads, Telegram and Discord.' },
       { src: 'chatabby/02-floating.jpg', title: 'Calls that float', sub: 'Look away and the call shrinks to a corner.' },
       { src: 'chatabby/03-settings.jpg', title: 'Switch devices mid-call', sub: 'Camera, mic and speaker, whenever you like.' },
     ],
