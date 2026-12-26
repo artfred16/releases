@@ -85,7 +85,14 @@
       "size": 18670041,
       "sha256": "be6683a5653a2a9650dde9e5552ed0b2c43bfc2074598dcd88a02a566aa0d928",
       "minAppVersion": "0.1.0",
-      "focusX": 0.47
+      "focusX": 0.47,
+      "tall": {
+        "still": "coco-and-gojo-playing/tall.jpg",
+        "preview": "coco-and-gojo-playing/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/coco-and-gojo-playing-tall.mp4",
+        "size": 20197519,
+        "sha256": "635e98d9ac0a73f400fc5676dd7434df459e162476d28f051c34e46406516739"
+      }
     },
     {
       "id": "fox-spirit-lanterns",
@@ -186,7 +193,14 @@
       "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/koi-pond-watch.mp4",
       "size": 20208273,
       "sha256": "32f90514293d838aac460534a46d1c2a06b617d38aca6950f04f1a1d9b3138b8",
-      "minAppVersion": "0.1.0"
+      "minAppVersion": "0.1.0",
+      "tall": {
+        "still": "koi-pond-watch/tall.jpg",
+        "preview": "koi-pond-watch/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/koi-pond-watch-tall.mp4",
+        "size": 20702257,
+        "sha256": "bf7150bd3af19f64569351f16fb13d37e84cba95ffcd63ae79d36afa654d6fd4"
+      }
     },
     {
       "id": "lighthouse-dusk",

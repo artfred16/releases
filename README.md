@@ -62,7 +62,7 @@ File names the pages expect for the current versions:
 | `scratchpawd-v0.1.1` | `Scratchpawd-0.1.1.apk` |
 | `satchel-v0.1.0` | `Satchel_0.1.0_universal.dmg`, `Satchel_0.1.0_x64-setup.exe`, `Satchel_0.1.0_amd64.AppImage`, `Satchel_0.1.0_amd64.deb` |
 | `chatabby-v0.1.6` | `Chatabby-0.1.6-mac-universal.dmg`, `Chatabby-0.1.6-win-x64.exe`, `Chatabby-0.1.6-linux-x86_64.AppImage`, `Chatabby-0.1.6-linux-amd64.deb` |
-| `pawnorama-v0.1.0` | `Pawnorama-0.1.0-universal.dmg`, `Pawnorama-0.1.0-windows-setup.exe`, `Pawnorama-0.1.0-linux-amd64.deb`, `Pawnorama-0.1.0.apk` |
+| `pawnorama-v0.2.0` | `Pawnorama-0.2.0-universal.dmg`, `Pawnorama-0.2.0-windows-setup.exe`, `Pawnorama-0.2.0-linux-amd64.deb`, `Pawnorama-0.2.0.apk` |
 | `meowdo-v1.1.0` | `meowdo-v1.1.0.zip` |
 | `catsnip-v1.1.0` | `catsnip-v1.1.0.zip` |
 | `tabbyshot-v1.2.0` | `tabbyshot-v1.2.0.zip` |
