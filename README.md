@@ -9,7 +9,7 @@ Download page and release files for my apps:
 | **Scratchpawd** | Handwritten notes, and writing on PDF and Word files | Android tablets | [scratchpawd/](scratchpawd/) |
 | **Satchel** | Clipboard manager with rich previews | macOS, Windows, Linux | [satchel/](satchel/) |
 | **Chatabby** | Messenger, WhatsApp, Instagram, Threads, Telegram and Discord accounts side by side, with floating calls | macOS, Windows, Linux | [chatabby/](chatabby/) |
-| **Pawnorama** | Live wallpapers with a gallery of painted scenes: city, nature and cats | macOS, Windows, Android | [pawnorama/](pawnorama/) |
+| **Pawnorama** | Live wallpapers with a gallery of painted scenes: city, nature and cats | macOS, Windows, Linux, Android | [pawnorama/](pawnorama/) |
 | **Purraoke** | Karaoke with a shared queue and phone remotes, by request | Google TV, Android, macOS, Windows, Linux | [purraoke/](purraoke/) |
 | **Meowdo** | To-dos and reminders in the browser toolbar | Chrome extension (Edge, Brave) | [meowdo/](meowdo/) |
 | **Catsnip** | Snip, annotate and OCR screenshots | Chrome extension (Edge, Brave) | [catsnip/](catsnip/) |
@@ -62,7 +62,7 @@ File names the pages expect for the current versions:
 | `scratchpawd-v0.1.1` | `Scratchpawd-0.1.1.apk` |
 | `satchel-v0.1.0` | `Satchel_0.1.0_universal.dmg`, `Satchel_0.1.0_x64-setup.exe`, `Satchel_0.1.0_amd64.AppImage`, `Satchel_0.1.0_amd64.deb` |
 | `chatabby-v0.1.6` | `Chatabby-0.1.6-mac-universal.dmg`, `Chatabby-0.1.6-win-x64.exe`, `Chatabby-0.1.6-linux-x86_64.AppImage`, `Chatabby-0.1.6-linux-amd64.deb` |
-| `pawnorama-v0.1.0` | `Pawnorama-0.1.0-universal.dmg`, `Pawnorama-0.1.0-windows-setup.exe`, `Pawnorama-0.1.0.apk` |
+| `pawnorama-v0.1.0` | `Pawnorama-0.1.0-universal.dmg`, `Pawnorama-0.1.0-windows-setup.exe`, `Pawnorama-0.1.0-linux-amd64.deb`, `Pawnorama-0.1.0.apk` |
 | `meowdo-v1.1.0` | `meowdo-v1.1.0.zip` |
 | `catsnip-v1.1.0` | `catsnip-v1.1.0.zip` |
 | `tabbyshot-v1.2.0` | `tabbyshot-v1.2.0.zip` |
@@ -87,6 +87,6 @@ Captions, colors and which screenshots appear are set in `promo/src/apps.ts`; th
 
 ## Screenshots
 
-Phone screenshots come from each app's store folder. The Scratchpawd shots are the real app in an Android tablet emulator with sample notes. The Satchel shots are the real Svelte UI rendered in a browser with sample clipboard items on a mock desktop. The Chatabby shots are the real interface with sample chats (`npm run demo` in its repo); its floating call picture is an illustration. The Pawnorama shots are the real window drawn by the app's own code, placed on its wallpapers with a sample menu bar. The Android ones are plain screenshots from an emulator, the Windows ones from Windows 11 in a virtual machine.
+Phone screenshots come from each app's store folder. The Scratchpawd shots are the real app in an Android tablet emulator with sample notes. The Satchel shots are the real Svelte UI rendered in a browser with sample clipboard items on a mock desktop. The Chatabby shots are the real interface with sample chats (`npm run demo` in its repo); its floating call picture is an illustration. The Pawnorama shots are the real window drawn by the app's own code, placed on its wallpapers with a sample menu bar. The Android ones are plain screenshots from an emulator, the Windows and Linux ones from Windows 11 and Ubuntu 26.04 in virtual machines.
 
 The extension shots are 1600×1000 with no captions, since the pages and promos add their own. Meowdo and Catsnip are rendered from the mockups in each repo's `promo/` folder with the headline hidden. Tabbyshot's are the raw captures in its `promo-src/` folder, placed on its indigo gradient. Icons are 512px renders of each repo's `icons/icon.svg` in headless Chrome.
