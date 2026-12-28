@@ -4,7 +4,7 @@ Download page and release files for my apps:
 
 | App | What it is | Platforms | Page |
 | --- | --- | --- | --- |
-| **Whisker Shutter** | Private, on-device photo editor | Android (iOS soon) | [whisker/](whisker/) |
+| **Whisker Shutter** | Private, on-device photo editor | Android, iPhone and iPad (early beta) | [whisker/](whisker/) |
 | **Monieover** | Quick plus/minus money lists that add themselves up | Android, iPhone, iPad | [monieover/](monieover/) |
 | **Scratchpawd** | Handwritten notes, and writing on PDF and Word files | Android tablets, iPad and iPhone (Sideloadly), and any browser | [scratchpawd/](scratchpawd/) |
 | **Satchel** | Clipboard manager with rich previews | macOS, Windows, Linux | [satchel/](satchel/) |
@@ -29,7 +29,7 @@ The site is served with GitHub Pages at **https://artfred16.github.io/releases/*
 ```
 index.html              Landing page with all the apps
 whisker/index.html      App pages
-whisker/app/            Whisker Shutter in the browser: a beta that no page links to yet. Copied from dist/ in the app's repo after `npm run web:export -- /releases/whisker/app` (branch web)
+whisker/app/            Whisker Shutter in the browser: a beta that no page links to yet. Copied from dist/ in the app's repo after `npm run web:export -- /releases/whisker/app`
 monieover/index.html
 monieover/privacy/index.html
 scratchpawd/index.html
@@ -43,14 +43,14 @@ meowdo/index.html       Chrome extensions
 catsnip/index.html
 tabbyshot/index.html
 assets/css/site.css     Shared styles (each page sets its own accent color)
-assets/site.js          Tabs on the install guides (OS for Satchel, Chatabby and Pawnorama, store or .zip for the extensions)
+assets/site.js          Tabs on the install guides (OS for Whisker Shutter, Satchel, Chatabby and Pawnorama, store or .zip for the extensions)
 assets/img/<app>/       Icons, feature graphics and screenshots
 scripts/publish.sh      Creates a release and uploads build files
 ```
 
 ## Publishing a new version
 
-1. Build the app (EAS for the Whisker Shutter and Monieover APKs; a signed local Gradle build for the Scratchpawd APK and `scripts/ipa.sh` in its repo for the `.ipa`; `npm run tauri build` or the Satchel CI for Satchel; Chatabby's and Pawnorama's `RELEASING.md`; `./build.sh` in the extension's repo for the `.zip`).
+1. Build the app (EAS for the Whisker Shutter and Monieover APKs; `scripts/ipa.sh` in Whisker Shutter's repo for its `.ipa`; a signed local Gradle build for the Scratchpawd APK and `scripts/ipa.sh` in its repo for the `.ipa`; `npm run tauri build` or the Satchel CI for Satchel; Chatabby's and Pawnorama's `RELEASING.md`; `./build.sh` in the extension's repo for the `.zip`).
 2. Upload the files:
    ```sh
    scripts/publish.sh whisker 1.0.2 path/to/Whisker-Shutter-1.0.2.apk
@@ -61,7 +61,7 @@ File names the pages expect for the current versions:
 
 | Tag | Files |
 | --- | --- |
-| `whisker-v1.0.2` | `Whisker-Shutter-1.0.2.apk` |
+| `whisker-v1.0.2` | `Whisker-Shutter-1.0.2.apk`, `Whisker-Shutter-1.0.2.ipa` |
 | `monieover-v1.0.0-preview.1` | `Monieover-1.0.0-preview.1.apk` |
 | `monieover-v1.1.0` | `Monieover-1.1.0.ipa` (unsigned, for Sideloadly; `scripts/build-ipa.sh` in the app's repo) |
 | `scratchpawd-v0.2.0` | `Scratchpawd-0.2.0.apk` |

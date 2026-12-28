@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Whisker Shutter: private photo editor for Android</title>
-  <meta name="description" content="Convert, crop, color, blur and watermark photos on your phone. Nothing is uploaded. Download the Android APK.">
+  <meta name="description" content="Convert, crop, color, blur and watermark photos on your phone or iPad. Nothing is uploaded. For Android, with an early beta for iPhone and iPad.">
   <link rel="icon" href="../assets/img/whisker/icon.png?v=1.0.2">
   <link rel="stylesheet" href="../assets/css/site.css">
 </head>
@@ -30,7 +30,7 @@
           </a>
           <a class="btn ghost" href="#install">How to install</a>
         </div>
-        <p class="fine">Free · Android 7.0 or newer · iPhone version coming to the App Store</p>
+        <p class="fine">Free · Android 7.0 or newer · iPhone and iPad early beta, <a href="#install">installed from a computer</a></p>
       </div>
       <div class="shot"><div class="phone"><img src="../assets/img/whisker/01-home.jpg" alt="Whisker Shutter home screen"></div></div>
     </div>
@@ -72,40 +72,79 @@
     </section>
 
     <section class="block" id="install">
-      <div class="wrap">
+      <div class="wrap" data-tabs>
         <h2>How to install</h2>
-        <p class="sub">Whisker Shutter isn't on Google Play yet, so you install the APK file yourself. It takes about a minute.</p>
-        <ol class="steps">
-          <li>
-            <h3>Download the APK on your phone</h3>
-            <p>Open this page on your Android phone and tap <span class="path">Download for Android</span> above. The file is called <code>Whisker-Shutter-1.0.2.apk</code>.</p>
-            <p>If your browser says the file might be harmful, tap <span class="path">Download anyway</span>. Browsers say this about every APK that doesn't come from Google Play.</p>
-          </li>
-          <li>
-            <h3>Open the file</h3>
-            <p>Tap the download notification, or open your <span class="path">Files</span> (or <span class="path">My Files</span>) app and go to <span class="path">Downloads</span>, then tap the APK.</p>
-          </li>
-          <li>
-            <h3>Allow installs from this app (first time only)</h3>
-            <p>Android asks before an app is allowed to install other apps. When you see <em>"For your security, your phone is not allowed to install unknown apps from this source"</em>:</p>
-            <ul>
-              <li>Tap <span class="path">Settings</span> in that message.</li>
-              <li>Turn on <span class="path">Allow from this source</span>.</li>
-              <li>Press back. The install screen comes back.</li>
-            </ul>
-            <p>You can turn the switch off again once the app is installed.</p>
-          </li>
-          <li>
-            <h3>Tap Install</h3>
-            <p>If <span class="path">Google Play Protect</span> says it doesn't recognize the app, tap <span class="path">More details</span> then <span class="path">Install anyway</span>. Play Protect says this about apps that aren't from the Play Store yet.</p>
-          </li>
-          <li>
-            <h3>Open Whisker Shutter</h3>
-            <p>Tap <span class="path">Open</span>. The first time you pick a photo, allow access to your photos so the app can open and save them.</p>
-          </li>
-        </ol>
-        <div class="callout">
-          <p><strong>Updating:</strong> download the newer APK and install it the same way. It installs over the old version.</p>
+        <p class="sub">Whisker Shutter isn't in the app stores yet, so you install the file yourself.</p>
+        <div class="tabs" role="tablist">
+          <button role="tab" data-tab="android">Android</button>
+          <button role="tab" data-tab="ipad">iPhone and iPad</button>
+        </div>
+        <div class="panel" data-panel="android">
+          <ol class="steps">
+            <li>
+              <h3>Download the APK on your phone</h3>
+              <p>Open this page on your Android phone and tap <span class="path">Download for Android</span> above. The file is called <code>Whisker-Shutter-1.0.2.apk</code>.</p>
+              <p>If your browser says the file might be harmful, tap <span class="path">Download anyway</span>. Browsers say this about every APK that doesn't come from Google Play.</p>
+            </li>
+            <li>
+              <h3>Open the file</h3>
+              <p>Tap the download notification, or open your <span class="path">Files</span> (or <span class="path">My Files</span>) app and go to <span class="path">Downloads</span>, then tap the APK.</p>
+            </li>
+            <li>
+              <h3>Allow installs from this app (first time only)</h3>
+              <p>Android asks before an app is allowed to install other apps. When you see <em>"For your security, your phone is not allowed to install unknown apps from this source"</em>:</p>
+              <ul>
+                <li>Tap <span class="path">Settings</span> in that message.</li>
+                <li>Turn on <span class="path">Allow from this source</span>.</li>
+                <li>Press back. The install screen comes back.</li>
+              </ul>
+              <p>You can turn the switch off again once the app is installed.</p>
+            </li>
+            <li>
+              <h3>Tap Install</h3>
+              <p>If <span class="path">Google Play Protect</span> says it doesn't recognize the app, tap <span class="path">More details</span> then <span class="path">Install anyway</span>. Play Protect says this about apps that aren't from the Play Store yet.</p>
+            </li>
+            <li>
+              <h3>Open Whisker Shutter</h3>
+              <p>Tap <span class="path">Open</span>. The first time you pick a photo, allow access to your photos so the app can open and save them.</p>
+            </li>
+          </ol>
+          <div class="callout">
+            <p><strong>Updating:</strong> download the newer APK and install it the same way. It installs over the old version.</p>
+          </div>
+        </div>
+        <div class="panel" data-panel="ipad" hidden>
+          <div class="callout warn" style="margin-bottom:14px">
+            <p><strong>Before you start:</strong> this early beta is for people who like to try things. It has only been tested on a simulated iPhone and iPad, never on a real one. Apple doesn't allow a normal download, so you install it from a computer with Sideloadly, a free tool that isn't ours. With a free Apple ID it stops opening after 7 days, until you install it again.</p>
+          </div>
+          <ol class="steps">
+            <li>
+              <h3>Download the file on a computer</h3>
+              <p>On a Mac or a Windows PC, <a href="https://github.com/artfred16/releases/releases/download/whisker-v1.0.2/Whisker-Shutter-1.0.2.ipa">download the iPhone and iPad file</a>. It is called <code>Whisker-Shutter-1.0.2.ipa</code>.</p>
+            </li>
+            <li>
+              <h3>Install Sideloadly</h3>
+              <p>Get it from <a href="https://sideloadly.io">sideloadly.io</a> and open it. On Windows it also needs iTunes and iCloud from Apple's website, not the ones from the Microsoft Store. Its page has the links.</p>
+            </li>
+            <li>
+              <h3>Put Whisker Shutter on your iPhone or iPad</h3>
+              <p>Connect it with a cable, unlock it and tap <span class="path">Trust</span>. Drag the <code>.ipa</code> onto Sideloadly, type your Apple ID and press <span class="path">Start</span>. Apple uses the Apple ID to sign the app for you.</p>
+            </li>
+            <li>
+              <h3>Allow it on the iPhone or iPad</h3>
+              <p>Open <span class="path">Settings → General → VPN &amp; Device Management</span>, tap your Apple ID, then <span class="path">Trust</span>. Then open <span class="path">Settings → Privacy &amp; Security → Developer Mode</span>, turn it on and restart when asked.</p>
+            </li>
+            <li>
+              <h3>Open Whisker Shutter</h3>
+              <p>The first time you pick a photo, allow access to your photos so the app can open and save them.</p>
+            </li>
+          </ol>
+          <div class="callout">
+            <p><strong>Your Apple ID:</strong> Sideloadly says it sends your Apple ID and password only to Apple. If you'd rather not type your main one there, use a second Apple ID.</p>
+          </div>
+          <div class="callout">
+            <p><strong>After 7 days, or for a new version:</strong> do step 3 again with the same Apple ID, without deleting the app, so your projects stay. Sideloadly can also renew it for you while your computer is on and can see the iPhone or iPad.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -118,7 +157,7 @@
         <details><summary>Does Whisker Shutter upload my photos?</summary><p>No. Every edit is done on your phone. The app only reads the photo you pick and writes the result to your gallery when you tap Save.</p></details>
         <details><summary>Why can't I save as HEIC?</summary><p>HEIC is supported for opening photos, but Android can't write HEIC files from an app. Save as JPG for the smallest files, or PNG to keep every pixel.</p></details>
         <details><summary>"App not installed" error</summary><p>Make sure you have free space and Android 7.0 or newer. If you installed a test build before, uninstall it first, then install this APK again.</p></details>
-        <details><summary>Is there an iPhone version?</summary><p>Yes, it's coming to the App Store. This page will link to it when it's live.</p></details>
+        <details><summary>Is there an iPhone version?</summary><p>Yes, there is an early beta for iPhones and iPads with iOS or iPadOS 16.4 or newer. You need a computer to install it, and again every 7 days with a free Apple ID. The steps are in <a href="#install">How to install</a>, under iPhone and iPad.</p></details>
       </div>
     </section>
 
@@ -126,7 +165,14 @@
       <div class="wrap">
         <h2>What's new</h2>
         <p class="sub">&nbsp;</p>
-        <h3>Version 1.0.2</h3>
+        <h3>iPhone and iPad 1.0.2, early beta</h3>
+        <p class="date">December 2026</p>
+        <ul>
+          <li>First version for iPhone and iPad, with the same tools as on Android</li>
+          <li>On an iPad held sideways, the photo sits next to its controls</li>
+          <li>You need a computer to install it, see the guide above</li>
+        </ul>
+        <h3 style="margin-top:24px">Version 1.0.2</h3>
         <p class="date">December 15, 2026</p>
         <ul>
           <li>A fresh new look: new app icon and logo</li>
@@ -169,5 +215,6 @@
       <span><a href="https://github.com/artfred16/whisker-shutter">Source code</a> · <a href="https://github.com/artfred16/releases/releases?q=whisker">All versions</a></span>
     </div>
   </footer>
+  <script src="../assets/site.js?v=4"></script>
 </body>
 </html>
