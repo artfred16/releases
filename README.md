@@ -5,7 +5,7 @@ Download page and release files for my apps:
 | App | What it is | Platforms | Page |
 | --- | --- | --- | --- |
 | **Whisker Shutter** | Private, on-device photo editor | Android (iOS soon) | [whisker/](whisker/) |
-| **Monieover** | Quick plus/minus money lists that add themselves up | Android | [monieover/](monieover/) |
+| **Monieover** | Quick plus/minus money lists that add themselves up | Android, iPhone, iPad | [monieover/](monieover/) |
 | **Scratchpawd** | Handwritten notes, and writing on PDF and Word files | Android tablets, iPad and iPhone (Sideloadly), and any browser | [scratchpawd/](scratchpawd/) |
 | **Satchel** | Clipboard manager with rich previews | macOS, Windows, Linux | [satchel/](satchel/) |
 | **Chatabby** | Messenger, WhatsApp, Instagram, Threads, Telegram and Discord accounts side by side, with floating calls | macOS, Windows, Linux | [chatabby/](chatabby/) |
@@ -31,6 +31,7 @@ index.html              Landing page with all the apps
 whisker/index.html      App pages
 whisker/app/            Whisker Shutter in the browser: a beta that no page links to yet. Copied from dist/ in the app's repo after `npm run web:export -- /releases/whisker/app` (branch web)
 monieover/index.html
+monieover/privacy/index.html
 scratchpawd/index.html
 scratchpawd/app/        The web version, copied from dist/ in the app's repo (see its README). Never edit it here
 satchel/index.html
@@ -62,6 +63,7 @@ File names the pages expect for the current versions:
 | --- | --- |
 | `whisker-v1.0.2` | `Whisker-Shutter-1.0.2.apk` |
 | `monieover-v1.0.0-preview.1` | `Monieover-1.0.0-preview.1.apk` |
+| `monieover-v1.1.0` | `Monieover-1.1.0.ipa` (unsigned, for Sideloadly; `scripts/build-ipa.sh` in the app's repo) |
 | `scratchpawd-v0.2.0` | `Scratchpawd-0.2.0.apk` |
 | `scratchpawd-v0.2.1` | `Scratchpawd-0.2.1.ipa` (iPad and iPhone, unsigned, for Sideloadly) |
 | `satchel-v0.1.0` | `Satchel_0.1.0_universal.dmg`, `Satchel_0.1.0_x64-setup.exe`, `Satchel_0.1.0_amd64.AppImage`, `Satchel_0.1.0_amd64.deb` |
