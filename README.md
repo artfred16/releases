@@ -9,7 +9,7 @@ Download page and release files for my apps:
 | **Scratchpawd** | Handwritten notes, and writing on PDF and Word files | Android tablets | [scratchpawd/](scratchpawd/) |
 | **Satchel** | Clipboard manager with rich previews | macOS, Windows, Linux | [satchel/](satchel/) |
 | **Chatabby** | Messenger, WhatsApp, Instagram, Threads, Telegram and Discord accounts side by side, with floating calls | macOS, Windows, Linux | [chatabby/](chatabby/) |
-| **Pawnorama** | Live wallpapers with a gallery of painted scenes: city, nature and cats | macOS, Windows, Linux, Android | [pawnorama/](pawnorama/) |
+| **Pawnorama** | Live wallpapers with a gallery of painted scenes: city, nature and cats | macOS, Windows, Linux, Android, web (for iPad) | [pawnorama/](pawnorama/) |
 | **Purraoke** | Karaoke with a shared queue and phone remotes, by request | Google TV, Android, macOS, Windows, Linux | [purraoke/](purraoke/) |
 | **Meowdo** | To-dos and reminders in the browser toolbar | Chrome extension (Edge, Brave) | [meowdo/](meowdo/) |
 | **Catsnip** | Snip, annotate and OCR screenshots | Chrome extension (Edge, Brave) | [catsnip/](catsnip/) |
@@ -34,6 +34,7 @@ scratchpawd/index.html
 satchel/index.html
 chatabby/index.html
 pawnorama/index.html    Also holds the online gallery the app reads, in pawnorama/gallery/
+pawnorama/web/          The web version, copied from web/ in the app's repo. It plays web.mp4 and web-tall.mp4 in pawnorama/gallery/<id>/
 purraoke/index.html
 meowdo/index.html       Chrome extensions
 catsnip/index.html
@@ -88,6 +89,6 @@ Captions, colors and which screenshots appear are set in `promo/src/apps.ts`; th
 
 ## Screenshots
 
-Phone screenshots come from each app's store folder. The Scratchpawd shots are the real app in an Android tablet emulator with sample notes. The Satchel shots are the real Svelte UI rendered in a browser with sample clipboard items on a mock desktop. The Chatabby shots are the real interface with sample chats (`npm run demo` in its repo); its floating call picture is an illustration. The Pawnorama shots are the real window drawn by the app's own code, placed on its wallpapers with a sample menu bar. The Android ones are plain screenshots from an emulator, the Windows and Linux ones from Windows 11 and Ubuntu 26.04 in virtual machines.
+Phone screenshots come from each app's store folder. The Scratchpawd shots are the real app in an Android tablet emulator with sample notes. The Satchel shots are the real Svelte UI rendered in a browser with sample clipboard items on a mock desktop. The Chatabby shots are the real interface with sample chats (`npm run demo` in its repo); its floating call picture is an illustration. The Pawnorama shots are the real window drawn by the app's own code, placed on its wallpapers with a sample menu bar. The Android ones are plain screenshots from an emulator, the Windows and Linux ones from Windows 11 and Ubuntu 26.04 in virtual machines, and the web version's from its own test (`tools/web-try.mjs`) at iPad size.
 
 The extension shots are 1600×1000 with no captions, since the pages and promos add their own. Meowdo and Catsnip are rendered from the mockups in each repo's `promo/` folder with the headline hidden. Tabbyshot's are the raw captures in its `promo-src/` folder, placed on its indigo gradient. Icons are 512px renders of each repo's `icons/icon.svg` in headless Chrome.

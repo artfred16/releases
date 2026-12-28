@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Pawnorama for iPad and the web</title>
+  <meta name="description" content="Painted scenes that move, full screen in your browser. For iPad, iPhone and any computer. Free, nothing to install.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff7fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#191318" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-title" content="Pawnorama">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="gallery">
+    <header>
+      <h1>Pawnorama</h1>
+      <label class="tool" title="Add your own video">
+        <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span class="sr">Add your own video</span>
+        <input id="add" type="file" accept="video/*" multiple class="sr">
+      </label>
+      <button class="tool" id="open-settings" title="Settings" aria-label="Settings">
+        <svg viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>
+      </button>
+    </header>
+    <aside id="install" hidden>
+      <img src="icon-192.png" alt="" width="44" height="44">
+      <p><strong>Make it an app:</strong> <span id="install-how"></span></p>
+      <button id="install-close" aria-label="Close this tip"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </aside>
+    <nav id="filters" aria-label="Show"></nav>
+    <p id="note" role="status" hidden></p>
+    <section id="cards" aria-label="Wallpapers"></section>
+  </main>
+
+  <div id="player" role="dialog" aria-modal="true" aria-label="Wallpaper" hidden>
+    <div id="track"></div>
+    <div id="clock" hidden><b></b><span></span></div>
+    <p id="broken" hidden>This video can’t be played.</p>
+    <div id="controls">
+      <div class="row">
+        <button data-do="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        <h2 id="playing"></h2>
+      </div>
+      <div class="row">
+        <button data-do="previous" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button data-do="next" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+        <i></i>
+        <button data-do="full" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+        <button data-do="clock" aria-label="Clock" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg></button>
+        <button data-do="still" aria-label="Save a still picture"><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14"/></svg></button>
+      </div>
+    </div>
+  </div>
+
+  <dialog id="settings" aria-labelledby="settings-title">
+    <div class="bar"><h2 id="settings-title">Settings</h2><button data-close>Done</button></div>
+    <h3>While playing</h3>
+    <div class="group">
+      <label class="line">Keep the screen on <input type="checkbox" role="switch" id="awake"></label>
+      <label class="line">Show a clock <input type="checkbox" role="switch" id="show-clock"></label>
+    </div>
+    <p class="hint" id="awake-note">Keeping the screen on uses more battery. Plug in for a long show.</p>
+    <h3>Behind your icons</h3>
+    <div class="group text">
+      <p>A web page can’t play moving wallpapers behind your icons, so Pawnorama plays them full screen while it is open.</p>
+      <p>You can use a still picture instead: play a wallpaper, tap the screen, then tap the arrow at the bottom right.</p>
+      <p>On Mac, Windows, Linux and Android, the <a href="https://artfred16.github.io/releases/pawnorama/" target="_blank" rel="noopener">Pawnorama app</a> does play them behind your icons.</p>
+    </div>
+    <div class="group"><button class="line" id="open-about">About <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </dialog>
+
+  <dialog id="about" aria-labelledby="about-title">
+    <div class="bar"><h2>About</h2><button data-close>Done</button></div>
+    <div class="about">
+      <img src="icon-192.png" alt="" width="112" height="112">
+      <h1 id="about-title">Pawnorama</h1>
+      <p class="tagline">Your desktop, alive.</p>
+      <p class="soft">Version <span id="version"></span>, web</p>
+      <a class="coffee" href="https://buymeacoffee.com/artfred16" target="_blank" rel="noopener"><b>☕ Buy me a coffee</b>Free, no ads. A coffee keeps it going.</a>
+      <div class="group">
+        <a class="line" href="https://artfred16.github.io/releases/pawnorama/" target="_blank" rel="noopener"><span><b>What’s new and downloads</b>New versions are posted here</span><svg viewBox="0 0 24 24"><path d="M8 16L16 8M9 8h7v7"/></svg></a>
+        <a class="line" href="https://artfred16.github.io/" target="_blank" rel="noopener"><span><b>More from Artfred</b>My portfolio and other apps</span><svg viewBox="0 0 24 24"><path d="M8 16L16 8M9 8h7v7"/></svg></a>
+      </div>
+      <p class="soft">No accounts and no tracking. Your own videos stay on this device.</p>
+      <p class="soft">© 2026 Artfred</p>
+    </div>
+  </dialog>
+  <noscript>Pawnorama needs JavaScript to play the wallpapers.</noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
