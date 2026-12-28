@@ -1,7 +1,7 @@
-// Pawnorama in a browser: a moving picture frame for iPad, iPhone and computers. No build step and no libraries.
+// The preview of Pawnorama in a browser. No build step and no libraries.
 import { focusShift, upright, neighbours, nameOf } from "./parts.js";
 
-const VERSION = "0.1.0";
+const VERSION = "0.1.1";
 const GALLERY = new URL("../gallery/", location.href);
 const VIDEOS = "pawnorama-videos"; // the same name as in sw.js
 const $ = (id) => document.getElementById(id);
@@ -336,11 +336,10 @@ $("show-clock").onchange = (e) => { choice.set("showClock", e.target.checked); t
 if (!navigator.wakeLock) { $("awake").checked = false; $("awake").disabled = true; $("awake-note").textContent = "This browser can’t keep the screen on. Change it in your device’s settings instead."; }
 $("add").onchange = (e) => { const files = [...e.target.files]; e.target.value = ""; if (files.length) addVideos(files); };
 
-if (!isApp && device !== "device" && !choice.get("tipClosed", false)) {
-  $("install-how").textContent = "tap Share, then Add to Home Screen. It opens full screen, with its own icon.";
+if (!choice.get("previewTipClosed", false)) {
   $("install").hidden = false;
 }
-$("install-close").onclick = () => { choice.set("tipClosed", true); $("install").hidden = true; };
+$("install-close").onclick = () => { choice.set("previewTipClosed", true); $("install").hidden = true; };
 
 navigator.serviceWorker?.register("sw.js", { type: "module" }).catch(() => {});
 tick(); await loadOwn(); show(); await loadGallery();
