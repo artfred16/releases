@@ -6,7 +6,7 @@ Download page and release files for my apps:
 | --- | --- | --- | --- |
 | **Whisker Shutter** | Private, on-device photo editor | Android (iOS soon) | [whisker/](whisker/) |
 | **Monieover** | Quick plus/minus money lists that add themselves up | Android | [monieover/](monieover/) |
-| **Scratchpawd** | Handwritten notes, and writing on PDF and Word files | Android tablets, and any browser | [scratchpawd/](scratchpawd/) |
+| **Scratchpawd** | Handwritten notes, and writing on PDF and Word files | Android tablets, iPad and iPhone (Sideloadly), and any browser | [scratchpawd/](scratchpawd/) |
 | **Satchel** | Clipboard manager with rich previews | macOS, Windows, Linux | [satchel/](satchel/) |
 | **Chatabby** | Messenger, WhatsApp, Instagram, Threads, Telegram and Discord accounts side by side, with floating calls | macOS, Windows, Linux | [chatabby/](chatabby/) |
 | **Pawnorama** | Live wallpapers with a gallery of painted scenes: city, nature and cats | macOS, Windows, Linux, Android, iPad (early beta) | [pawnorama/](pawnorama/) |
@@ -49,7 +49,7 @@ scripts/publish.sh      Creates a release and uploads build files
 
 ## Publishing a new version
 
-1. Build the app (EAS for the Whisker Shutter and Monieover APKs; a signed local Gradle build for Scratchpawd; `npm run tauri build` or the Satchel CI for Satchel; Chatabby's and Pawnorama's `RELEASING.md`; `./build.sh` in the extension's repo for the `.zip`).
+1. Build the app (EAS for the Whisker Shutter and Monieover APKs; a signed local Gradle build for the Scratchpawd APK and `scripts/ipa.sh` in its repo for the `.ipa`; `npm run tauri build` or the Satchel CI for Satchel; Chatabby's and Pawnorama's `RELEASING.md`; `./build.sh` in the extension's repo for the `.zip`).
 2. Upload the files:
    ```sh
    scripts/publish.sh whisker 1.0.2 path/to/Whisker-Shutter-1.0.2.apk
@@ -63,6 +63,7 @@ File names the pages expect for the current versions:
 | `whisker-v1.0.2` | `Whisker-Shutter-1.0.2.apk` |
 | `monieover-v1.0.0-preview.1` | `Monieover-1.0.0-preview.1.apk` |
 | `scratchpawd-v0.2.0` | `Scratchpawd-0.2.0.apk` |
+| `scratchpawd-v0.2.1` | `Scratchpawd-0.2.1.ipa` (iPad and iPhone, unsigned, for Sideloadly) |
 | `satchel-v0.1.0` | `Satchel_0.1.0_universal.dmg`, `Satchel_0.1.0_x64-setup.exe`, `Satchel_0.1.0_amd64.AppImage`, `Satchel_0.1.0_amd64.deb` |
 | `chatabby-v0.1.6` | `Chatabby-0.1.6-mac-universal.dmg`, `Chatabby-0.1.6-win-x64.exe`, `Chatabby-0.1.6-linux-x86_64.AppImage`, `Chatabby-0.1.6-linux-amd64.deb` |
 | `pawnorama-v0.2.0` | `Pawnorama-0.2.0-universal.dmg`, `Pawnorama-0.2.0-windows-setup.exe`, `Pawnorama-0.2.0-linux-amd64.deb`, `Pawnorama-0.2.0.apk` |
