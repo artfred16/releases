@@ -25,12 +25,12 @@
         <p class="tagline">Handwritten notes, every feature free</p>
         <p class="lede">A notebook for your tablet. Write with a pen or your finger, open a PDF or Word worksheet and answer right on it, and record the class while you write. Nothing is locked, and there is no account to make.</p>
         <div class="cta">
-          <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/scratchpawd-v0.2.0/Scratchpawd-0.2.0.apk">
+          <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/scratchpawd-v0.2.1/Scratchpawd-0.2.1.apk">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.48l1.84-3.18a.4.4 0 00-.7-.4l-1.86 3.22a11.4 11.4 0 00-9.76 0L5.26 5.9a.4.4 0 00-.7.4L6.4 9.48A10.8 10.8 0 001 18h22a10.8 10.8 0 00-5.4-8.52zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>
-            <span class="lbl">Download for Android<small>APK · version 0.2.0 beta</small></span>
+            <span class="lbl">Download for Android<small>APK · version 0.2.1 beta</small></span>
           </a>
           <a class="btn ghost" href="#ipad"><span class="lbl">Get it for iPad and iPhone<small>Needs a computer · 0.2.1 early beta</small></span></a>
-          <a class="btn ghost" href="app/"><span class="lbl">Open in browser<small>iPad and computers · 0.2.0 beta</small></span></a>
+          <a class="btn ghost" href="app/"><span class="lbl">Open in browser<small>iPad and computers · 0.2.1 beta</small></span></a>
           <a class="btn ghost" href="#install">How to install</a>
         </div>
         <p class="fine">Free · Android 7.0 or newer, iPadOS or iOS 16.4 or newer, or a current browser · Made for tablets · No ads</p>
@@ -76,13 +76,20 @@
     </section>
 
     <section class="block" id="install">
-      <div class="wrap">
-        <h2>How to install on Android</h2>
+      <div class="wrap" data-tabs>
+        <h2>How to install</h2>
+        <p class="sub">Pick your device. In a browser there is nothing to install.</p>
+        <div class="tabs" role="tablist">
+          <button role="tab" data-tab="android">Android</button>
+          <button role="tab" data-tab="ipad">iPad and iPhone</button>
+          <button role="tab" data-tab="browser">Browser</button>
+        </div>
+        <div class="panel" data-panel="android" id="android" style="scroll-margin-top:230px">
         <p class="sub">Scratchpawd isn't on Google Play, so you install the APK file yourself. It takes about a minute.</p>
         <ol class="steps">
           <li>
             <h3>Download the APK on your tablet</h3>
-            <p>Open this page on your Android tablet and tap <span class="path">Download for Android</span> above. The file is called <code>Scratchpawd-0.2.0.apk</code>.</p>
+            <p>Open this page on your Android tablet and tap <span class="path">Download for Android</span> above. The file is called <code>Scratchpawd-0.2.1.apk</code>.</p>
             <p>If your browser says the file might be harmful, tap <span class="path">Download anyway</span>. Browsers say this about every APK that doesn't come from Google Play.</p>
           </li>
           <li>
@@ -111,12 +118,9 @@
         <div class="callout">
           <p><strong>Updating:</strong> download the newer APK and install it the same way. It installs over the old version and your notes stay. Save a backup first anyway, in <span class="path">Settings</span>.</p>
         </div>
-      </div>
-    </section>
+        </div>
 
-    <section class="block" id="ipad">
-      <div class="wrap">
-        <h2>Install on an iPad or iPhone</h2>
+        <div class="panel" data-panel="ipad" id="ipad" style="scroll-margin-top:230px" hidden>
         <p class="sub">With Sideloadly and a computer. An early beta.</p>
         <div class="callout warn" style="margin-bottom:14px">
           <p><strong>Before you start:</strong> this one is for people who like to try things. It has only been tested on a simulated iPad and iPhone, never on a real one or with an Apple Pencil, and recording could not be tested at all. Apple doesn't allow a normal download, so you install it from a computer with Sideloadly, a free tool that isn't mine. With a free Apple ID it stops opening after 7 days, until you install it again. If that is too much work, <a href="#browser">use it in the browser</a>.</p>
@@ -150,12 +154,9 @@
         <div class="callout">
           <p><strong>Your Apple ID:</strong> Sideloadly says it sends your Apple ID and password only to Apple. If you'd rather not type your main one there, use a second Apple ID.</p>
         </div>
-      </div>
-    </section>
+        </div>
 
-    <section class="block" id="browser">
-      <div class="wrap">
-        <h2>Use it in a browser</h2>
+        <div class="panel" data-panel="browser" id="browser" style="scroll-margin-top:230px" hidden>
         <p class="sub">For iPad and computers. There is nothing to install.</p>
         <ol class="steps">
           <li>
@@ -171,6 +172,7 @@
             <p>Your notes are kept only in that browser, on that device. Clearing its website data deletes them. In <span class="path">Settings</span>, tap <span class="path">Download a backup</span> often. The file also opens in the Android, iPad and iPhone apps.</p>
           </li>
         </ol>
+        </div>
       </div>
     </section>
 
@@ -187,7 +189,7 @@
         <details><summary>Do I need a pen?</summary><p>No, you can write with your finger. Pressure works only with a pen that supports it.</p></details>
         <details><summary>"App not installed" error</summary><p>Make sure you have free space and Android 7.0 or newer. If you had a test build before, open it and save a backup, uninstall it, install this APK, then restore the backup.</p></details>
         <details><summary>Is there an iPad version?</summary><p>Yes, two: <a href="#browser">in the browser</a>, with nothing to install, or <a href="#ipad">the app</a>, which needs a computer to install and again every 7 days. The app can also turn your handwriting into a font. There is no App Store version.</p></details>
-        <details><summary>What is different in the browser?</summary><p>It can't search your handwriting or turn it into typed text. Almost everything else is the same.</p></details>
+        <details><summary>What is different in the browser?</summary><p>It can't search your handwriting, turn it into typed text or change it into a font. Almost everything else is the same.</p></details>
       </div>
     </section>
 
@@ -195,12 +197,13 @@
       <div class="wrap">
         <h2>What's new</h2>
         <p class="sub">&nbsp;</p>
-        <h3>iPad and iPhone 0.2.1, early beta</h3>
+        <h3>Version 0.2.1 beta</h3>
         <p class="date">December 28, 2026</p>
         <ul>
-          <li>New: Scratchpawd as an app for iPad and iPhone, installed with Sideloadly</li>
-          <li>Circle your handwriting, pick a font, and it changes right on the page</li>
+          <li>New: Scratchpawd as an app for iPad and iPhone, installed with Sideloadly (early beta)</li>
+          <li>Circle your handwriting, pick a font, and it changes right on the page (in the apps, not in the browser)</li>
           <li>A mark shows where the pen will touch while it hovers, on devices and pens that support it</li>
+          <li>Fixed: letters could get mixed up when typing in the Add text box on a keyboard</li>
         </ul>
         <h3 style="margin-top:24px">Version 0.2.0 beta</h3>
         <p class="date">December 28, 2026</p>
@@ -244,5 +247,6 @@
       <span><a href="https://github.com/artfred16/releases/issues">Report a bug</a> · <a href="https://github.com/artfred16/releases/releases?q=scratchpawd">All versions</a></span>
     </div>
   </footer>
+  <script src="../assets/site.js?v=5"></script>
 </body>
 </html>

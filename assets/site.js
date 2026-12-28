@@ -12,4 +12,13 @@ document.querySelectorAll('[data-tabs]').forEach((root) => {
   const apple = /iPhone|iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)
   const guess = apple && buttons.some((b) => b.dataset.tab === 'ipad') ? 'ipad' : /Android/.test(ua) ? 'android' : /Windows/.test(ua) ? 'windows' : /Linux/.test(ua) ? 'linux' : 'macos'
   show(buttons.some((b) => b.dataset.tab === guess) ? guess : buttons[0].dataset.tab)
+  // A link to a panel, such as #ipad, opens its tab first.
+  const follow = (hash) => {
+    const panel = panels.find((p) => p.id && '#' + p.id === hash)
+    if (panel) show(panel.dataset.panel)
+    return panel
+  }
+  document.addEventListener('click', (e) => follow(e.target.closest('a[href^="#"]')?.getAttribute('href')))
+  addEventListener('hashchange', () => follow(location.hash)?.scrollIntoView())
+  if (location.hash) follow(location.hash)?.scrollIntoView()
 })
