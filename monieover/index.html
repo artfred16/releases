@@ -24,12 +24,10 @@
         <p class="tagline">Plus, minus, monieover.</p>
         <p class="lede">The quickest way to jot down money: what came in, what went out, and what's left over. Type an amount and a short note, use "-" for money going out, and Monieover adds it all up as you type. No formulas, no setup, no sign-up.</p>
         <div class="cta">
-          <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/monieover-v1.0.0-preview.1/Monieover-1.0.0-preview.1.apk">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.48l1.84-3.18a.4.4 0 00-.7-.4l-1.86 3.22a11.4 11.4 0 00-9.76 0L5.26 5.9a.4.4 0 00-.7.4L6.4 9.48A10.8 10.8 0 001 18h22a10.8 10.8 0 00-5.4-8.52zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>
-            <span class="lbl">Download for Android<small>APK · 1.0.0 preview 1</small></span>
+          <a class="btn primary" href="#download">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+            <span class="lbl">Download<small>Android, iPhone and iPad</small></span>
           </a>
-          <a class="btn primary" href="#web"><span class="lbl">Use on iPhone and iPad<small>Web app · 1.1.0 beta · nothing to download</small></span></a>
-          <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/monieover-v1.1.0/Monieover-1.1.0.ipa"><span class="lbl">iPhone and iPad file<small>IPA · 1.1.0 beta · needs a computer</small></span></a>
           <a class="btn ghost" href="#install">How to install</a>
         </div>
         <p class="fine">Free · Android 7.0 or newer · iPhone and iPad with iOS 16.4 or newer · Not in the app stores yet</p>
@@ -73,99 +71,125 @@
       </div>
     </section>
 
+    <section class="block" id="download">
+      <div class="wrap">
+        <h2>Download</h2>
+        <p class="sub">Pick your device, then follow the install guide below.</p>
+        <div class="downloads">
+          <div class="dl">
+            <div class="os">🤖</div>
+            <div><strong>Android</strong><span>Version 1.0.0 preview 1 · Android 7.0 or newer · <code>.apk</code></span></div>
+            <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/monieover-v1.0.0-preview.1/Monieover-1.0.0-preview.1.apk">Download for Android</a>
+          </div>
+          <div class="dl">
+            <div class="os">📱</div>
+            <div><strong>iPhone and iPad</strong><span>Version 1.1.0 beta · iOS 16.4 or newer · web app for your Home Screen</span></div>
+            <a class="btn primary" href="https://monieover.pages.dev/">Open the web app</a>
+          </div>
+          <div class="dl">
+            <div class="os">💻</div>
+            <div><strong>iPhone and iPad (Sideloadly)</strong><span>Version 1.1.0 beta · iOS 16.4 or newer · needs a computer · <code>.ipa</code></span></div>
+            <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/monieover-v1.1.0/Monieover-1.1.0.ipa">Download .ipa</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="block" id="install">
-      <div class="wrap">
-        <h2>How to install on Android</h2>
-        <p class="sub">Monieover isn't on Google Play yet, so you install the APK file yourself. It takes about a minute.</p>
-        <ol class="steps">
-          <li>
-            <h3>Download the APK on your phone</h3>
-            <p>Open this page on your Android phone and tap <span class="path">Download for Android</span> above. The file is called <code>Monieover-1.0.0-preview.1.apk</code> (about 100 MB, so Wi-Fi helps).</p>
-            <p>If your browser says the file might be harmful, tap <span class="path">Download anyway</span>. Browsers say this about every APK that doesn't come from Google Play.</p>
-          </li>
-          <li>
-            <h3>Open the file</h3>
-            <p>Tap the download notification, or open your <span class="path">Files</span> (or <span class="path">My Files</span>) app, go to <span class="path">Downloads</span> and tap the APK.</p>
-          </li>
-          <li>
-            <h3>Allow installs from this app (first time only)</h3>
-            <p>When Android says your phone <em>"is not allowed to install unknown apps from this source"</em>:</p>
-            <ul>
-              <li>Tap <span class="path">Settings</span> in that message.</li>
-              <li>Turn on <span class="path">Allow from this source</span>.</li>
-              <li>Press back to return to the install screen.</li>
-            </ul>
-          </li>
-          <li>
-            <h3>Tap Install</h3>
-            <p>If <span class="path">Google Play Protect</span> warns that it doesn't recognize the app, tap <span class="path">More details</span> then <span class="path">Install anyway</span>.</p>
-          </li>
-          <li>
-            <h3>Open Monieover and make your first sheet</h3>
-            <p>A short welcome screen explains the basics. Tap <span class="path">+</span>, give the sheet a title, and start typing amounts.</p>
-          </li>
-        </ol>
-        <div class="callout">
-          <p><strong>Updating:</strong> download the newer APK and install it over this one. Your sheets are kept.</p>
-          <p><strong>Something went wrong?</strong> Go to <span class="path">Settings → Error log</span> and tap <span class="path">Share log</span> to send it. Nothing is sent automatically.</p>
+      <div class="wrap" data-tabs>
+        <h2>How to install</h2>
+        <div class="tabs" role="tablist">
+          <button role="tab" data-tab="android">Android</button>
+          <button role="tab" data-tab="ipad">iPhone and iPad</button>
+          <button role="tab" data-tab="sideloadly">Sideloadly</button>
         </div>
-      </div>
-    </section>
 
-    <section class="block" id="web">
-      <div class="wrap">
-        <h2>iPhone and iPad: add it to your Home Screen</h2>
-        <p class="sub">The easy way, and the one to pick if you're not sure. No computer, no Apple ID and nothing to renew.</p>
-        <ol class="steps">
-          <li>
-            <h3>Open Monieover in Safari</h3>
-            <p>On your iPhone or iPad, go to <a href="https://monieover.pages.dev/">monieover.pages.dev</a>.</p>
-          </li>
-          <li>
-            <h3>Add it to the Home Screen</h3>
-            <p>Tap <span class="path">Share</span>, then <span class="path">Add to Home Screen</span>, then <span class="path">Add</span>.</p>
-          </li>
-          <li>
-            <h3>Open it from there</h3>
-            <p>It opens like any other app, and also without internet after the first time.</p>
-          </li>
-        </ol>
-        <div class="callout">
-          <p><strong>Your sheets stay on your device.</strong> Removing Monieover from the Home Screen deletes them, so now and then save a backup in <span class="path">Settings → Save a backup</span>.</p>
-          <p><strong>This is a beta.</strong> It hasn't been tried on a real iPhone or iPad yet. If something looks wrong, <a href="https://github.com/artfred16/releases/issues">tell me about it</a>.</p>
+        <div class="panel" data-panel="android">
+          <p class="sub">Monieover isn't on Google Play yet, so you install the APK file yourself. It takes about a minute.</p>
+          <ol class="steps">
+            <li>
+              <h3>Download the APK on your phone</h3>
+              <p>Open this page on your Android phone and tap <span class="path">Download for Android</span> above. The file is called <code>Monieover-1.0.0-preview.1.apk</code> (about 100 MB, so Wi-Fi helps).</p>
+              <p>If your browser says the file might be harmful, tap <span class="path">Download anyway</span>. Browsers say this about every APK that doesn't come from Google Play.</p>
+            </li>
+            <li>
+              <h3>Open the file</h3>
+              <p>Tap the download notification, or open your <span class="path">Files</span> (or <span class="path">My Files</span>) app, go to <span class="path">Downloads</span> and tap the APK.</p>
+            </li>
+            <li>
+              <h3>Allow installs from this app (first time only)</h3>
+              <p>When Android says your phone <em>"is not allowed to install unknown apps from this source"</em>:</p>
+              <ul>
+                <li>Tap <span class="path">Settings</span> in that message.</li>
+                <li>Turn on <span class="path">Allow from this source</span>.</li>
+                <li>Press back to return to the install screen.</li>
+              </ul>
+            </li>
+            <li>
+              <h3>Tap Install</h3>
+              <p>If <span class="path">Google Play Protect</span> warns that it doesn't recognize the app, tap <span class="path">More details</span> then <span class="path">Install anyway</span>.</p>
+            </li>
+            <li>
+              <h3>Open Monieover and make your first sheet</h3>
+              <p>A short welcome screen explains the basics. Tap <span class="path">+</span>, give the sheet a title, and start typing amounts.</p>
+            </li>
+          </ol>
+          <div class="callout">
+            <p><strong>Updating:</strong> download the newer APK and install it over this one. Your sheets are kept.</p>
+            <p><strong>Something went wrong?</strong> Go to <span class="path">Settings → Error log</span> and tap <span class="path">Share log</span> to send it. Nothing is sent automatically.</p>
+          </div>
         </div>
-      </div>
-    </section>
 
-    <section class="block" id="iphone">
-      <div class="wrap">
-        <h2>iPhone and iPad: install the file with Sideloadly</h2>
-        <p class="sub">For people who would rather have an installed app than the <a href="#web">Home Screen version</a>. Monieover isn't in the App Store yet. With a computer and the free tool Sideloadly you can put it on your own device. With a free Apple ID you do step 3 again every 7 days.</p>
-        <ol class="steps">
-          <li>
-            <h3>Get Sideloadly and the file</h3>
-            <p>On a Mac or Windows PC, install <a href="https://sideloadly.io">Sideloadly</a>, a tool made by others, and download <a href="https://github.com/artfred16/releases/releases/download/monieover-v1.1.0/Monieover-1.1.0.ipa">Monieover-1.1.0.ipa</a>. Windows also needs iTunes and iCloud from Apple's website, not the ones from the Microsoft Store.</p>
-          </li>
-          <li>
-            <h3>Connect your iPhone or iPad</h3>
-            <p>Use a cable, unlock the device and tap <span class="path">Trust</span>.</p>
-          </li>
-          <li>
-            <h3>Install it with your Apple ID</h3>
-            <p>Drag the file onto Sideloadly, type your Apple ID and press <span class="path">Start</span>. Apple requires every app to be signed, and Sideloadly does that with your Apple ID. If you'd rather not use your main one, make a separate free Apple ID.</p>
-          </li>
-          <li>
-            <h3>Allow it on the device</h3>
-            <p>In <span class="path">Settings → General → VPN &amp; Device Management</span>, tap your Apple ID, then <span class="path">Trust</span>. Then turn on <span class="path">Settings → Privacy &amp; Security → Developer Mode</span> and restart when asked.</p>
-          </li>
-          <li>
-            <h3>Open Monieover</h3>
-            <p>Make your first sheet, and now and then save a backup in <span class="path">Settings → Save a backup</span>.</p>
-          </li>
-        </ol>
-        <div class="callout">
-          <p><strong>After 7 days</strong> the app stops opening until you do step 3 again. Use the same Apple ID and <strong>don't delete the app first</strong>: your sheets are kept only if you install over it. Sideloadly can also renew it by itself while your computer is on and can see the device.</p>
-          <p><strong>This is a beta.</strong> It has been tried on simulated iPhones and iPads, not on a real one yet. If something looks wrong, <a href="https://github.com/artfred16/releases/issues">tell me about it</a>.</p>
+        <div class="panel" data-panel="ipad">
+          <p class="sub">The easy way, and the one to pick if you're not sure. No computer, no Apple ID and nothing to renew.</p>
+          <ol class="steps">
+            <li>
+              <h3>Open Monieover in Safari</h3>
+              <p>On your iPhone or iPad, go to <a href="https://monieover.pages.dev/">monieover.pages.dev</a>.</p>
+            </li>
+            <li>
+              <h3>Add it to the Home Screen</h3>
+              <p>Tap <span class="path">Share</span>, then <span class="path">Add to Home Screen</span>, then <span class="path">Add</span>.</p>
+            </li>
+            <li>
+              <h3>Open it from there</h3>
+              <p>It opens like any other app, and also without internet after the first time.</p>
+            </li>
+          </ol>
+          <div class="callout">
+            <p><strong>Your sheets stay on your device.</strong> Removing Monieover from the Home Screen deletes them, so now and then save a backup in <span class="path">Settings → Save a backup</span>.</p>
+            <p><strong>This is a beta.</strong> It hasn't been tried on a real iPhone or iPad yet. If something looks wrong, <a href="https://github.com/artfred16/releases/issues">tell me about it</a>.</p>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="sideloadly">
+          <p class="sub">For people who would rather have an installed app than the Home Screen version. Monieover isn't in the App Store yet. With a computer and the free tool Sideloadly you can put it on your own device. With a free Apple ID you do step 3 again every 7 days.</p>
+          <ol class="steps">
+            <li>
+              <h3>Get Sideloadly and the file</h3>
+              <p>On a Mac or Windows PC, install <a href="https://sideloadly.io">Sideloadly</a>, a tool made by others, and download <a href="https://github.com/artfred16/releases/releases/download/monieover-v1.1.0/Monieover-1.1.0.ipa">Monieover-1.1.0.ipa</a>. Windows also needs iTunes and iCloud from Apple's website, not the ones from the Microsoft Store.</p>
+            </li>
+            <li>
+              <h3>Connect your iPhone or iPad</h3>
+              <p>Use a cable, unlock the device and tap <span class="path">Trust</span>.</p>
+            </li>
+            <li>
+              <h3>Install it with your Apple ID</h3>
+              <p>Drag the file onto Sideloadly, type your Apple ID and press <span class="path">Start</span>. Apple requires every app to be signed, and Sideloadly does that with your Apple ID. If you'd rather not use your main one, make a separate free Apple ID.</p>
+            </li>
+            <li>
+              <h3>Allow it on the device</h3>
+              <p>In <span class="path">Settings → General → VPN &amp; Device Management</span>, tap your Apple ID, then <span class="path">Trust</span>. Then turn on <span class="path">Settings → Privacy &amp; Security → Developer Mode</span> and restart when asked.</p>
+            </li>
+            <li>
+              <h3>Open Monieover</h3>
+              <p>Make your first sheet, and now and then save a backup in <span class="path">Settings → Save a backup</span>.</p>
+            </li>
+          </ol>
+          <div class="callout">
+            <p><strong>After 7 days</strong> the app stops opening until you do step 3 again. Use the same Apple ID and <strong>don't delete the app first</strong>: your sheets are kept only if you install over it. Sideloadly can also renew it by itself while your computer is on and can see the device.</p>
+            <p><strong>This is a beta.</strong> It has been tried on simulated iPhones and iPads, not on a real one yet. If something looks wrong, <a href="https://github.com/artfred16/releases/issues">tell me about it</a>.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -224,5 +248,6 @@
       <span><a href="privacy/">Privacy</a> · <a href="https://github.com/artfred16/releases/releases?q=monieover">All versions</a></span>
     </div>
   </footer>
+  <script src="../assets/site.js"></script>
 </body>
 </html>
