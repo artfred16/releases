@@ -1,7 +1,8 @@
 // Makes the web version open and play without internet: the page itself, the pictures seen so far, and the videos people keep.
-import { range } from "./parts.js";
+import { range, galleryFor } from "./parts.js";
+const HERE = new URL("./", location.href).href, GALLERY = galleryFor(location.href).href;
 const PAGE = "pawnorama-page-1", PICTURES = "pawnorama-pictures", VIDEOS = "pawnorama-videos";
-const FILES = ["./", "style.css", "app.js", "parts.js", "manifest.webmanifest", "icon-180.png", "icon-192.png", "../gallery/index.json"];
+const FILES = ["./", "style.css", "app.js", "parts.js", "manifest.webmanifest", "icon-180.png", "icon-192.png", `${GALLERY}index.json`];
 
 addEventListener("install", (e) => { skipWaiting(); e.waitUntil(caches.open(PAGE).then((c) => c.addAll(FILES))); });
 addEventListener("activate", (e) => e.waitUntil(Promise.all([clients.claim(),
@@ -9,10 +10,10 @@ addEventListener("activate", (e) => e.waitUntil(Promise.all([clients.claim(),
 
 addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
-  if (e.request.method !== "GET" || url.origin !== location.origin) return;
+  if (e.request.method !== "GET" || !(url.href.startsWith(HERE) || url.href.startsWith(GALLERY))) return;
   if (url.pathname.endsWith(".mp4")) { if (e.request.cache !== "no-store") e.respondWith(video(e.request)); }
-  else if (/\/gallery\/.*\.jpg$/.test(url.pathname)) e.respondWith(newest(e.request, PICTURES));
-  else if (url.pathname.startsWith(new URL("./", location.href).pathname) || url.pathname.endsWith("/gallery/index.json")) e.respondWith(newest(e.request, PAGE));
+  else if (url.href.startsWith(GALLERY) && url.pathname.endsWith(".jpg")) e.respondWith(newest(e.request, PICTURES));
+  else e.respondWith(newest(e.request, PAGE));
 });
 
 /** From the internet, and remembered. Without internet, the last one. */

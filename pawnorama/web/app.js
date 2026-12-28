@@ -1,8 +1,8 @@
 // The preview of Pawnorama in a browser. No build step and no libraries.
-import { focusShift, upright, neighbours, nameOf } from "./parts.js";
+import { focusShift, upright, neighbours, nameOf, galleryFor } from "./parts.js";
 
-const VERSION = "0.1.1";
-const GALLERY = new URL("../gallery/", location.href);
+const VERSION = "0.1.2";
+const GALLERY = galleryFor(location.href);
 const VIDEOS = "pawnorama-videos"; // the same name as in sw.js
 const $ = (id) => document.getElementById(id);
 const make = (tag, props = {}, ...inside) => { const e = Object.assign(document.createElement(tag), props); e.append(...inside); return e; };
@@ -178,7 +178,7 @@ const images = new Map(); // picture address → its element, used again so that
 
 function card(frame) {
   const small = (name, path, act) => { const b = make("button", { className: "small", title: name, onclick: act }, icon(path)); b.setAttribute("aria-label", `${name}: ${frame.title}`); return b; };
-  const { still } = look(frame), image = images.get(still) ?? make("img", { src: still, alt: "", loading: "lazy", decoding: "async" });
+  const { still } = look(frame), image = images.get(still) ?? make("img", { crossOrigin: "anonymous", src: still, alt: "", loading: "lazy", decoding: "async" });
   images.set(still, image);
   image.style.objectPosition = `${look(frame).focusX * 100}% 50%`;
   const open = make("button", { className: "open", onclick: () => play(frame.id) }, image);
@@ -226,7 +226,7 @@ function empty() { track.querySelectorAll("video").forEach((v) => { v.pause(); v
 function place(element, l) { element.style.objectPosition = `${focusShift(l.focusX, l.ratio, innerWidth / innerHeight) * 100}% 50%`; }
 
 function page(frame, step) {
-  const l = look(frame), image = make("img", { src: l.still, alt: "" }); place(image, l);
+  const l = look(frame), image = make("img", { crossOrigin: "anonymous", src: l.still, alt: "" }); place(image, l);
   const div = make("div", { className: "page" }, image); div.style.transform = `translateX(${step * 100}%)`;
   return div;
 }
@@ -237,7 +237,7 @@ function fill() {
   track.append(page(current, 0)); if (near) track.append(page(near[0], -1), page(near[1], 1));
   for (const b of ["previous", "next"]) $("controls").querySelector(`[data-do=${b}]`).hidden = !near;
   $("playing").textContent = current.title; $("broken").hidden = true;
-  const l = look(current), video = make("video", { muted: true, loop: true, playsInline: true, autoplay: true, src: l.video });
+  const l = look(current), video = make("video", { crossOrigin: "anonymous", muted: true, loop: true, playsInline: true, autoplay: true, src: l.video }); // crossOrigin: a still can be saved only if the gallery allows it
   video.setAttribute("muted", ""); video.disableRemotePlayback = true; place(video, l);
   video.onplaying = () => video.classList.add("on");
   let tries = 0;

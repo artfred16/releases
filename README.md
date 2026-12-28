@@ -37,7 +37,7 @@ scratchpawd/app/        The web version, copied from dist/ in the app's repo (se
 satchel/index.html
 chatabby/index.html
 pawnorama/index.html    Also holds the online gallery the app reads, in pawnorama/gallery/
-pawnorama/web/          The preview in the browser, copied from web/ in the app's repo. It plays web.mp4 and web-tall.mp4 in pawnorama/gallery/<id>/
+pawnorama/web/          The first address of the preview in the browser, now at https://pawnorama.pages.dev. Both use the wallpapers here. Copied from web/ in the app's repo. It plays web.mp4 and web-tall.mp4 in pawnorama/gallery/<id>/
 purraoke-web/index.html Links to the live site
 meowdo/index.html       Chrome extensions
 catsnip/index.html
