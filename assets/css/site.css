@@ -234,3 +234,8 @@ section.support.home { border-top: 0; padding-top: 0; padding-bottom: 64px; }
   .top nav a.coffee { padding: 5px 9px; font-size: 0.85rem; }
 }
 section.support.home > .wrap { padding: 0; max-width: none; }
+
+/* QR code beside a short text. Hidden on phones, where there is nothing to scan it with. */
+.scan { display: flex; align-items: center; gap: 22px; }
+.scan img { flex: none; border-radius: 12px; }
+@media (max-width: 700px) { .scan { display: none; } }
