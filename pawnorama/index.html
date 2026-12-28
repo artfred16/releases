@@ -29,7 +29,6 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
             <span class="lbl">Download<small>version 0.2.1 beta</small></span>
           </a>
-          <a class="btn ghost" href="web/">Live preview</a>
           <a class="btn ghost" href="#install">How to install</a>
         </div>
         <p class="fine">Free · macOS 14+ · Windows 10 and 11 · Linux · Android 8+ · iPad (early beta) · No tracking</p>
@@ -100,7 +99,7 @@
     <section class="block" id="download">
       <div class="wrap">
         <h2>Download</h2>
-        <p class="sub">Version 0.2.1 beta. Download it, then follow the install guide below. Just looking? <a href="web/">Preview the wallpapers in your browser</a>.</p>
+        <p class="sub">Version 0.2.1 beta. Pick your device, then follow the install guide below. Just looking? Try the preview in your browser.</p>
         <div class="downloads">
           <div class="dl">
             <div class="os">🖥️</div>
@@ -110,22 +109,27 @@
           <div class="dl">
             <div class="os">🪟</div>
             <div><strong>Windows</strong><span>Windows 11 or 10, 64-bit · installs just for you, no administrator needed · 125 MB · <code>.exe</code></span></div>
-            <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/pawnorama-v0.2.1/Pawnorama-0.2.1-windows-setup.exe">Download for Windows</a>
+            <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/pawnorama-v0.2.1/Pawnorama-0.2.1-windows-setup.exe">Download for Windows</a>
           </div>
           <div class="dl">
             <div class="os">🐧</div>
             <div><strong>Linux</strong><span>Ubuntu 22.04, Linux Mint 21, Debian 12 or newer · Intel and AMD, 64-bit · 124 MB · <code>.deb</code></span></div>
-            <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/pawnorama-v0.2.1/Pawnorama-0.2.1-linux-amd64.deb">Download for Linux</a>
+            <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/pawnorama-v0.2.1/Pawnorama-0.2.1-linux-amd64.deb">Download for Linux</a>
           </div>
           <div class="dl">
             <div class="os">🤖</div>
             <div><strong>Android</strong><span>Tablets and phones · Android 8 or newer · less than 1 MB, wallpapers download when you pick them · <code>.apk</code></span></div>
-            <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/pawnorama-v0.2.1/Pawnorama-0.2.1.apk">Download for Android</a>
+            <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/pawnorama-v0.2.1/Pawnorama-0.2.1.apk">Download for Android</a>
           </div>
           <div class="dl">
             <div class="os">🖼️</div>
-            <div><strong>iPad and iPhone, early beta</strong><span>iPadOS or iOS 17 or newer · needs a computer to install, and again every 7 days · not yet tried on a real device · 122 MB · <code>.ipa</code></span></div>
-            <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/pawnorama-v0.2.1/Pawnorama-0.2.1.ipa">Download for iPad</a>
+            <div><strong>iPad and iPhone, early beta</strong><span>iPadOS or iOS 17 or newer · <a href="#ipad">needs a computer to install</a>, and again every 7 days · not yet tried on a real device · 122 MB · <code>.ipa</code></span></div>
+            <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/pawnorama-v0.2.1/Pawnorama-0.2.1.ipa">Download for iPad</a>
+          </div>
+          <div class="dl">
+            <div class="os">🌐</div>
+            <div><strong>Browser preview</strong><span>See every wallpaper full screen · nothing to install · doesn&rsquo;t change your desktop</span></div>
+            <a class="btn ghost" href="web/">Open live preview</a>
           </div>
         </div>
         <p class="sub" style="margin-top:14px">The Windows, Linux and Android versions are still young. The Windows one has been tried on Windows 11 in a virtual machine, but not yet on Windows 10, on a computer with its own graphics card or with several monitors. The Linux one has been used in full on Ubuntu 26.04 in a virtual machine, and its wallpaper tried on simulated Mint (Cinnamon), KDE, XFCE, MATE and Sway desktops, but not yet on a real PC. The Android one has been tried on simulated phones and a tablet with Android 13, 14 and 16, and on a real Xiaomi Pad 8 and Redmi Note 12. If something is off on yours, please <a href="https://github.com/artfred16/releases/issues">report it</a>.</p>
@@ -143,7 +147,7 @@
           <button role="tab" data-tab="android">Android</button>
           <button role="tab" data-tab="ipad">iPad</button>
         </div>
-        <div class="panel" data-panel="macos">
+        <div class="panel" data-panel="macos" id="macos" style="scroll-margin-top:230px">
           <ol class="steps">
             <li>
               <h3>Open the .dmg and drag Pawnorama to Applications</h3>
@@ -175,7 +179,7 @@
             <p><strong>Updating:</strong> Pawnorama tells you when a new version is out. Quit it, download the new one here, drag it to Applications and replace the old one. Your wallpapers and settings stay.</p>
           </div>
         </div>
-        <div class="panel" data-panel="windows" hidden>
+        <div class="panel" data-panel="windows" id="windows" style="scroll-margin-top:230px" hidden>
           <ol class="steps">
             <li>
               <h3>Download the installer</h3>
@@ -205,7 +209,7 @@
             <p><strong>Updating:</strong> Pawnorama tells you when a new version is out. Download the new installer here and run it. Your wallpapers and settings stay.</p>
           </div>
         </div>
-        <div class="panel" data-panel="linux" hidden>
+        <div class="panel" data-panel="linux" id="linux" style="scroll-margin-top:230px" hidden>
           <ol class="steps">
             <li>
               <h3>Download the .deb</h3>
@@ -235,7 +239,7 @@
             <p><strong>Updating:</strong> Pawnorama tells you when a new version is out. Download it here and install it the same way. Your wallpapers and settings stay.</p>
           </div>
         </div>
-        <div class="panel" data-panel="android" hidden>
+        <div class="panel" data-panel="android" id="android" style="scroll-margin-top:230px" hidden>
           <ol class="steps">
             <li>
               <h3>Download the APK on your tablet or phone</h3>
@@ -258,7 +262,7 @@
             <p><strong>Updating:</strong> new versions are posted on this page. Install the new APK over the old one and your wallpapers stay.</p>
           </div>
         </div>
-        <div class="panel" data-panel="ipad" hidden>
+        <div class="panel" data-panel="ipad" id="ipad" style="scroll-margin-top:230px" hidden>
           <div class="callout warn" style="margin-bottom:14px">
             <p><strong>Before you start:</strong> this one is for people who like to try things. It has only been tested on simulated iPads and iPhones, never on a real one. Apple doesn&rsquo;t allow a normal download, so you install it from a computer with Sideloadly, a free tool that isn&rsquo;t ours. With a free Apple ID it stops opening after 7 days, until you install it again.</p>
           </div>
@@ -414,6 +418,6 @@
       <span><a href="https://github.com/artfred16/releases/issues">Report a bug</a> · <a href="https://github.com/artfred16/releases/releases?q=pawnorama-v">All versions</a></span>
     </div>
   </footer>
-  <script src="../assets/site.js?v=4"></script>
+  <script src="../assets/site.js?v=5"></script>
 </body>
 </html>
