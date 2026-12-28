@@ -4,7 +4,7 @@ Download page and release files for my apps:
 
 | App | What it is | Platforms | Page |
 | --- | --- | --- | --- |
-| **Whisker Shutter** | Private, on-device photo editor | Android, iPhone and iPad (early beta) | [whisker/](whisker/) |
+| **Whisker Shutter** | Private, on-device photo editor | Android, iPhone and iPad (early beta), and any browser (beta) | [whisker/](whisker/) |
 | **Monieover** | Quick plus/minus money lists that add themselves up | Android, iPhone and iPad (web app, or Sideloadly) | [monieover/](monieover/) |
 | **Scratchpawd** | Handwritten notes, and writing on PDF and Word files | Android tablets, iPad and iPhone (Sideloadly), and any browser | [scratchpawd/](scratchpawd/) |
 | **Satchel** | Clipboard manager with rich previews | macOS, Windows, Linux | [satchel/](satchel/) |
@@ -29,7 +29,7 @@ The site is served with GitHub Pages at **https://artfred16.github.io/releases/*
 ```
 index.html              Landing page with all the apps
 whisker/index.html      App pages
-whisker/app/            Whisker Shutter in the browser: a beta that no page links to yet. Copied from dist/ in the app's repo after `npm run web:export -- /releases/whisker/app`
+whisker/app/            Only forwards to https://whisker-shutter.pages.dev, the web version's home (published from the app's repo, see its CLAUDE.md)
 monieover/index.html
 monieover/privacy/index.html
 scratchpawd/index.html
