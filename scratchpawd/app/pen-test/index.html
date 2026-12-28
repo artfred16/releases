@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <title>Scratchpawd</title>
+  <meta name="description" content="Handwritten notes, every feature free. Write with a pen, finger or mouse, right in your browser.">
+  <meta name="theme-color" content="#F3EFE7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#17191F" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Scratchpawd">
+  <link rel="manifest" href="/releases/scratchpawd/app/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/releases/scratchpawd/app/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="/releases/scratchpawd/app/icons/icon-192.png">
+  <style>
+    html, body, #root { height: 100%; }
+    body { margin: 0; overflow: hidden; background: #F3EFE7; color: #1F2A44; overscroll-behavior: none; -webkit-text-size-adjust: 100%; }
+    #root { display: flex; }
+    #boot { position: fixed; inset: 0; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 32px; text-align: center; background: inherit; font: 16px/1.5 system-ui, sans-serif; }
+    body > #boot { background: #F3EFE7; }
+    #boot h1 { margin: 0; font-size: 22px; }
+    #boot p { margin: 0; max-width: 440px; }
+    #boot button { min-height: 46px; padding: 0 22px; border: 0; border-radius: 12px; background: #1F2A44; color: #fff; font: 600 16px system-ui, sans-serif; cursor: pointer; }
+    @media (prefers-color-scheme: dark) {
+      body, body > #boot { background: #17191F; color: #ECEEF4; }
+      #boot button { background: #ECEEF4; color: #1B1E26; }
+    }
+  </style>
+<link rel="icon" href="/releases/scratchpawd/app/favicon.ico"/></head>
+<body>
+  <noscript>Scratchpawd needs JavaScript.</noscript>
+  <div id="root"></div>
+  <div id="boot"><h1>Opening your notes…</h1></div>
+<script src="/releases/scratchpawd/app/_expo/static/js/web/index-fde87c43acb1d3d56c5717d809ffb406.js" defer></script>
+</body>
+</html>

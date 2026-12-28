@@ -6,7 +6,7 @@ Download page and release files for my apps:
 | --- | --- | --- | --- |
 | **Whisker Shutter** | Private, on-device photo editor | Android (iOS soon) | [whisker/](whisker/) |
 | **Monieover** | Quick plus/minus money lists that add themselves up | Android | [monieover/](monieover/) |
-| **Scratchpawd** | Handwritten notes, and writing on PDF and Word files | Android tablets | [scratchpawd/](scratchpawd/) |
+| **Scratchpawd** | Handwritten notes, and writing on PDF and Word files | Android tablets, and any browser | [scratchpawd/](scratchpawd/) |
 | **Satchel** | Clipboard manager with rich previews | macOS, Windows, Linux | [satchel/](satchel/) |
 | **Chatabby** | Messenger, WhatsApp, Instagram, Threads, Telegram and Discord accounts side by side, with floating calls | macOS, Windows, Linux | [chatabby/](chatabby/) |
 | **Pawnorama** | Live wallpapers with a gallery of painted scenes: city, nature and cats | macOS, Windows, Linux, Android | [pawnorama/](pawnorama/) |
@@ -32,6 +32,7 @@ whisker/index.html      App pages
 whisker/app/            Whisker Shutter in the browser: a beta that no page links to yet. Copied from dist/ in the app's repo after `npm run web:export -- /releases/whisker/app` (branch web)
 monieover/index.html
 scratchpawd/index.html
+scratchpawd/app/        The web version, copied from dist/ in the app's repo (see its README). Never edit it here
 satchel/index.html
 chatabby/index.html
 pawnorama/index.html    Also holds the online gallery the app reads, in pawnorama/gallery/

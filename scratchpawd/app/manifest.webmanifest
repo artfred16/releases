@@ -1,0 +1,41 @@
+{
+  "id": "/releases/scratchpawd/app/",
+  "name": "Scratchpawd",
+  "short_name": "Scratchpawd",
+  "description": "Handwritten notes, every feature free",
+  "start_url": "/releases/scratchpawd/app/",
+  "scope": "/releases/scratchpawd/app/",
+  "display": "standalone",
+  "background_color": "#F3EFE7",
+  "theme_color": "#F3EFE7",
+  "categories": [
+    "productivity",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "/releases/scratchpawd/app/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/releases/scratchpawd/app/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/releases/scratchpawd/app/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/releases/scratchpawd/app/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
