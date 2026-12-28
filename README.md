@@ -22,7 +22,7 @@ The site is served with GitHub Pages at **https://artfred16.github.io/releases/*
 - The source code lives in each app's own repo. This repo only holds the site and the built files.
 - The Chrome extensions install from the Chrome Web Store. Their `.zip` packages are also attached here for manual installs.
 - Built files are attached to GitHub Releases in this repo, one release per app version, tagged `<app>-v<version>`, for example `whisker-v1.0.2`.
-- Purraoke Web has no files here. It runs on Cloudflare at https://web.purraoke.workers.dev, and its page links there.
+- Purraoke Web has no files here. It runs on Cloudflare at https://purraoke.pages.dev, and its page links there.
 - `pawnorama-gallery` is not an app version. It holds the full videos listed in `pawnorama/gallery/index.json`. Never delete it.
 - Download buttons link straight to `https://github.com/artfred16/releases/releases/download/<tag>/<file>`.
 
