@@ -13,7 +13,14 @@
       "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/bakery-morning.mp4",
       "size": 9669892,
       "sha256": "364d55c9ed80898bf482248ac4c3be7e3e4bd599cba2eaf47c3174e04421d0eb",
-      "minAppVersion": "0.1.0"
+      "minAppVersion": "0.1.0",
+      "tall": {
+        "still": "bakery-morning/tall.jpg",
+        "preview": "bakery-morning/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/bakery-morning-tall.mp4",
+        "size": 16163946,
+        "sha256": "1d06234a4e2d11bbd378ff2c62134fb20d38a308b21633951c17e032a781f53e"
+      }
     },
     {
       "id": "firefly-riverbank",
@@ -27,7 +34,14 @@
       "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/firefly-riverbank.mp4",
       "size": 16157228,
       "sha256": "4f874d40799dd6bec4e6ce361acebe484b73592b666ecdff261bf8aac3486a51",
-      "minAppVersion": "0.1.0"
+      "minAppVersion": "0.1.0",
+      "tall": {
+        "still": "firefly-riverbank/tall.jpg",
+        "preview": "firefly-riverbank/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/firefly-riverbank-tall.mp4",
+        "size": 20129237,
+        "sha256": "538345a4c0f64f51bfaf4397341054c2e088ce8db61471a711166b0149be177e"
+      }
     },
     {
       "id": "snow-doorway",
@@ -41,7 +55,14 @@
       "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/snow-doorway.mp4",
       "size": 15857641,
       "sha256": "13b5df7fa7b32fc0e5cfcc66ab6446f8d372d391e8c0478318abe46a5de1c997",
-      "minAppVersion": "0.1.0"
+      "minAppVersion": "0.1.0",
+      "tall": {
+        "still": "snow-doorway/tall.jpg",
+        "preview": "snow-doorway/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/snow-doorway-tall.mp4",
+        "size": 15395848,
+        "sha256": "7ebc822311a69ddf75230696316766622d72a67fe785f50e39492f6ad6ac5e5e"
+      }
     },
     {
       "id": "sunset-train",
@@ -55,7 +76,14 @@
       "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/sunset-train.mp4",
       "size": 14366270,
       "sha256": "d20dab2ba5d8e3f8fd888328d41b2a6e49e0e6bad2904acb91576d919cdc7641",
-      "minAppVersion": "0.1.0"
+      "minAppVersion": "0.1.0",
+      "tall": {
+        "still": "sunset-train/tall.jpg",
+        "preview": "sunset-train/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/sunset-train-tall.mp4",
+        "size": 10449474,
+        "sha256": "c7ee89baaf76affdbf5d24d9a96e654ac0c1fcdc48250513437de4cf9faca103"
+      }
     },
     {
       "id": "coco-and-gojo-cuddle",
@@ -70,7 +98,14 @@
       "size": 19007663,
       "sha256": "41e7d0ffe6cb3c5e208d08290d5315a07091510ffcf98e00506a1daf0e39bbcc",
       "minAppVersion": "0.1.0",
-      "focusX": 0.52
+      "focusX": 0.52,
+      "tall": {
+        "still": "coco-and-gojo-cuddle/tall.jpg",
+        "preview": "coco-and-gojo-cuddle/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/coco-and-gojo-cuddle-tall.mp4",
+        "size": 19386365,
+        "sha256": "c6254f76159e89a09fdcf06d611e92837a9da229db2b608251fea151b1633fe7"
+      }
     },
     {
       "id": "coco-and-gojo-playing",
@@ -107,7 +142,14 @@
       "size": 12691937,
       "sha256": "3efc1db29ff08eda1a343e61eb70d8b486efeef983eca1e2e70eed59333846e8",
       "minAppVersion": "0.1.0",
-      "focusX": 0.56
+      "focusX": 0.56,
+      "tall": {
+        "still": "fox-spirit-lanterns/tall.jpg",
+        "preview": "fox-spirit-lanterns/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/fox-spirit-lanterns-tall.mp4",
+        "size": 13326259,
+        "sha256": "15dadc38c1da137ebad3dc3852fe779f823664f877580833be41d6fc3fc321aa"
+      }
     },
     {
       "id": "wandering-samurai",
@@ -122,7 +164,14 @@
       "size": 17105427,
       "sha256": "64c44059cd8e30808541758005e38f14779cf00e39166726cd843fe65117e496",
       "minAppVersion": "0.1.0",
-      "focusX": 0.57
+      "focusX": 0.57,
+      "tall": {
+        "still": "wandering-samurai/tall.jpg",
+        "preview": "wandering-samurai/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/wandering-samurai-tall.mp4",
+        "size": 19076060,
+        "sha256": "c4b7cf6c898a30907aab51716b4a800ef5d4f612fba0e9c6c300ba5d36e0f8e3"
+      }
     },
     {
       "id": "kaguya-moonlight",
@@ -137,7 +186,14 @@
       "size": 19589917,
       "sha256": "6c797dec0191fb181aef66222fd8388395e321ebdde742fd16187bd9a3fe31cb",
       "minAppVersion": "0.1.0",
-      "focusX": 0.58
+      "focusX": 0.58,
+      "tall": {
+        "still": "kaguya-moonlight/tall.jpg",
+        "preview": "kaguya-moonlight/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/kaguya-moonlight-tall.mp4",
+        "size": 18625223,
+        "sha256": "9ee8ee79f297644df32d68d0f7c64f89df6e66fe612c48c98300ceae5f6ad8ff"
+      }
     },
     {
       "id": "autumn-porch",
@@ -151,7 +207,14 @@
       "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/autumn-porch.mp4",
       "size": 15379243,
       "sha256": "cfc7865d14a6dbde4ed52e20aaa335f99bc4c99b8a09beb348fc6cdfce9d0273",
-      "minAppVersion": "0.1.0"
+      "minAppVersion": "0.1.0",
+      "tall": {
+        "still": "autumn-porch/tall.jpg",
+        "preview": "autumn-porch/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/autumn-porch-tall.mp4",
+        "size": 15731063,
+        "sha256": "aacf4eecd542a5734fdd96c4045e60f3c6187070d2f45b7838228ccbfb95d1de"
+      }
     },
     {
       "id": "cherry-blossom-nap",
@@ -165,7 +228,14 @@
       "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/cherry-blossom-nap.mp4",
       "size": 14000958,
       "sha256": "b68435316da4a204f90866dbf9efa75cdaad3eb63937de41154acccf1e1c5a38",
-      "minAppVersion": "0.1.0"
+      "minAppVersion": "0.1.0",
+      "tall": {
+        "still": "cherry-blossom-nap/tall.jpg",
+        "preview": "cherry-blossom-nap/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/cherry-blossom-nap-tall.mp4",
+        "size": 15429629,
+        "sha256": "87c57b9014ba75e6a176100f487da2d8589a12ed66695152fe40ed5fe05721e5"
+      }
     },
     {
       "id": "fireside-sleep",
@@ -179,7 +249,14 @@
       "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/fireside-sleep.mp4",
       "size": 17181890,
       "sha256": "6089eaf8d384ebfa2f5773b7d09602395f4b6771336b8937c4914c968921f2d1",
-      "minAppVersion": "0.1.0"
+      "minAppVersion": "0.1.0",
+      "tall": {
+        "still": "fireside-sleep/tall.jpg",
+        "preview": "fireside-sleep/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/fireside-sleep-tall.mp4",
+        "size": 18461839,
+        "sha256": "ee66c74d3feeee6136034320408b58bb69c8a951129c88c548763ebf747955ba"
+      }
     },
     {
       "id": "koi-pond-watch",
@@ -214,7 +291,14 @@
       "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/lighthouse-dusk.mp4",
       "size": 22593929,
       "sha256": "12c75d41f7a1dc65442f94067c66fc16b88a5ed9b58b946b49871304e91cbdf5",
-      "minAppVersion": "0.1.0"
+      "minAppVersion": "0.1.0",
+      "tall": {
+        "still": "lighthouse-dusk/tall.jpg",
+        "preview": "lighthouse-dusk/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/lighthouse-dusk-tall.mp4",
+        "size": 19306594,
+        "sha256": "fa5a9386f6d4281cc42a6dcca6f3226249dbf81f579014c49aaffc87dd6b6827"
+      }
     },
     {
       "id": "rainy-lantern-street",
@@ -228,7 +312,14 @@
       "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/rainy-lantern-street.mp4",
       "size": 35028580,
       "sha256": "b35ba3795bee39e199bc76058a136c1e1a13b810cb04d919a83f7456753ba7e2",
-      "minAppVersion": "0.1.0"
+      "minAppVersion": "0.1.0",
+      "tall": {
+        "still": "rainy-lantern-street/tall.jpg",
+        "preview": "rainy-lantern-street/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/rainy-lantern-street-tall.mp4",
+        "size": 31920113,
+        "sha256": "0ae6433bcf282a2ab5feb3d8d70548d113a1d18f8cab1f3e003ef31de7c2024e"
+      }
     },
     {
       "id": "starry-lake-cabin",
@@ -242,7 +333,14 @@
       "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/starry-lake-cabin.mp4",
       "size": 13613237,
       "sha256": "44a95ef6b5a37977844c8af9edf4838526992032af33703861cadfcfb21659b8",
-      "minAppVersion": "0.1.0"
+      "minAppVersion": "0.1.0",
+      "tall": {
+        "still": "starry-lake-cabin/tall.jpg",
+        "preview": "starry-lake-cabin/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/starry-lake-cabin-tall.mp4",
+        "size": 13072379,
+        "sha256": "a691217d844e6ddb2b08090cb40b3e564723487519c5af870aa8b121d927af79"
+      }
     },
     {
       "id": "summer-meadow",
@@ -256,7 +354,14 @@
       "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/summer-meadow.mp4",
       "size": 20622539,
       "sha256": "cf6d6f38d2e2fe60d35e94bc4cb156e72fcc5118c5180a550a0fedaa0b9505ce",
-      "minAppVersion": "0.1.0"
+      "minAppVersion": "0.1.0",
+      "tall": {
+        "still": "summer-meadow/tall.jpg",
+        "preview": "summer-meadow/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/summer-meadow-tall.mp4",
+        "size": 19203619,
+        "sha256": "1d28a6e25cb471f5116a84135a3c719dddcddfdb0544e8625ff37b694a1e2693"
+      }
     }
   ]
 }
