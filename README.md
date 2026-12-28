@@ -29,6 +29,7 @@ The site is served with GitHub Pages at **https://artfred16.github.io/releases/*
 ```
 index.html              Landing page with all the apps
 whisker/index.html      App pages
+whisker/app/            Whisker Shutter in the browser: a beta that no page links to yet. Copied from dist/ in the app's repo after `npm run web:export -- /releases/whisker/app` (branch web)
 monieover/index.html
 scratchpawd/index.html
 satchel/index.html
