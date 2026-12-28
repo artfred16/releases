@@ -5,7 +5,7 @@ Download page and release files for my apps:
 | App | What it is | Platforms | Page |
 | --- | --- | --- | --- |
 | **Whisker Shutter** | Private, on-device photo editor | Android, iPhone and iPad (early beta) | [whisker/](whisker/) |
-| **Monieover** | Quick plus/minus money lists that add themselves up | Android, iPhone, iPad | [monieover/](monieover/) |
+| **Monieover** | Quick plus/minus money lists that add themselves up | Android, iPhone and iPad (web app, or Sideloadly) | [monieover/](monieover/) |
 | **Scratchpawd** | Handwritten notes, and writing on PDF and Word files | Android tablets, iPad and iPhone (Sideloadly), and any browser | [scratchpawd/](scratchpawd/) |
 | **Satchel** | Clipboard manager with rich previews | macOS, Windows, Linux | [satchel/](satchel/) |
 | **Chatabby** | Messenger, WhatsApp, Instagram, Threads, Telegram and Discord accounts side by side, with floating calls | macOS, Windows, Linux | [chatabby/](chatabby/) |
