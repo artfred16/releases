@@ -34,6 +34,7 @@ monieover/index.html
 monieover/privacy/index.html
 scratchpawd/index.html
 scratchpawd/app/        The web version, copied from dist/ in the app's repo (see its README). Never edit it here
+404.html                Shown for unknown addresses. It also opens Scratchpawd's notebooks before the app has its offline copy, so keep that script
 satchel/index.html
 chatabby/index.html
 pawnorama/index.html    Also holds the online gallery the app reads, in pawnorama/gallery/
