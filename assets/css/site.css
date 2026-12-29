@@ -51,6 +51,8 @@ pre {
   font-size: 0.9rem;
 }
 pre code { background: none; border: 0; padding: 0; color: inherit; overflow-wrap: normal; }
+/* On phones, long commands wrap instead of scrolling sideways. Copying still gives one line. */
+@media (max-width: 620px) { pre code { white-space: pre-wrap; overflow-wrap: anywhere; } }
 
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 
@@ -197,6 +199,9 @@ details p, details ul { color: var(--muted); margin: 10px 0 0; }
 .changelog .date { color: var(--muted); font-size: 0.9rem; margin: 0 0 10px; }
 .changelog ul { margin: 0; padding-left: 20px; }
 .changelog li { margin: 4px 0; }
+.changelog details.older { margin-top: 24px; }
+.changelog details.older > h3:first-of-type { margin-top: 18px; }
+.changelog details.older ul { color: inherit; }
 
 footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--muted); font-size: 0.9rem; }
 footer .wrap { display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between; }

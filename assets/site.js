@@ -38,6 +38,23 @@ document.querySelectorAll('[data-copy]').forEach((button) => {
   })
 })
 
+// Version history: show the two newest versions and fold the rest into "Older versions".
+document.querySelectorAll('.changelog .wrap').forEach((wrap) => {
+  const versions = [...wrap.querySelectorAll(':scope > h3')]
+  if (versions.length <= 2) return
+  const box = document.createElement('details')
+  box.className = 'older'
+  const summary = document.createElement('summary')
+  summary.textContent = `Older versions (${versions.length - 2})`
+  box.append(summary)
+  for (let node = versions[2]; node; ) {
+    const next = node.nextElementSibling
+    box.append(node)
+    node = next
+  }
+  wrap.append(box)
+})
+
 // A link to something inside a closed platform section (such as #mac-command) opens it first.
 const openFor = (hash) => {
   const el = hash && hash.length > 1 && document.getElementById(hash.slice(1))
