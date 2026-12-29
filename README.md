@@ -21,7 +21,7 @@ The site is served with GitHub Pages at **https://artfred16.github.io/releases/*
 
 - The source code lives in each app's own repo. This repo only holds the site and the built files.
 - The Chrome extensions install from the Chrome Web Store. Their `.zip` packages are also attached here for manual installs.
-- Built files are attached to GitHub Releases in this repo, one release per app version, tagged `<app>-v<version>`, for example `whisker-v1.0.2`.
+- Built files are attached to GitHub Releases in this repo, one release per app version, tagged `<app>-v<version>`, for example `whisker-v1.0.3`.
 - Purraoke Web has no files here. It runs on Cloudflare at https://purraoke.pages.dev, and its page links there.
 - `pawnorama-gallery` is not an app version. It holds the full videos listed in `pawnorama/gallery/index.json`. Never delete it.
 - Download buttons link straight to `https://github.com/artfred16/releases/releases/download/<tag>/<file>`.
@@ -54,7 +54,7 @@ scripts/publish.sh      Creates a release and uploads build files
 1. Build the app (EAS for the Whisker Shutter and Monieover APKs; `scripts/ipa.sh` in Whisker Shutter's repo for its `.ipa`; a signed local Gradle build for the Scratchpawd APK and `scripts/ipa.sh` in its repo for the `.ipa`; `npm run tauri build` or the Satchel CI for Satchel; Chatabby's and Pawnorama's `RELEASING.md`; `./build.sh` in the extension's repo for the `.zip`).
 2. Upload the files:
    ```sh
-   scripts/publish.sh whisker 1.0.2 path/to/Whisker-Shutter-1.0.2.apk
+   scripts/publish.sh whisker 1.0.3 path/to/Whisker-Shutter-1.0.3.apk
    ```
 3. Update the version, file names and "What's new" on the app's page, then commit and push. Pages redeploys on its own.
 
@@ -62,7 +62,7 @@ File names the pages expect for the current versions:
 
 | Tag | Files |
 | --- | --- |
-| `whisker-v1.0.2` | `Whisker-Shutter-1.0.2.apk`, `Whisker-Shutter-1.0.2.ipa` |
+| `whisker-v1.0.3` | `Whisker-Shutter-1.0.3.apk`, `Whisker-Shutter-1.0.3.ipa` |
 | `monieover-v1.0.0-preview.1` | `Monieover-1.0.0-preview.1.apk` |
 | `monieover-v1.1.0` | `Monieover-1.1.0.ipa` (unsigned, for Sideloadly; `scripts/build-ipa.sh` in the app's repo) |
 | `scratchpawd-v0.2.0` | `Scratchpawd-0.2.0.apk` |
