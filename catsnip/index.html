@@ -26,9 +26,9 @@
         <div class="cta">
           <a class="btn primary" href="https://chromewebstore.google.com/detail/catsnip/nifgllnmdmdcichojnikejecmgllmbkg">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
-            <span class="lbl">Add to Chrome<small>Chrome Web Store · version 1.1.0</small></span>
+            <span class="lbl">Add to Chrome<small>Chrome Web Store</small></span>
           </a>
-          <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/catsnip-v1.1.0/catsnip-v1.1.0.zip">Download .zip</a>
+          <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/catsnip-v1.2.0/catsnip-v1.2.0.zip">Download .zip</a>
         </div>
         <p class="fine">Free · Chrome, Edge, Brave and other Chromium browsers · Offline OCR · No tracking · <a href="#install">How to install</a></p>
       </div>
@@ -72,7 +72,7 @@
     <section class="block" id="download">
       <div class="wrap">
         <h2>Get Catsnip</h2>
-        <p class="sub">Version 1.1.0. Install it from the Chrome Web Store, or download the .zip and load it yourself.</p>
+        <p class="sub">Version 1.2.0. Install it from the Chrome Web Store, or download the .zip and load it yourself. The store gets a new version once Google has reviewed it, so it can be a few days behind.</p>
         <div class="downloads">
           <div class="dl">
             <div class="os">🧩</div>
@@ -82,7 +82,7 @@
           <div class="dl">
             <div class="os">📦</div>
             <div><strong>Extension .zip</strong><span>For manual install with Load unpacked · includes the offline OCR engine · 5 MB · <code>.zip</code></span></div>
-            <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/catsnip-v1.1.0/catsnip-v1.1.0.zip">Download .zip</a>
+            <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/catsnip-v1.2.0/catsnip-v1.2.0.zip">Download .zip</a>
           </div>
         </div>
       </div>
@@ -121,7 +121,7 @@
           <ol class="steps">
             <li>
               <h3>Download and unzip</h3>
-              <p>Download <a href="https://github.com/artfred16/releases/releases/download/catsnip-v1.1.0/catsnip-v1.1.0.zip"><code>catsnip-v1.1.0.zip</code></a> and unzip it. Move the folder somewhere it can stay, such as your Documents. The browser loads Catsnip from that folder each time it starts.</p>
+              <p>Download <a href="https://github.com/artfred16/releases/releases/download/catsnip-v1.2.0/catsnip-v1.2.0.zip"><code>catsnip-v1.2.0.zip</code></a> and unzip it. Move the folder somewhere it can stay, such as your Documents. The browser loads Catsnip from that folder each time it starts.</p>
             </li>
             <li>
               <h3>Open the extensions page</h3>
@@ -150,7 +150,7 @@
         <details><summary>Are my screenshots uploaded anywhere?</summary><p>No. Captures stay in memory on your computer, and text recognition runs with an OCR engine bundled in the extension. Catsnip makes no network calls and has no analytics.</p></details>
         <details><summary>How do I capture something outside the browser?</summary><p>Choose <span class="path">Screen or window</span> in Catsnip's popup and pick a display or app window in the system picker. Then crop it in the editor. On macOS, your browser needs <span class="path">System Settings → Privacy &amp; Security → Screen &amp; System Audio Recording</span> turned on.</p></details>
         <details><summary>How do I change the region shortcut?</summary><p>Open <code>chrome://extensions/shortcuts</code> and set a new shortcut for Catsnip.</p></details>
-        <details><summary>Why does a full-page snip stop partway down?</summary><p>Very long pages are capped at 16,384 pixels tall, the largest image the browser can make.</p></details>
+        <details><summary>Why does a full-page snip stop partway down?</summary><p>One picture holds a page up to about 52,000 pixels tall in a window 1280 pixels wide, or 35,000 pixels at 1920. A narrower window fits more. Before version 1.2.0 the limit was 16,384 pixels.</p></details>
       </div>
     </section>
 
@@ -158,7 +158,16 @@
       <div class="wrap">
         <h2>What's new</h2>
         <p class="sub">&nbsp;</p>
-        <h3>Version 1.1.0</h3>
+        <h3>Version 1.2.0</h3>
+        <p class="date">December 29, 2026 · <a href="https://github.com/artfred16/catsnip/releases/tag/v1.2.0">Full release notes</a></p>
+        <ul>
+          <li><strong>Change step numbers:</strong> select a marker and type its new number. The others shift to make room</li>
+          <li><strong>Much longer full-page snips:</strong> about three times as tall as before in one picture</li>
+          <li>Very long pages on a Retina screen are saved at normal sharpness, so that all of the page fits</li>
+          <li>Editing a very tall snip no longer lags, and copying text from it works</li>
+          <li>An About page, linked in the popup</li>
+        </ul>
+        <h3 style="margin-top:24px">Version 1.1.0</h3>
         <p class="date">December 2026 · <a href="https://github.com/artfred16/catsnip/releases/tag/v1.1.0">Full release notes</a></p>
         <ul>
           <li><strong>Numbered step markers:</strong> a new Step tool (<kbd>N</kbd>) drops 1, 2, 3… for tutorials and bug reports. Delete one and the rest renumber themselves.</li>
