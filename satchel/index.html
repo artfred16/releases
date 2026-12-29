@@ -6,7 +6,7 @@
   <title>Satchel: clipboard manager for macOS, Windows and Linux</title>
   <meta name="description" content="Everything you copy, one shortcut away, with rich previews for text, code, links, colors, images and files. Free.">
   <link rel="icon" href="../assets/img/satchel/icon.svg">
-  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="stylesheet" href="../assets/css/site.css?v=9">
 </head>
 <body style="--accent:#5b6cff;--accent-ink:#ffffff;--tint:color-mix(in srgb,#5b6cff 9%,var(--surface))">
   <header class="top">
@@ -77,6 +77,16 @@
             <div><strong>macOS</strong><span>Apple Silicon and Intel in one app · macOS 12 Monterey or newer · <code>.dmg</code></span></div>
             <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/satchel-v0.2.0/Satchel_0.2.0_universal.dmg">Download for Mac</a>
           </div>
+          <details class="dl-more" id="mac-more">
+            <summary>Install with one command &middot; Blocked by macOS?</summary>
+          <div class="dl-cmd" id="mac-command">
+            <div class="os" aria-hidden="true">&gt;_</div>
+            <div>
+              <strong>Mac: download and install in one step</strong>
+              <span>Open <b>Terminal</b> (Applications &rarr; Utilities), paste this and press Return. It downloads Satchel, puts it in Applications and opens it, and macOS won&rsquo;t block it. <a href="https://github.com/artfred16/releases/blob/main/mac/install.sh">See what it does</a></span>
+              <div class="cmd-code"><code>curl -fsSL https://artfred16.github.io/releases/mac/install.sh | bash -s satchel</code><button type="button" class="btn primary" data-copy>Copy</button></div>
+            </div>
+          </div>
           <div class="mac-blocked" id="mac-blocked">
             <div>
               <h3>Blocked by macOS?</h3>
@@ -87,10 +97,7 @@
                 <li>Enter your Mac password, then click <strong>Open Anyway</strong> again.</li>
               </ol>
               <p class="mb-small">You only do this once per version. On macOS 14 or older, right-click Satchel in Applications and choose <strong>Open</strong> instead. <a href="#macos">Full Mac install guide</a></p>
-              <div class="mb-cmd">
-                <p><strong>Or skip the warning:</strong> open <strong>Terminal</strong> (Applications &rarr; Utilities), paste this and press Return. It installs the same file into Applications and opens it, with no warning. <a href="https://github.com/artfred16/releases/blob/main/mac/install.sh">See what it does</a></p>
-                <div class="mb-code"><code>curl -fsSL https://artfred16.github.io/releases/mac/install.sh | bash -s satchel</code><button type="button" data-copy>Copy</button></div>
-              </div>
+              <p class="mb-small"><strong>No warning at all:</strong> use the <a href="#mac-command">one-step install</a> above instead.</p>
             </div>
             <div class="mb-pics" aria-hidden="true">
               <div class="mb-dialog">
@@ -108,11 +115,23 @@
               </div>
             </div>
           </div>
+          </details>
           <div class="dl">
             <div class="os">🪟</div>
             <div><strong>Windows</strong><span>Windows 10 (1809) or newer · installer <code>.exe</code></span></div>
             <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/satchel-v0.2.0/Satchel_0.2.0_x64-setup.exe">Download for Windows</a>
           </div>
+          <details class="dl-more" id="windows-more">
+            <summary>Install with one command</summary>
+          <div class="dl-cmd" id="windows-command">
+            <div class="os" aria-hidden="true">&gt;_</div>
+            <div>
+              <strong>Windows: download and install in one step</strong>
+              <span>Open <b>Command Prompt</b> or <b>PowerShell</b> from the Start menu, paste this and press Enter. It downloads Satchel and starts its installer, without the &ldquo;Windows protected your PC&rdquo; warning. <a href="https://github.com/artfred16/releases/blob/main/windows/install.ps1">See what it does</a></span>
+              <div class="cmd-code"><code>powershell -c "&amp; ([scriptblock]::Create((irm https://artfred16.github.io/releases/windows/install.ps1))) satchel"</code><button type="button" class="btn primary" data-copy>Copy</button></div>
+            </div>
+          </div>
+          </details>
           <div class="dl">
             <div class="os">🐧</div>
             <div><strong>Linux (any distro)</strong><span>Ubuntu 22.04, Debian 12, Fedora 38 or newer · <code>.AppImage</code></span></div>
@@ -297,6 +316,6 @@ chmod +x ~/Applications/Satchel_0.2.0_amd64.AppImage
       <span><a href="https://github.com/artfred16/releases/issues">Report a bug</a> · <a href="https://github.com/artfred16/releases/releases?q=satchel">All versions</a></span>
     </div>
   </footer>
-  <script src="../assets/site.js"></script>
+  <script src="../assets/site.js?v=7"></script>
 </body>
 </html>

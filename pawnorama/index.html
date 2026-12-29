@@ -6,7 +6,7 @@
   <title>Pawnorama: live wallpapers for Mac, Windows, Linux and Android</title>
   <meta name="description" content="Painted scenes that move behind your icons: city streets, lakes and meadows, and cozy cats. Use your own videos too. Free live wallpapers for Mac, Windows, Linux and Android.">
   <link rel="icon" href="../assets/img/pawnorama/icon.svg">
-  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="stylesheet" href="../assets/css/site.css?v=9">
   <style>@media (prefers-color-scheme: dark) { .hero p.tagline { color: #ff8fbb; } }</style>
 </head>
 <body style="--accent:#b0195f;--accent-ink:#ffffff;--tint:color-mix(in srgb,#b0195f 9%,var(--surface))">
@@ -106,6 +106,16 @@
             <div><strong>macOS</strong><span>Apple silicon and Intel in one app · macOS 14 Sonoma or newer · 125 MB · <code>.dmg</code></span></div>
             <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/pawnorama-v0.2.1/Pawnorama-0.2.1-universal.dmg">Download for Mac</a>
           </div>
+          <details class="dl-more" id="mac-more">
+            <summary>Install with one command &middot; Blocked by macOS?</summary>
+          <div class="dl-cmd" id="mac-command">
+            <div class="os" aria-hidden="true">&gt;_</div>
+            <div>
+              <strong>Mac: download and install in one step</strong>
+              <span>Open <b>Terminal</b> (Applications &rarr; Utilities), paste this and press Return. It downloads Pawnorama, puts it in Applications and opens it, and macOS won&rsquo;t block it. <a href="https://github.com/artfred16/releases/blob/main/mac/install.sh">See what it does</a></span>
+              <div class="cmd-code"><code>curl -fsSL https://artfred16.github.io/releases/mac/install.sh | bash -s pawnorama</code><button type="button" class="btn primary" data-copy>Copy</button></div>
+            </div>
+          </div>
           <div class="mac-blocked" id="mac-blocked">
             <div>
               <h3>Blocked by macOS?</h3>
@@ -116,10 +126,7 @@
                 <li>Enter your Mac password, then click <strong>Open Anyway</strong> again.</li>
               </ol>
               <p class="mb-small">You only do this once per version. On macOS 14 or older, right-click Pawnorama in Applications and choose <strong>Open</strong> instead. <a href="#macos">Full Mac install guide</a></p>
-              <div class="mb-cmd">
-                <p><strong>Or skip the warning:</strong> open <strong>Terminal</strong> (Applications &rarr; Utilities), paste this and press Return. It installs the same file into Applications and opens it, with no warning. <a href="https://github.com/artfred16/releases/blob/main/mac/install.sh">See what it does</a></p>
-                <div class="mb-code"><code>curl -fsSL https://artfred16.github.io/releases/mac/install.sh | bash -s pawnorama</code><button type="button" data-copy>Copy</button></div>
-              </div>
+              <p class="mb-small"><strong>No warning at all:</strong> use the <a href="#mac-command">one-step install</a> above instead.</p>
             </div>
             <div class="mb-pics" aria-hidden="true">
               <div class="mb-dialog">
@@ -137,11 +144,23 @@
               </div>
             </div>
           </div>
+          </details>
           <div class="dl">
             <div class="os">🪟</div>
             <div><strong>Windows</strong><span>Windows 11 or 10, 64-bit · installs just for you, no administrator needed · 125 MB · <code>.exe</code></span></div>
             <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/pawnorama-v0.2.1/Pawnorama-0.2.1-windows-setup.exe">Download for Windows</a>
           </div>
+          <details class="dl-more" id="windows-more">
+            <summary>Install with one command</summary>
+          <div class="dl-cmd" id="windows-command">
+            <div class="os" aria-hidden="true">&gt;_</div>
+            <div>
+              <strong>Windows: download and install in one step</strong>
+              <span>Open <b>Command Prompt</b> or <b>PowerShell</b> from the Start menu, paste this and press Enter. It downloads Pawnorama and starts its installer, without the &ldquo;Windows protected your PC&rdquo; warning. <a href="https://github.com/artfred16/releases/blob/main/windows/install.ps1">See what it does</a></span>
+              <div class="cmd-code"><code>powershell -c "&amp; ([scriptblock]::Create((irm https://artfred16.github.io/releases/windows/install.ps1))) pawnorama"</code><button type="button" class="btn primary" data-copy>Copy</button></div>
+            </div>
+          </div>
+          </details>
           <div class="dl">
             <div class="os">🐧</div>
             <div><strong>Linux</strong><span>Ubuntu 22.04, Linux Mint 21, Debian 12 or newer · Intel and AMD, 64-bit · 124 MB · <code>.deb</code></span></div>
@@ -461,6 +480,6 @@
       <span><a href="https://github.com/artfred16/releases/issues">Report a bug</a> · <a href="https://github.com/artfred16/releases/releases?q=pawnorama-v">All versions</a></span>
     </div>
   </footer>
-  <script src="../assets/site.js?v=5"></script>
+  <script src="../assets/site.js?v=7"></script>
 </body>
 </html>

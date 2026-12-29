@@ -7,7 +7,7 @@
   <meta name="description" content="Karaoke on your Google TV, Android phone, Mac, Windows or Linux computer. Search while a song plays, and let friends add songs from their phones by scanning a QR code. Free.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="../assets/img/purraoke/icon.svg">
-  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="stylesheet" href="../assets/css/site.css?v=9">
   <style>
     #ask { width: min(460px, calc(100vw - 32px)); padding: 26px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); color: inherit; }
     #ask::backdrop { background: rgb(0 0 0 / .55); }
@@ -108,6 +108,8 @@
             <div><strong>Purraoke folder on Google Drive</strong><span>Mac (Apple silicon and Intel) · Windows 10+ · Ubuntu 24.04, Debian 12+ · Android 9+ and Google TV · install guide · source code (GPL-3.0)</span></div>
             <a class="btn primary" href="https://drive.google.com/drive/folders/1djVJHfObSu0Z9HgOX0YHICi3-7nPSBwt">Request access</a>
           </div>
+          <details class="dl-more" id="mac-more">
+            <summary>Blocked by macOS?</summary>
           <div class="mac-blocked" id="mac-blocked">
             <div>
               <h3>Blocked by macOS?</h3>
@@ -135,6 +137,7 @@
               </div>
             </div>
           </div>
+          </details>
         </div>
         <p class="sub" style="margin-top:14px">By downloading, you agree to the <a href="#terms">terms of use</a>. The Windows, Linux and Intel Mac versions haven't been tested on real computers yet.</p>
       </div>
@@ -343,7 +346,7 @@
       <button class="btn ghost" id="cancel" type="button">Cancel</button>
     </div>
   </dialog>
-  <script src="../assets/site.js"></script>
+  <script src="../assets/site.js?v=7"></script>
 <script>
     // A link to the terms also opens them.
     document.querySelectorAll('a[href="#terms"]').forEach((a) => a.addEventListener('click', () => { document.getElementById('terms').open = true; }));

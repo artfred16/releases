@@ -280,15 +280,42 @@ section.support.home > .wrap { padding: 0; max-width: none; }
 }
 @media (max-width: 760px) { .mac-blocked { grid-template-columns: minmax(0, 1fr); } .mb-pics { max-width: 320px; } }
 @media (max-width: 420px) { .mac-blocked { padding: 16px; } }
-.mb-cmd { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
-.mb-cmd p { margin: 0 0 8px; font-size: 0.95rem; }
-.mb-code { display: flex; gap: 8px; align-items: stretch; min-width: 0; }
-.mb-code code {
-  flex: 1; min-width: 0; overflow-x: auto; white-space: nowrap; overflow-wrap: normal;
-  background: #17171c; color: #e9e9f0; border: 0; border-radius: 10px; padding: 10px 12px; font-size: 0.85rem;
+/* "Download and install in one step": the Terminal or Command Prompt line, under its Download button. */
+.dl-cmd {
+  display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 16px; align-items: start;
+  background: color-mix(in srgb, var(--accent) 9%, var(--bg)); border: 2px solid var(--accent);
+  border-radius: var(--radius); padding: 16px 20px; min-width: 0; scroll-margin-top: 90px;
 }
-.mb-code button {
-  flex: none; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 10px;
-  padding: 0 14px; font: inherit; font-weight: 600; cursor: pointer;
+.dl-cmd .os {
+  width: 44px; height: 44px; border-radius: 11px; display: grid; place-items: center;
+  background: var(--accent); color: var(--accent-ink, #fff); font: 700 1rem/1 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 }
-.mb-code button:hover { background: var(--tint); }
+.dl-cmd strong { display: block; font-size: 1.05rem; margin-bottom: 2px; }
+.dl-cmd > div > span { display: block; color: var(--muted); margin-bottom: 10px; }
+.cmd-code { display: flex; gap: 10px; align-items: stretch; min-width: 0; }
+.cmd-code code {
+  flex: 1; min-width: 0; white-space: normal; overflow-wrap: anywhere; line-height: 1.5;
+  background: #17171c; color: #e9e9f0; border: 0; border-radius: 10px; padding: 10px 14px; font-size: 0.9rem;
+}
+.cmd-code .btn { flex: none; align-self: center; }
+@media (max-width: 620px) {
+  .dl-cmd { grid-template-columns: minmax(0, 1fr); }
+  .dl-cmd .os { display: none; }
+  .cmd-code { flex-direction: column; }
+  .cmd-code .btn { align-self: stretch; justify-content: center; }
+}
+/* Each platform's extras (one-command install, getting past the warning) fold under its row. */
+.dl-more { grid-column: 1 / -1; min-width: 0; margin-top: -4px; background: none; border: 0; border-radius: 0; padding: 0; }
+.dl-more + .dl, .dl-more + details { margin-top: 0; }
+.dl-more > summary {
+  list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px;
+  margin-left: 80px; padding: 4px 12px; border-radius: 999px; font-size: 0.92rem; font-weight: 600;
+  color: var(--accent); background: color-mix(in srgb, var(--accent) 9%, transparent);
+}
+.dl-more > summary::-webkit-details-marker { display: none; }
+.dl-more > summary::before { content: "▸"; transition: transform 0.15s; }
+.dl-more[open] > summary::before { transform: rotate(90deg); }
+.dl-more > summary:hover { background: color-mix(in srgb, var(--accent) 16%, transparent); }
+.dl-more[open] > summary { margin-bottom: 10px; }
+.dl-more > .dl-cmd + .mac-blocked { margin-top: 12px; }
+@media (max-width: 620px) { .dl-more > summary { margin-left: 0; } }

@@ -37,3 +37,13 @@ document.querySelectorAll('[data-copy]').forEach((button) => {
     setTimeout(() => (button.textContent = 'Copy'), 2000)
   })
 })
+
+// A link to something inside a closed platform section (such as #mac-command) opens it first.
+const openFor = (hash) => {
+  const el = hash && hash.length > 1 && document.getElementById(hash.slice(1))
+  const box = el && el.closest('details')
+  if (box) { box.open = true; el.scrollIntoView({ block: 'start' }) }
+}
+document.addEventListener('click', (e) => openFor(e.target.closest('a[href^="#"]')?.getAttribute('href')))
+addEventListener('hashchange', () => openFor(location.hash))
+if (location.hash) openFor(location.hash)

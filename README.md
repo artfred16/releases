@@ -49,6 +49,17 @@ assets/img/<app>/       Icons, feature graphics and screenshots
 scripts/publish.sh      Creates a release and uploads build files
 ```
 
+## Install with one command
+
+The Mac and Windows apps aren't signed by Apple or Microsoft, so a copy downloaded in a browser is warned about the first time it opens. Downloads made from Terminal or PowerShell aren't marked as coming from the internet, so these install without the warning. Each reads the download link from the app's page, so they need no change when a version is published, and checks the file against GitHub's SHA-256.
+
+```sh
+curl -fsSL https://artfred16.github.io/releases/mac/install.sh | bash -s pawnorama          # Mac: pawnorama, satchel, chatabby
+powershell -c "& ([scriptblock]::Create((irm https://artfred16.github.io/releases/windows/install.ps1))) pawnorama"   # Windows, in Command Prompt or PowerShell
+```
+
+A new Mac or Windows app needs a line in the list at the top of `mac/install.sh` or `windows/install.ps1`, and the "download and install in one step" row (`.dl-cmd`) under its Download button.
+
 ## Publishing a new version
 
 1. Build the app (EAS for the Whisker Shutter and Monieover APKs; `scripts/ipa.sh` in Whisker Shutter's repo for its `.ipa`; a signed local Gradle build for the Scratchpawd APK and `scripts/ipa.sh` in its repo for the `.ipa`; `npm run tauri build` or the Satchel CI for Satchel; Chatabby's and Pawnorama's `RELEASING.md`; `./build.sh` in the extension's repo for the `.zip`).
