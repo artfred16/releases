@@ -240,3 +240,43 @@ section.support.home > .wrap { padding: 0; max-width: none; }
 .scan { display: flex; align-items: center; gap: 22px; }
 .scan img { flex: none; border-radius: 12px; }
 @media (max-width: 700px) { .scan { display: none; } }
+
+/* "Blocked by macOS?" box under a Mac download. The apps are not notarized, so macOS
+   warns on first open; this shows what to click. The two pictures are drawn, not screenshots. */
+.mac-blocked {
+  grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 300px; gap: 24px; align-items: center;
+  background: var(--tint); border: 1px solid var(--line); border-left: 4px solid var(--accent);
+  border-radius: var(--radius); padding: 20px 22px; margin: 4px 0 6px; min-width: 0; scroll-margin-top: 90px;
+}
+.mac-blocked h3 { margin: 0 0 6px; font-size: 1.1rem; }
+.mac-blocked p { margin: 0 0 10px; color: var(--muted); }
+.mac-blocked ol { margin: 0 0 10px; padding-left: 22px; display: grid; gap: 6px; }
+.mac-blocked .mb-small { font-size: 0.9rem; margin: 0; }
+.mb-pics { display: grid; gap: 12px; min-width: 0; }
+.mb-dialog, .mb-settings {
+  background: #fbfbfd; color: #1d1d1f; border-radius: 14px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba(0, 0, 0, 0.08); font-family: -apple-system, system-ui, sans-serif; position: relative;
+}
+.mb-dialog { padding: 14px 16px 12px; text-align: left; }
+.mb-dialog .mb-icon {
+  width: 40px; height: 40px; border-radius: 10px; background: linear-gradient(#8e8e93, #5f5f64);
+  display: grid; place-items: center; font-size: 20px; margin-bottom: 8px;
+}
+.mb-dialog strong { display: block; font-size: 13px; margin-bottom: 3px; }
+.mb-dialog small { display: block; font-size: 11px; line-height: 1.35; color: #3a3a3c; margin-bottom: 10px; }
+.mb-dialog .mb-btn, .mb-settings .mb-btn {
+  display: block; text-align: center; font-size: 12px; font-weight: 500; border-radius: 8px; padding: 5px 0; margin-top: 6px;
+}
+.mb-btn.trash { background: #0a84ff; color: #fff; opacity: 0.55; }
+.mb-btn.done, .mb-btn.anyway { background: #e5e5ea; color: #1d1d1f; outline: 3px solid var(--accent); outline-offset: 2px; }
+.mb-settings { padding: 12px 14px; font-size: 11.5px; }
+.mb-settings b { display: block; font-size: 12px; margin-bottom: 4px; }
+.mb-settings .mb-row { display: flex; align-items: center; gap: 10px; justify-content: space-between; }
+.mb-settings .mb-row span { color: #3a3a3c; line-height: 1.35; }
+.mb-settings .mb-btn.anyway { flex: none; padding: 5px 10px; margin: 0; }
+.mb-step {
+  position: absolute; top: -9px; right: -9px; width: 24px; height: 24px; border-radius: 50%;
+  background: var(--accent); color: var(--accent-ink, #fff); font: 700 13px/24px -apple-system, system-ui, sans-serif; text-align: center;
+}
+@media (max-width: 760px) { .mac-blocked { grid-template-columns: 1fr; } .mb-pics { max-width: 320px; } }
+@media (max-width: 420px) { .mac-blocked { padding: 16px; } }
