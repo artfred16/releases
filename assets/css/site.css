@@ -244,7 +244,7 @@ section.support.home > .wrap { padding: 0; max-width: none; }
 /* "Blocked by macOS?" box under a Mac download. The apps are not notarized, so macOS
    warns on first open; this shows what to click. The two pictures are drawn, not screenshots. */
 .mac-blocked {
-  grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 300px; gap: 24px; align-items: center;
+  grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; align-items: center;
   background: var(--tint); border: 1px solid var(--line); border-left: 4px solid var(--accent);
   border-radius: var(--radius); padding: 20px 22px; margin: 4px 0 6px; min-width: 0; scroll-margin-top: 90px;
 }
@@ -278,5 +278,17 @@ section.support.home > .wrap { padding: 0; max-width: none; }
   position: absolute; top: -9px; right: -9px; width: 24px; height: 24px; border-radius: 50%;
   background: var(--accent); color: var(--accent-ink, #fff); font: 700 13px/24px -apple-system, system-ui, sans-serif; text-align: center;
 }
-@media (max-width: 760px) { .mac-blocked { grid-template-columns: 1fr; } .mb-pics { max-width: 320px; } }
+@media (max-width: 760px) { .mac-blocked { grid-template-columns: minmax(0, 1fr); } .mb-pics { max-width: 320px; } }
 @media (max-width: 420px) { .mac-blocked { padding: 16px; } }
+.mb-cmd { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
+.mb-cmd p { margin: 0 0 8px; font-size: 0.95rem; }
+.mb-code { display: flex; gap: 8px; align-items: stretch; min-width: 0; }
+.mb-code code {
+  flex: 1; min-width: 0; overflow-x: auto; white-space: nowrap; overflow-wrap: normal;
+  background: #17171c; color: #e9e9f0; border: 0; border-radius: 10px; padding: 10px 12px; font-size: 0.85rem;
+}
+.mb-code button {
+  flex: none; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 10px;
+  padding: 0 14px; font: inherit; font-weight: 600; cursor: pointer;
+}
+.mb-code button:hover { background: var(--tint); }

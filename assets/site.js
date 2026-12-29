@@ -22,3 +22,18 @@ document.querySelectorAll('[data-tabs]').forEach((root) => {
   addEventListener('hashchange', () => follow(location.hash)?.scrollIntoView())
   if (location.hash) follow(location.hash)?.scrollIntoView()
 })
+
+// Copy buttons: copy the <code> next to the button.
+document.querySelectorAll('[data-copy]').forEach((button) => {
+  button.addEventListener('click', async () => {
+    const text = button.parentElement.querySelector('code').textContent
+    try {
+      await navigator.clipboard.writeText(text)
+      button.textContent = 'Copied'
+    } catch {
+      getSelection().selectAllChildren(button.parentElement.querySelector('code'))
+      button.textContent = 'Press ⌘C'
+    }
+    setTimeout(() => (button.textContent = 'Copy'), 2000)
+  })
+})
