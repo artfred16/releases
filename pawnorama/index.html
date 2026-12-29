@@ -6,7 +6,7 @@
   <title>Pawnorama: live wallpapers for Mac, Windows, Linux and Android</title>
   <meta name="description" content="Painted scenes that move behind your icons: city streets, lakes and meadows, and cozy cats. Use your own videos too. Free live wallpapers for Mac, Windows, Linux and Android.">
   <link rel="icon" href="../assets/img/pawnorama/icon.svg">
-  <link rel="stylesheet" href="../assets/css/site.css?v=10">
+  <link rel="stylesheet" href="../assets/css/site.css?v=11">
   <style>@media (prefers-color-scheme: dark) { .hero p.tagline { color: #ff8fbb; } }</style>
 </head>
 <body style="--accent:#b0195f;--accent-ink:#ffffff;--tint:color-mix(in srgb,#b0195f 9%,var(--surface))">
@@ -59,7 +59,7 @@
       </div>
     </section>
 
-    <section class="block">
+    <section class="block" id="screenshots" data-nav="Screenshots">
       <div class="wrap">
         <h2>Screenshots</h2>
         <p class="sub">The real apps: the Mac one on a sample desktop, the Windows and Linux ones on Windows 11 and Ubuntu test computers, the Android one on a test tablet, the iPad one on a simulated iPad. The last two show the preview in a browser.</p>
@@ -81,7 +81,7 @@
       </div>
     </section>
 
-    <section class="block">
+    <section class="block" id="features" data-nav="Features">
       <div class="wrap">
         <h2>What it does</h2>
         <p class="sub">A little life behind your windows.</p>
@@ -96,7 +96,7 @@
       </div>
     </section>
 
-    <section class="block" id="download">
+    <section class="block" id="download" data-nav="Download">
       <div class="wrap">
         <h2>Download</h2>
         <p class="sub">Version 0.2.1 beta. Pick your device, then follow the install guide below. Just looking? Try the preview in your browser.</p>
@@ -204,7 +204,7 @@
       </div>
     </section>
 
-    <section class="block" id="install">
+    <section class="block" id="install" data-nav="Install">
       <div class="wrap" data-tabs>
         <h2>How to install</h2>
         <p class="sub">Pawnorama is a beta and doesn&rsquo;t come from an app store, so your device will warn you the first time. These steps get you past that safely.</p>
@@ -215,7 +215,7 @@
           <button role="tab" data-tab="android">Android</button>
           <button role="tab" data-tab="ipad">iPad</button>
         </div>
-        <div class="panel" data-panel="macos" id="macos" style="scroll-margin-top:230px">
+        <div class="panel" data-panel="macos" id="macos" style="scroll-margin-top:118px">
           <div class="callout" style="margin-bottom:14px">
             <p><strong>Quickest: one command.</strong> Open <b>Terminal</b> (Applications &rarr; Utilities), paste this and press Return. It downloads Pawnorama, puts it in Applications and opens it, and macOS won&rsquo;t block it. <a href="https://github.com/artfred16/releases/blob/main/mac/install.sh">See what it does</a></p>
             <div class="cmd-code" style="margin:10px 0 4px"><code>curl -fsSL https://artfred16.github.io/releases/mac/install.sh | bash -s pawnorama</code><button type="button" class="btn primary" data-copy>Copy</button></div>
@@ -252,7 +252,7 @@
             <p><strong>Updating:</strong> Pawnorama tells you when a new version is out. Quit it, download the new one here, drag it to Applications and replace the old one. Your wallpapers and settings stay.</p>
           </div>
         </div>
-        <div class="panel" data-panel="windows" id="windows" style="scroll-margin-top:230px" hidden>
+        <div class="panel" data-panel="windows" id="windows" style="scroll-margin-top:118px" hidden>
           <div class="callout" style="margin-bottom:14px">
             <p><strong>Quickest: one command.</strong> Open <b>Command Prompt</b> or <b>PowerShell</b> from the Start menu, paste this and press Enter. It downloads Pawnorama and starts its installer, without the &ldquo;Windows protected your PC&rdquo; warning. <a href="https://github.com/artfred16/releases/blob/main/windows/install.ps1">See what it does</a></p>
             <div class="cmd-code" style="margin:10px 0 4px"><code>powershell -c "&amp; ([scriptblock]::Create((irm https://artfred16.github.io/releases/windows/install.ps1))) pawnorama"</code><button type="button" class="btn primary" data-copy>Copy</button></div>
@@ -287,7 +287,7 @@
             <p><strong>Updating:</strong> Pawnorama tells you when a new version is out. Download the new installer here and run it. Your wallpapers and settings stay.</p>
           </div>
         </div>
-        <div class="panel" data-panel="linux" id="linux" style="scroll-margin-top:230px" hidden>
+        <div class="panel" data-panel="linux" id="linux" style="scroll-margin-top:118px" hidden>
           <div class="callout" style="margin-bottom:14px">
             <p><strong>Quickest: one command.</strong> Open a terminal, paste this and press Enter. It downloads Pawnorama and installs it with apt, so it asks for your password. For Debian, Ubuntu, Linux Mint and others with apt. <a href="https://github.com/artfred16/releases/blob/main/linux/install.sh">See what it does</a></p>
             <div class="cmd-code" style="margin:10px 0 4px"><code>curl -fsSL https://artfred16.github.io/releases/linux/install.sh | bash -s pawnorama</code><button type="button" class="btn primary" data-copy>Copy</button></div>
@@ -322,7 +322,7 @@
             <p><strong>Updating:</strong> Pawnorama tells you when a new version is out. Download it here and install it the same way. Your wallpapers and settings stay.</p>
           </div>
         </div>
-        <div class="panel" data-panel="android" id="android" style="scroll-margin-top:230px" hidden>
+        <div class="panel" data-panel="android" id="android" style="scroll-margin-top:118px" hidden>
           <ol class="steps">
             <li>
               <h3>Download the APK on your tablet or phone</h3>
@@ -345,7 +345,7 @@
             <p><strong>Updating:</strong> new versions are posted on this page. Install the new APK over the old one and your wallpapers stay.</p>
           </div>
         </div>
-        <div class="panel" data-panel="ipad" id="ipad" style="scroll-margin-top:230px" hidden>
+        <div class="panel" data-panel="ipad" id="ipad" style="scroll-margin-top:118px" hidden>
           <div class="callout warn" style="margin-bottom:14px">
             <p><strong>Before you start:</strong> this one is for people who like to try things. It has only been tested on simulated iPads and iPhones, never on a real one. Apple doesn&rsquo;t allow a normal download, so you install it from a computer with Sideloadly, a free tool that isn&rsquo;t ours. With a free Apple ID it stops opening after 7 days, until you install it again.</p>
           </div>
@@ -381,10 +381,11 @@
             <p><strong>After 7 days, or for a new version:</strong> do step 3 again with the same Apple ID, without deleting the app, so your wallpapers stay. Sideloadly can also renew it for you while your computer is on and can see the iPad.</p>
           </div>
         </div>
+        <p class="sub" style="margin-top:22px"><strong>Installed?</strong> <a href="guide/">Learn how to use Pawnorama</a>, step by step.</p>
       </div>
     </section>
 
-    <section class="block">
+    <section class="block" id="questions" data-nav="Questions">
       <div class="wrap">
         <h2>Questions</h2>
         <p class="sub">&nbsp;</p>
@@ -403,7 +404,7 @@
       </div>
     </section>
 
-    <section class="block changelog">
+    <section class="block changelog" id="whats-new" data-nav="What&rsquo;s new">
       <div class="wrap">
         <h2>What&rsquo;s new</h2>
         <p class="sub">&nbsp;</p>
@@ -503,9 +504,9 @@
   <footer>
     <div class="wrap">
       <span>Pawnorama · © 2026 Artfred · <a href="https://artfred16.github.io/">Portfolio</a></span>
-      <span><a href="https://github.com/artfred16/releases/issues">Report a bug</a> · <a href="https://github.com/artfred16/releases/releases?q=pawnorama-v">All versions</a></span>
+      <span><a href="guide/">How to use</a> · <a href="https://github.com/artfred16/releases/issues">Report a bug</a> · <a href="https://github.com/artfred16/releases/releases?q=pawnorama-v">All versions</a></span>
     </div>
   </footer>
-  <script src="../assets/site.js?v=9"></script>
+  <script src="../assets/site.js?v=10"></script>
 </body>
 </html>

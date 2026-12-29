@@ -7,7 +7,7 @@
   <meta name="description" content="Karaoke on your Google TV, Android phone, Mac, Windows or Linux computer. Search while a song plays, and let friends add songs from their phones by scanning a QR code. Free.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="../assets/img/purraoke/icon.svg">
-  <link rel="stylesheet" href="../assets/css/site.css?v=10">
+  <link rel="stylesheet" href="../assets/css/site.css?v=11">
   <style>
     #ask { width: min(460px, calc(100vw - 32px)); padding: 26px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); color: inherit; }
     #ask::backdrop { background: rgb(0 0 0 / .55); }
@@ -33,7 +33,7 @@
       <div class="callout warn" role="note" style="margin:0">
         <p><strong>⚠️ Read this first.</strong> Purraoke plays YouTube videos outside YouTube's own player, which YouTube's terms don't allow. It is a personal project for singing at home, not for bars, events or any business. It isn't made or approved by YouTube or Google. Use it at your own risk, under the <a href="#terms">terms below</a>. It may stop working at any time.</p>
       </div>
-      <details id="terms" style="margin-top:10px;scroll-margin-top:84px">
+      <details id="terms" style="margin-top:10px">
         <summary>Terms of use and disclaimer</summary>
         <ul>
           <li><strong>As is.</strong> Purraoke is free and comes without any warranty. It may have bugs, stop working or be taken down without notice.</li>
@@ -69,7 +69,7 @@
       </div>
     </section>
 
-    <section class="block">
+    <section class="block" id="screenshots" data-nav="Screenshots">
       <div class="wrap">
         <h2>Screenshots</h2>
         <p class="sub">Shown with sample songs.</p>
@@ -83,7 +83,7 @@
       </div>
     </section>
 
-    <section class="block">
+    <section class="block" id="features" data-nav="Features">
       <div class="wrap">
         <h2>What it does</h2>
         <p class="sub">One queue, shared by everyone in the room.</p>
@@ -98,7 +98,7 @@
       </div>
     </section>
 
-    <section class="block" id="download">
+    <section class="block" id="download" data-nav="Download">
       <div class="wrap">
         <h2>Download</h2>
         <p class="sub">Version 1.1.1. Purraoke is shared with friends on Google Drive. Ask for access with your Google account, and I'll approve people I know. I will see your name and email address.</p>
@@ -173,7 +173,7 @@
       </div>
     </section>
 
-    <section class="block" id="install">
+    <section class="block" id="install" data-nav="Install">
       <div class="wrap" data-tabs>
         <h2>How to install</h2>
         <p class="sub">Purraoke isn't signed by Apple or Microsoft yet, so your computer may warn you the first time. These steps get you past that safely.</p>
@@ -185,7 +185,7 @@
           <button role="tab" data-tab="tv">Google TV</button>
         </div>
 
-        <div class="panel" data-panel="macos" id="macos" style="scroll-margin-top:230px">
+        <div class="panel" data-panel="macos" id="macos" style="scroll-margin-top:118px">
           <ol class="steps">
             <li>
               <h3>Open the .dmg and drag Purraoke to Applications</h3>
@@ -307,10 +307,11 @@
             <p><strong>Updating:</strong> get the new version from the same Drive folder and install it over the old one. Your queue and settings are kept.</p>
           </div>
         </div>
+        <p class="sub" style="margin-top:22px"><strong>Installed?</strong> <a href="guide/">Learn how to use Purraoke</a>, step by step.</p>
       </div>
     </section>
 
-    <section class="block">
+    <section class="block" id="questions" data-nav="Questions">
       <div class="wrap">
         <h2>Questions</h2>
         <p class="sub">&nbsp;</p>
@@ -322,7 +323,7 @@
       </div>
     </section>
 
-    <section class="block changelog">
+    <section class="block changelog" id="whats-new" data-nav="What&rsquo;s new">
       <div class="wrap">
         <h2>What's new</h2>
         <p class="sub">&nbsp;</p>
@@ -366,7 +367,7 @@
   <footer>
     <div class="wrap">
       <span>Purraoke · © 2026 Artfred · <a href="https://artfred16.github.io/">Portfolio</a></span>
-      <span><a href="https://github.com/artfred16/releases/issues">Report a bug</a></span>
+      <span><a href="guide/">How to use</a> · <a href="https://github.com/artfred16/releases/issues">Report a bug</a></span>
     </div>
   </footer>
   <dialog id="ask" aria-labelledby="askTitle">
@@ -378,7 +379,7 @@
       <button class="btn ghost" id="cancel" type="button">Cancel</button>
     </div>
   </dialog>
-  <script src="../assets/site.js?v=9"></script>
+  <script src="../assets/site.js?v=10"></script>
 <script>
     // A link to the terms also opens them.
     document.querySelectorAll('a[href="#terms"]').forEach((a) => a.addEventListener('click', () => { document.getElementById('terms').open = true; }));

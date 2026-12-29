@@ -76,3 +76,50 @@ const openFor = (hash) => {
 document.addEventListener('click', (e) => openFor(e.target.closest('a[href^="#"]')?.getAttribute('href')))
 addEventListener('hashchange', () => openFor(location.hash))
 if (location.hash) openFor(location.hash)
+
+// Page navigation: a row under the top bar with a link to each <section data-nav="Label">,
+// plus "How to use" after the section that links to the guide. The section you're
+// reading is marked, and on phones the row scrolls to keep its link in view.
+const navSections = [...document.querySelectorAll('main > section[id][data-nav]')]
+const topBar = document.querySelector('header.top')
+if (topBar && navSections.length > 1) {
+  const bar = document.createElement('div')
+  bar.className = 'page-nav'
+  bar.setAttribute('role', 'navigation')
+  bar.setAttribute('aria-label', 'On this page')
+  const row = document.createElement('div')
+  row.className = 'pn-row'
+  bar.append(row)
+  const links = new Map()
+  for (const section of navSections) {
+    const a = document.createElement('a')
+    a.href = '#' + section.id
+    a.innerHTML = section.dataset.nav
+    row.append(a)
+    links.set(section, a)
+    if (section.querySelector('a[href="guide/"]')) {
+      const guide = document.createElement('a')
+      guide.href = 'guide/'
+      guide.textContent = 'How to use'
+      row.append(guide)
+    }
+  }
+  topBar.append(bar)
+  let current = null
+  const mark = () => {
+    const line = bar.getBoundingClientRect().bottom + 48
+    let now = null
+    for (const section of navSections) if (section.getBoundingClientRect().top <= line) now = section
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) now = navSections.at(-1)
+    if (now === current) return
+    links.get(current)?.removeAttribute('aria-current')
+    current = now
+    const a = links.get(now)
+    if (!a) return
+    a.setAttribute('aria-current', 'true')
+    row.scrollTo({ left: a.offsetLeft - (row.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' })
+  }
+  addEventListener('scroll', mark, { passive: true })
+  addEventListener('resize', mark)
+  mark()
+}

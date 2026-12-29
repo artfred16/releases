@@ -61,6 +61,12 @@ curl -fsSL https://artfred16.github.io/releases/linux/install.sh | bash -s pawno
 
 A new app needs a line in the list at the top of `mac/install.sh`, `windows/install.ps1` or `linux/install.sh`, and the "download and install in one step" row (`.dl-cmd`) under its Download button.
 
+## Page navigation and guides
+
+The bar under the header is made by `assets/site.js` from every `<section id="…" data-nav="Label">` in `<main>`, in page order; "How to use" goes after the section that links to `guide/`. A new section shows up in the bar once it has `id` and `data-nav`.
+
+Each app has a "How to use" guide at `<app>/guide/index.html`, linked from under its install steps and from its footer. When a version changes what people see or do, update the guide with the app page.
+
 ## Publishing a new version
 
 1. Build the app (EAS for the Whisker Shutter and Monieover APKs; `scripts/ipa.sh` in Whisker Shutter's repo for its `.ipa`; a signed local Gradle build for the Scratchpawd APK and `scripts/ipa.sh` in its repo for the `.ipa`; `npm run tauri build` or the Satchel CI for Satchel; Chatabby's and Pawnorama's `RELEASING.md`; `./build.sh` in the extension's repo for the `.zip`).

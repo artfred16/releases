@@ -239,6 +239,17 @@ section.support.home { border-top: 0; padding-top: 0; padding-bottom: 64px; }
   .brand { font-size: 0.92rem; gap: 8px; }
   .top nav a.coffee { padding: 5px 9px; font-size: 0.85rem; }
 }
+/* Page navigation: the second row of the top bar, made by site.js from section[data-nav]. */
+.page-nav { border-top: 1px solid var(--line); }
+.pn-row { position: relative; max-width: 1080px; margin: 0 auto; padding: 6px 24px; display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+.pn-row::-webkit-scrollbar { display: none; }
+.pn-row a { flex: none; text-decoration: none; color: var(--muted); font-size: 0.9rem; padding: 6px 12px; border-radius: 999px; white-space: nowrap; }
+.pn-row a:hover { color: var(--ink); background: var(--tint); }
+.pn-row a[aria-current] { color: var(--accent-ink); background: var(--accent); }
+@media (max-width: 360px) { .pn-row { padding: 6px 16px; } }
+/* Links land below the top bar, and below the page navigation when there is one. */
+html { scroll-padding-top: 72px; }
+html:has(.page-nav) { scroll-padding-top: 116px; }
 section.support.home > .wrap { padding: 0; max-width: none; }
 
 /* QR code beside a short text. Hidden on phones, where there is nothing to scan it with. */
@@ -251,7 +262,7 @@ section.support.home > .wrap { padding: 0; max-width: none; }
 .mac-blocked {
   grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; align-items: center;
   background: var(--tint); border: 1px solid var(--line); border-left: 4px solid var(--accent);
-  border-radius: var(--radius); padding: 20px 22px; margin: 4px 0 6px; min-width: 0; scroll-margin-top: 90px;
+  border-radius: var(--radius); padding: 20px 22px; margin: 4px 0 6px; min-width: 0;
 }
 .mac-blocked h3 { margin: 0 0 6px; font-size: 1.1rem; }
 .mac-blocked p { margin: 0 0 10px; color: var(--muted); }
@@ -289,7 +300,7 @@ section.support.home > .wrap { padding: 0; max-width: none; }
 .dl-cmd {
   display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 16px; align-items: start;
   background: color-mix(in srgb, var(--accent) 9%, var(--bg)); border: 2px solid var(--accent);
-  border-radius: var(--radius); padding: 16px 20px; min-width: 0; scroll-margin-top: 90px;
+  border-radius: var(--radius); padding: 16px 20px; min-width: 0;
 }
 .dl-cmd .os {
   width: 44px; height: 44px; border-radius: 11px; display: grid; place-items: center;

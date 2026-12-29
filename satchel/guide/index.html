@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to use Satchel: your clipboard history on Mac, Windows and Linux</title>
+  <meta name="description" content="Learn how to open Satchel, paste something you copied earlier, find and pin items, and choose your layout, privacy and update settings.">
+  <link rel="icon" href="../../assets/img/satchel/icon.svg">
+  <link rel="stylesheet" href="../../assets/css/site.css?v=11">
+</head>
+<body style="--accent:#5b6cff;--accent-ink:#ffffff;--tint:color-mix(in srgb,#5b6cff 9%,var(--surface))">
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="../../"><span class="dot"></span>Apps by Artfred</a>
+      <nav><a class="coffee" href="https://buymeacoffee.com/artfred16">☕ Buy me a coffee</a><a href="https://artfred16.github.io/">Portfolio ↗</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <img class="icon" src="../../assets/img/satchel/icon.png?v=2" alt="Satchel icon">
+        <h1>How to use Satchel</h1>
+        <p class="tagline">Everything you copy, one shortcut away.</p>
+        <p class="lede">This guide is for Satchel 0.2.1 beta on Mac, Windows and Linux. It shows you how to get set up, paste something you copied earlier, and keep your history the way you like it.</p>
+        <div class="cta"><a class="btn ghost" href="../">Download and install</a></div>
+      </div>
+    </div>
+
+    <section class="block">
+      <div class="wrap">
+        <h2>In this guide</h2>
+        <ul>
+          <li><a href="#getting-started">Getting started</a></li>
+          <li><a href="#paste">Paste something you copied earlier</a></li>
+          <li><a href="#find">Find an item</a></li>
+          <li><a href="#pin">Pin or delete an item</a></li>
+          <li><a href="#layout">Change how Satchel looks and opens</a></li>
+          <li><a href="#privacy">Keep private things out of your history</a></li>
+          <li><a href="#shortcuts">Keyboard shortcuts</a></li>
+          <li><a href="#data">Where your history is kept</a></li>
+          <li><a href="#updates">Updating Satchel</a></li>
+          <li><a href="#help">Something not working?</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="getting-started">
+      <div class="wrap" data-tabs>
+        <h2>Getting started</h2>
+        <p class="sub">The first time you open Satchel, a short welcome window walks you through setup. After that, Satchel waits quietly in the background and saves what you copy.</p>
+        <div class="tabs" role="tablist">
+          <button role="tab" data-tab="macos">macOS</button>
+          <button role="tab" data-tab="windows">Windows</button>
+          <button role="tab" data-tab="linux">Linux</button>
+        </div>
+
+        <div class="panel" data-panel="macos">
+          <ol class="steps">
+            <li>
+              <h3>Open Satchel</h3>
+              <p>Open Satchel from <span class="path">Applications</span>. The welcome window says <em>Welcome to Satchel</em>. Click <span class="path">Continue</span>.</p>
+            </li>
+            <li>
+              <h3>Allow Accessibility</h3>
+              <p>Satchel needs this to paste into the app you were using. Click <span class="path">Open System Settings</span>, then turn on the switch next to <span class="path">Satchel</span> in <span class="path">Privacy &amp; Security &rarr; Accessibility</span>.</p>
+              <p>When the window says <em>Access granted</em>, click <span class="path">Continue</span>. If you&rsquo;d rather not, click <span class="path">Skip</span>: Satchel then copies the item you pick, and you press <kbd>⌘</kbd><kbd>V</kbd> yourself.</p>
+            </li>
+            <li>
+              <h3>Choose launch at login</h3>
+              <p>Tick <span class="path">Launch Satchel at login</span> so your history is there every time you start your Mac. <span class="path">Check for updates once a day</span> is ticked already; untick it if you don&rsquo;t want Satchel to look for new versions. Click <span class="path">Continue</span>.</p>
+            </li>
+            <li>
+              <h3>Click Done</h3>
+              <p>The last step shows your shortcut, <kbd>⌘</kbd><kbd>⇧</kbd><kbd>V</kbd>. Click <span class="path">Done</span>. Satchel&rsquo;s icon is now in the menu bar at the top of your screen.</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="panel" data-panel="windows" hidden>
+          <ol class="steps">
+            <li>
+              <h3>Open Satchel</h3>
+              <p>Satchel starts when the installer finishes. The welcome window says <em>Welcome to Satchel</em>. Click <span class="path">Continue</span>.</p>
+            </li>
+            <li>
+              <h3>Choose launch at login</h3>
+              <p>Tick <span class="path">Launch Satchel at login</span> so your history is there every time you start Windows. <span class="path">Check for updates once a day</span> is ticked already; untick it if you don&rsquo;t want Satchel to look for new versions. Click <span class="path">Continue</span>.</p>
+            </li>
+            <li>
+              <h3>Click Done</h3>
+              <p>The last step shows your shortcut, <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>V</kbd>. Click <span class="path">Done</span>. Satchel&rsquo;s icon is now in the system tray by the clock. If you don&rsquo;t see it, click <span class="path">^</span> to show hidden icons.</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="panel" data-panel="linux" hidden>
+          <ol class="steps">
+            <li>
+              <h3>Open Satchel</h3>
+              <p>Open Satchel from your app menu. The welcome window says <em>Welcome to Satchel</em>. Click <span class="path">Continue</span>.</p>
+            </li>
+            <li>
+              <h3>Choose launch at login</h3>
+              <p>Tick <span class="path">Launch Satchel at login</span> so your history is there every time you log in. <span class="path">Check for updates once a day</span> is ticked already; untick it if you don&rsquo;t want Satchel to look for new versions. Click <span class="path">Continue</span>.</p>
+            </li>
+            <li>
+              <h3>On Wayland, set a shortcut</h3>
+              <p>Wayland doesn&rsquo;t let apps listen for shortcuts, so Satchel shows a <em>Set a shortcut</em> step. Click <span class="path">Copy command</span>, then add a custom shortcut in your desktop&rsquo;s settings that runs <code>satchel --toggle</code>:</p>
+              <ul>
+                <li>GNOME: <span class="path">Settings &rarr; Keyboard &rarr; Custom Shortcuts</span></li>
+                <li>KDE: <span class="path">System Settings &rarr; Shortcuts &rarr; Custom Shortcuts</span></li>
+              </ul>
+              <p>If you use the AppImage, put its full path in front of <code>--toggle</code> instead of <code>satchel</code>. On X11 you don&rsquo;t see this step: the shortcut works right away.</p>
+            </li>
+            <li>
+              <h3>Click Done</h3>
+              <p>The last step shows your shortcut, <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>V</kbd> (or the one you set up on Wayland). Click <span class="path">Done</span>. Satchel also shows an icon in your system tray.</p>
+            </li>
+          </ol>
+          <div class="callout warn">
+            <p><strong>On Wayland,</strong> Satchel can&rsquo;t paste for you. When you pick an item, it copies it and shows <em>Copied &mdash; press Ctrl+V</em>, so you press <kbd>Ctrl</kbd><kbd>V</kbd> yourself.</p>
+          </div>
+        </div>
+
+        <div class="callout">
+          <p><strong>The menu bar or tray icon</strong> has everything else: <span class="path">Open Satchel</span>, <span class="path">Pause capture</span>, <span class="path">Settings…</span> and <span class="path">Quit Satchel</span>. You can change what you chose in the welcome window later, in <span class="path">Settings…</span>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="paste">
+      <div class="wrap">
+        <h2>Paste something you copied earlier</h2>
+        <p class="sub">Copy as you always do. Satchel saves text, formatted text, code, links, colors, images and files. On Windows and Linux, press Ctrl wherever this guide says ⌘.</p>
+        <ol class="steps">
+          <li>
+            <h3>Go to where you want to paste</h3>
+            <p>Click in the document, message or field where the item should go.</p>
+          </li>
+          <li>
+            <h3>Press <kbd>⌘</kbd><kbd>⇧</kbd><kbd>V</kbd></h3>
+            <p>Satchel&rsquo;s panel opens with your newest items at the top. You can also choose <span class="path">Open Satchel</span> from the menu bar or tray icon.</p>
+          </li>
+          <li>
+            <h3>Pick an item</h3>
+            <p>Click it, or move to it with the arrow keys and press <kbd>↵</kbd>. Satchel pastes it into the app you were using and closes.</p>
+            <ul>
+              <li><kbd>⇧</kbd><kbd>↵</kbd> pastes it as plain text, without its formatting.</li>
+              <li><kbd>⌘</kbd><kbd>1</kbd> to <kbd>⌘</kbd><kbd>9</kbd> paste one of the first nine items straight away. Each item shows its number.</li>
+            </ul>
+          </li>
+          <li>
+            <h3>Or close it without pasting</h3>
+            <p>Press <kbd>Esc</kbd>, or click anywhere outside the panel.</p>
+          </li>
+        </ol>
+        <img src="../../assets/img/satchel/01-panel.jpg" alt="Satchel's panel on the right side of the screen, showing a link, code, an image, a color and formatted notes as cards" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <div class="callout">
+          <p><strong>Tip:</strong> press <kbd>Space</kbd> to see the selected item larger, such as a long piece of text or an image. Press <kbd>Space</kbd> or <kbd>Esc</kbd> again to go back. This works while the search box is empty.</p>
+          <p>When you copy the same thing twice, Satchel keeps one copy and moves it to the top.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="find">
+      <div class="wrap">
+        <h2>Find an item</h2>
+        <p class="sub">Satchel keeps up to 500 items unless you change it, so searching is often quicker than scrolling.</p>
+        <ol class="steps">
+          <li>
+            <h3>Type to search</h3>
+            <p>When the panel opens, the <span class="path">Search clipboard…</span> box is ready. Type a word from the item, or part of a file name. If nothing fits, Satchel says <em>No matches</em>.</p>
+          </li>
+          <li>
+            <h3>Or filter by type</h3>
+            <p>Click a filter under the search box: <span class="path">All</span>, <span class="path">Text</span>, <span class="path">Images</span>, <span class="path">Files</span> or <span class="path">★ Pinned</span>. <span class="path">Text</span> includes formatted text.</p>
+          </li>
+          <li>
+            <h3>Paste it</h3>
+            <p>Click the item, or use the arrow keys and press <kbd>↵</kbd>. Next time you open Satchel, the search box is empty again.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block" id="pin">
+      <div class="wrap">
+        <h2>Pin or delete an item</h2>
+        <p class="sub">Pin what you paste often, such as an address, a reply or a command. Pinned items stay when old items are deleted or you clear the history.</p>
+        <ol class="steps">
+          <li>
+            <h3>Select the item</h3>
+            <p>Open Satchel and move to the item with the arrow keys. A click pastes the item straight away, unless you changed <span class="path">Clicking an item</span> to <span class="path">Selects it</span> (see <a href="#layout">below</a>).</p>
+          </li>
+          <li>
+            <h3>Press <kbd>⌘</kbd><kbd>P</kbd> to pin it</h3>
+            <p>A ★ appears on the item. Press <kbd>⌘</kbd><kbd>P</kbd> again to unpin it. Click <span class="path">★ Pinned</span> to see only your pinned items.</p>
+          </li>
+          <li>
+            <h3>Or delete it</h3>
+            <p>Press <kbd>⌘</kbd><kbd>⌫</kbd> on a Mac, or <kbd>Ctrl</kbd><kbd>Delete</kbd> on Windows and Linux, to remove the selected item from your history.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block" id="layout">
+      <div class="wrap">
+        <h2>Change how Satchel looks and opens</h2>
+        <p class="sub">Open <span class="path">Settings…</span> from the menu bar or tray icon. Changes apply as soon as you make them.</p>
+        <ol class="steps">
+          <li>
+            <h3>Put the panel where you like it</h3>
+            <p>Under <span class="path">Appearance</span>, choose a <span class="path">Position</span>: <span class="path">Right</span>, <span class="path">Left</span>, <span class="path">Top</span>, <span class="path">Bottom</span> or <span class="path">Center</span>. With <span class="path">Top</span> or <span class="path">Bottom</span>, move between items with the left and right arrow keys.</p>
+          </li>
+          <li>
+            <h3>Pick cards or compact rows</h3>
+            <p>Under <span class="path">Style</span>, <span class="path">Cards</span> shows a preview of every item. <span class="path">Compact</span> shows one line per item, with a preview of the selected one next to the list or above it.</p>
+          </li>
+          <li>
+            <h3>Decide what a click does</h3>
+            <p>Under <span class="path">Pasting</span>, <span class="path">Clicking an item</span> is set to <span class="path">Pastes it</span>. Choose <span class="path">Selects it</span> if you&rsquo;d rather click to select, then double-click or press <kbd>↵</kbd> to paste.</p>
+          </li>
+          <li>
+            <h3>Change the shortcut</h3>
+            <p>Under <span class="path">Shortcut</span>, click the button next to <span class="path">Open Satchel</span>. It says <em>Press a key combination…</em>. Press the keys you want, with at least one of <kbd>⌘</kbd>, <kbd>Ctrl</kbd>, <kbd>Alt</kbd> or <kbd>⇧</kbd>. Press <kbd>Esc</kbd> to cancel. If Satchel can&rsquo;t use that shortcut, it says why under the button.</p>
+            <p>On Linux with Wayland, change the custom shortcut in your desktop&rsquo;s settings instead.</p>
+          </li>
+          <li>
+            <h3>Start Satchel when you log in</h3>
+            <p>Under <span class="path">General</span>, tick or untick <span class="path">Launch at login</span>.</p>
+          </li>
+        </ol>
+        <img src="../../assets/img/satchel/02-compact.jpg" alt="Satchel in the center of the screen in the Compact style, with a list of items on the left and a preview of the selected link on the right" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+      </div>
+    </section>
+
+    <section class="block" id="privacy">
+      <div class="wrap">
+        <h2>Keep private things out of your history</h2>
+        <p class="sub">Your history stays on your computer. These settings decide what Satchel saves, and for how long.</p>
+        <ol class="steps">
+          <li>
+            <h3>Pause capture for a while</h3>
+            <p>Choose <span class="path">Pause capture</span> from the menu bar or tray icon, or tick it in <span class="path">Settings &rarr; Privacy</span>. Nothing you copy is saved until you turn it off again.</p>
+          </li>
+          <li>
+            <h3>Ignore an app, such as a password manager</h3>
+            <p>In <span class="path">Settings &rarr; Privacy &rarr; Ignored apps</span>, type the app&rsquo;s name and click <span class="path">Add</span>. Use the name Satchel shows at the top of items copied from that app. Click <span class="path">×</span> next to a name to stop ignoring it.</p>
+            <p>The list already has common password managers, such as 1Password, Bitwarden, KeePassXC, Dashlane, LastPass, Proton Pass, Passwords and Keychain Access. Password managers that mark what they copy as private are skipped too.</p>
+          </li>
+          <li>
+            <h3>Delete old items automatically</h3>
+            <p>In <span class="path">Settings &rarr; History &rarr; Delete items after</span>, choose <span class="path">30 days</span>, <span class="path">7 days</span>, <span class="path">8 hours</span> or <span class="path">30 minutes</span>. Items you haven&rsquo;t copied or pasted in that time are deleted for good. When you pick a shorter time, Satchel asks first: click <span class="path">Delete older items</span> to go ahead, or <span class="path">Cancel</span>. It is set to <span class="path">Never</span> until you choose.</p>
+          </li>
+          <li>
+            <h3>Clear the whole history</h3>
+            <p>In <span class="path">Settings &rarr; History</span>, click <span class="path">Clear history</span>. Pinned items stay while <span class="path">Keep pinned</span> is ticked. Untick it first to remove everything.</p>
+          </li>
+        </ol>
+        <div class="callout">
+          <p><strong>Tip:</strong> <span class="path">Max items</span> (500 at first) is how many items Satchel keeps. When there are more, the oldest unpinned ones go. <span class="path">Max item size (MB)</span> (10 at first) skips anything bigger, such as a very large image.</p>
+        </div>
+        <div class="callout warn">
+          <p><strong>On Linux with Wayland,</strong> Satchel can&rsquo;t tell which app you copied from, so <span class="path">Ignored apps</span> doesn&rsquo;t work there. Use <span class="path">Pause capture</span> instead.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="shortcuts">
+      <div class="wrap">
+        <h2>Keyboard shortcuts</h2>
+        <p class="sub">These work while Satchel&rsquo;s panel is open, and are also listed at its bottom edge. On Windows and Linux, press Ctrl instead of ⌘.</p>
+        <ul>
+          <li><kbd>⌘</kbd><kbd>⇧</kbd><kbd>V</kbd>: open or close Satchel (from any app)</li>
+          <li><kbd>↑</kbd> <kbd>↓</kbd>: move between items (<kbd>←</kbd> <kbd>→</kbd> when the panel is at the top or bottom)</li>
+          <li><kbd>↵</kbd>: paste the selected item</li>
+          <li><kbd>⇧</kbd><kbd>↵</kbd>: paste it as plain text</li>
+          <li><kbd>⌘</kbd><kbd>1</kbd> to <kbd>⌘</kbd><kbd>9</kbd>: paste one of the first nine items</li>
+          <li><kbd>⌘</kbd><kbd>P</kbd>: pin or unpin the selected item</li>
+          <li><kbd>⌘</kbd><kbd>⌫</kbd> (<kbd>Ctrl</kbd><kbd>Delete</kbd> on Windows and Linux): delete the selected item</li>
+          <li><kbd>Space</kbd>: show the selected item larger, when the search box is empty</li>
+          <li><kbd>Esc</kbd>: close the larger view, or close Satchel</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="data">
+      <div class="wrap">
+        <h2>Where your history is kept</h2>
+        <p class="sub">Satchel has no account and no cloud. Your history, copied images and settings are kept in one folder on your computer:</p>
+        <ul>
+          <li>macOS: <code>~/Library/Application Support/app.satchel/</code></li>
+          <li>Windows: <code>%APPDATA%\app.satchel\</code></li>
+          <li>Linux: <code>~/.local/share/app.satchel/</code></li>
+        </ul>
+        <div class="callout">
+          <p>To empty your history, use <span class="path">Settings &rarr; History &rarr; Clear history</span>. The only time Satchel goes online is the daily update check, and with that turned off it makes no network calls at all.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="updates">
+      <div class="wrap">
+        <h2>Updating Satchel</h2>
+        <p class="sub">Satchel checks for a new version once a day and always asks before installing anything.</p>
+        <ol class="steps">
+          <li>
+            <h3>Watch for the banner</h3>
+            <p>When a new version is out, a banner at the top of the panel and in Settings says which version of Satchel is available. The menu bar or tray icon also shows <span class="path">Update available</span>, which opens Settings.</p>
+          </li>
+          <li>
+            <h3>Install it</h3>
+            <ul>
+              <li><strong>Windows and the Linux AppImage:</strong> click <span class="path">Install</span> and Satchel updates itself.</li>
+              <li><strong>Mac and the Linux .deb:</strong> click <span class="path">Download</span> to open the <a href="../">download page</a>, then install the new version the same way as the first time. On a Mac, drag it to Applications and replace the old one. Your history and settings stay.</li>
+            </ul>
+          </li>
+          <li>
+            <h3>Or wait until later</h3>
+            <p>Click <span class="path">Later</span> to hide the banner for that version. To look again, click <span class="path">Check now</span> in <span class="path">Settings &rarr; Updates</span>. It says <em>You&rsquo;re up to date</em> when there&rsquo;s nothing new.</p>
+          </li>
+        </ol>
+        <div class="callout">
+          <p><strong>Tip:</strong> to stop the daily check, untick <span class="path">Check for updates once a day</span> in <span class="path">Settings &rarr; Updates</span>. You can still click <span class="path">Check now</span> whenever you like.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="help">
+      <div class="wrap">
+        <h2>Something not working?</h2>
+        <p class="sub">Most problems have a quick answer.</p>
+        <ul>
+          <li><strong>A click copies but doesn&rsquo;t paste on a Mac:</strong> Satchel needs Accessibility. Check <span class="path">System Settings &rarr; Privacy &amp; Security &rarr; Accessibility</span>. If Satchel is already on, switch it off and on again.</li>
+          <li><strong>The shortcut does nothing:</strong> another app may use the same keys. Pick a different one in <span class="path">Settings &rarr; Shortcut</span>, or open Satchel from the menu bar or tray icon.</li>
+          <li>More answers are under <strong>Questions</strong> on the <a href="../#questions">Satchel download page</a>.</li>
+          <li>Still stuck? <a href="https://github.com/artfred16/releases/issues">Report a bug</a> and say which computer and version you use.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block support" id="support">
+      <div class="wrap">
+        <div class="coffee-card">
+          <div class="cup" aria-hidden="true">☕</div>
+          <div>
+            <h2>Enjoying Satchel?</h2>
+            <p>Satchel is free, with no ads and no tracking, and I build it in my spare time. If it saved you some time, a coffee helps me keep it updated and make the next app.</p>
+          </div>
+          <a class="btn coffee" href="https://buymeacoffee.com/artfred16">Buy me a coffee</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Satchel · © 2026 Artfred · <a href="https://artfred16.github.io/">Portfolio</a></span>
+      <span><a href="https://github.com/artfred16/releases/issues">Report a bug</a> · <a href="https://github.com/artfred16/releases/releases?q=satchel">All versions</a></span>
+    </div>
+  </footer>
+  <script src="../../assets/site.js?v=10"></script>
+</body>
+</html>

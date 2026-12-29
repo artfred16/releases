@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to use Catsnip: snip, mark up and copy text in Chrome</title>
+  <meta name="description" content="A step-by-step guide to Catsnip: snip a region, a full page or any window, mark it up with arrows, blur and numbered steps, copy the text off the image, and save it.">
+  <link rel="icon" href="../../assets/img/catsnip/icon.svg">
+  <link rel="stylesheet" href="../../assets/css/site.css?v=11">
+</head>
+<body style="--accent:#2563eb;--accent-ink:#ffffff;--tint:color-mix(in srgb,#2563eb 9%,var(--surface))">
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="../../"><span class="dot"></span>Apps by Artfred</a>
+      <nav><a class="coffee" href="https://buymeacoffee.com/artfred16">☕ Buy me a coffee</a><a href="https://artfred16.github.io/">Portfolio ↗</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <img class="icon" src="../../assets/img/catsnip/icon.png?v=2" alt="Catsnip icon">
+        <h1>How to use Catsnip</h1>
+        <p class="tagline">Snip it. Mark it. Grab the text.</p>
+        <p class="lede">This guide is for Catsnip 1.2.0 in Chrome, Edge, Brave and other Chromium browsers. It shows you how to take a snip, mark it up, copy the text off it and save it.</p>
+        <div class="cta"><a class="btn ghost" href="../">Download and install</a></div>
+      </div>
+    </div>
+
+    <section class="block">
+      <div class="wrap">
+        <h2>In this guide</h2>
+        <ul>
+          <li><a href="#start">Get started</a></li>
+          <li><a href="#snip">Snip part of a page, or all of it</a></li>
+          <li><a href="#desktop">Snip a screen or app window</a></li>
+          <li><a href="#markup">Mark up a snip</a></li>
+          <li><a href="#text">Copy the text off a snip</a></li>
+          <li><a href="#frame">Put your snip on a background</a></li>
+          <li><a href="#save">Copy and save</a></li>
+          <li><a href="#shortcuts">Keyboard shortcuts</a></li>
+          <li><a href="#privacy">Your snips, your settings and updates</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="start">
+      <div class="wrap">
+        <h2>Get started</h2>
+        <p class="sub">Catsnip lives in your browser&rsquo;s toolbar. It asks for nothing when you first use it.</p>
+        <ol class="steps">
+          <li>
+            <h3>Pin Catsnip to the toolbar</h3>
+            <p>Click the puzzle-piece icon in the toolbar and click the pin next to <span class="path">Catsnip</span>. Now the Catsnip icon is always one click away.</p>
+          </li>
+          <li>
+            <h3>Open the popup</h3>
+            <p>Go to the page you want to capture and click the Catsnip icon. The popup shows the page&rsquo;s address at the top and four ways to capture.</p>
+          </li>
+          <li>
+            <h3>Pick a mode</h3>
+            <p>Under <span class="path">In the browser</span>: <span class="path">Snip region</span>, <span class="path">Visible area</span> or <span class="path">Full page</span>. Under <span class="path">Outside the browser</span>: <span class="path">Screen or window</span>. The popup closes and Catsnip gets to work.</p>
+          </li>
+          <li>
+            <h3>Finish in the editor</h3>
+            <p>Each snip opens in Catsnip&rsquo;s editor, in a new tab. That&rsquo;s where you crop, mark up, copy the text and save.</p>
+          </li>
+        </ol>
+        <div class="callout">
+          <p><strong>Some pages can&rsquo;t be snipped from inside.</strong> Browser pages such as <code>chrome://</code> pages, the Chrome Web Store and other extensions&rsquo; pages are off-limits, so the three page modes are greyed out there. <span class="path">Screen or window</span> still works.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="snip">
+      <div class="wrap">
+        <h2>Snip part of a page, or all of it</h2>
+        <p class="sub">Three modes capture the page in the tab you&rsquo;re on.</p>
+        <ol class="steps">
+          <li>
+            <h3>Snip region: drag a box</h3>
+            <p>Click <span class="path">Snip region</span>, or press <kbd>⌘</kbd><kbd>⇧</kbd><kbd>S</kbd> (<kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>S</kbd> on Windows and Linux). The page freezes and dims. Drag a box over what you want. Its size shows just above it as you drag. Let go and the editor opens with just that part.</p>
+          </li>
+          <li>
+            <h3>Visible area: what&rsquo;s on screen now</h3>
+            <p>Click <span class="path">Visible area</span> to capture the part of the page you can see. You can crop it in the editor.</p>
+          </li>
+          <li>
+            <h3>Full page: the whole scrolling page</h3>
+            <p>Click <span class="path">Full page</span>. Catsnip scrolls down the page and joins the pieces into one tall picture, so it takes about a second per screen. Then it scrolls the page back to where you were.</p>
+          </li>
+        </ol>
+        <img src="../../assets/img/catsnip/01-region.jpg" alt="Dragging a region on a web page" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <div class="callout">
+          <p><strong>Tip:</strong> press <kbd>Esc</kbd> to cancel a region snip. A tiny drag or a click doesn&rsquo;t count, so you can simply start the box again.</p>
+        </div>
+        <div class="callout warn">
+          <p><strong>Keep the tab in front during a full-page snip.</strong> If you switch tabs or close it while Catsnip is scrolling, the snip stops. One picture holds a page up to about 52,000 pixels tall in a window 1,280 pixels wide. If a page is longer, the bottom is cut off and the editor tells you so.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="desktop">
+      <div class="wrap">
+        <h2>Snip a screen or app window</h2>
+        <p class="sub">Capture anything on your computer, even with the browser in the background.</p>
+        <ol class="steps">
+          <li>
+            <h3>Choose Screen or window</h3>
+            <p>Click the Catsnip icon and choose <span class="path">Screen or window</span>. The editor opens.</p>
+          </li>
+          <li>
+            <h3>Click Choose screen or window</h3>
+            <p>Click <span class="path">Choose screen or window</span>. Your browser&rsquo;s picker opens. Pick a whole screen or one app window and confirm.</p>
+          </li>
+          <li>
+            <h3>Crop it</h3>
+            <p>Catsnip takes one picture of it and stops sharing straight away. Use the crop tool (<kbd>C</kbd>) to keep just the part you need.</p>
+          </li>
+        </ol>
+        <img src="../../assets/img/catsnip/05-desktop.jpg" alt="Picking an app window on the desktop" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <div class="callout warn">
+          <p><strong>On a Mac,</strong> your browser needs permission to see the screen. Turn it on in <span class="path">System Settings → Privacy &amp; Security → Screen &amp; System Audio Recording</span>, then try again.</p>
+        </div>
+        <div class="callout">
+          <p><strong>Tip:</strong> to add more screen or window snips to the same editor tab, click <span class="path">+ Screen / window</span> under the list of snips on the left.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="markup">
+      <div class="wrap">
+        <h2>Mark up a snip</h2>
+        <p class="sub">The toolbar at the top of the editor has everything you need to point things out or hide them.</p>
+        <ol class="steps">
+          <li>
+            <h3>Pick a tool</h3>
+            <p>Choose <span class="path">Arrow</span>, <span class="path">Rectangle</span>, <span class="path">Ellipse</span>, <span class="path">Pen</span>, <span class="path">Highlighter</span> or <span class="path">Blur / redact</span>, then drag on the snip. Hover over a tool to see its name and letter key. A line under the snip tells you how to use the tool you picked.</p>
+          </li>
+          <li>
+            <h3>Pick a color and size</h3>
+            <p>Click a color swatch, or the color box for any color you like. Drag the <span class="path">Size</span> slider to make lines, text and step markers bigger or smaller.</p>
+          </li>
+          <li>
+            <h3>Move, resize or delete</h3>
+            <p>When you finish drawing, Catsnip switches to the <span class="path">Select</span> tool and selects what you drew. Drag it to move it, drag a handle to resize it, or press <kbd>Delete</kbd> to remove it. Pick a new color or size to change it. To change something you drew earlier, click it with the Select tool (<kbd>V</kbd>).</p>
+          </li>
+          <li>
+            <h3>Add text</h3>
+            <p>Choose <span class="path">Text</span>, click where the text should go and type. <kbd>Enter</kbd> confirms, <kbd>Shift</kbd><kbd>Enter</kbd> starts a new line and <kbd>Esc</kbd> cancels. To change text later, double-click it with the Select tool.</p>
+          </li>
+          <li>
+            <h3>Crop</h3>
+            <p>Choose <span class="path">Crop</span> and drag over the part you want to keep. It becomes the new image.</p>
+          </li>
+          <li>
+            <h3>Undo anything</h3>
+            <p>Click the undo or redo buttons, or press <kbd>⌘</kbd><kbd>Z</kbd> and <kbd>⌘</kbd><kbd>⇧</kbd><kbd>Z</kbd> (<kbd>Ctrl</kbd><kbd>Z</kbd> and <kbd>Ctrl</kbd><kbd>Y</kbd> on Windows and Linux). Undo also brings back what you cropped away.</p>
+          </li>
+        </ol>
+        <img src="../../assets/img/catsnip/02-annotate.jpg?v=2" alt="Editor with a box, an arrow, text and numbered steps" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+
+        <h3 style="margin-top:28px">Number the steps of a how-to</h3>
+        <ol class="steps">
+          <li>
+            <h3>Drop the markers</h3>
+            <p>Choose <span class="path">Numbered step</span> (<kbd>N</kbd>) and click each place in order. Catsnip drops 1, 2, 3 and so on. The tool stays on until you pick another one.</p>
+          </li>
+          <li>
+            <h3>Change a number</h3>
+            <p>Select a marker and type its new number, or use the <span class="path">Step</span> box in the toolbar. The other markers shift to make room. Delete a marker and the rest renumber themselves.</p>
+          </li>
+        </ol>
+        <div class="callout">
+          <p><strong>Tip:</strong> press <kbd>[</kbd> and <kbd>]</kbd> to jump to the previous or next step marker without the mouse.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="text">
+      <div class="wrap">
+        <h2>Copy the text off a snip</h2>
+        <p class="sub">Catsnip can read the words in any snip, on your own computer. It reads English text.</p>
+        <ol class="steps">
+          <li>
+            <h3>Click Grab text</h3>
+            <p>Click <span class="path">Grab text</span> in the toolbar. Catsnip reads the snip, which can take a few seconds the first time.</p>
+          </li>
+          <li>
+            <h3>Select and copy</h3>
+            <p>Drag over the words on the image to select them, then press <kbd>⌘</kbd><kbd>C</kbd> (<kbd>Ctrl</kbd><kbd>C</kbd> on Windows and Linux). Or click <span class="path">Copy all text</span>.</p>
+          </li>
+          <li>
+            <h3>Go back to editing</h3>
+            <p>Click <span class="path">Done</span>, press <kbd>Esc</kbd>, or pick any tool.</p>
+          </li>
+        </ol>
+        <img src="../../assets/img/catsnip/04-grabtext.jpg" alt="Selecting recognized text on a screenshot" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <div class="callout">
+          <p><strong>Want all the text at once?</strong> Click <span class="path">Extract text</span>. All the text appears in a panel on the right, where you can edit it and click <span class="path">Copy</span>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="frame">
+      <div class="wrap">
+        <h2>Put your snip on a background</h2>
+        <p class="sub">New snips sit on a colored background with rounded corners and a soft shadow. The controls are in the bar under the toolbar.</p>
+        <ol class="steps">
+          <li>
+            <h3>Pick a background</h3>
+            <p>Click one of the gradient or solid swatches, the checkered swatch for a transparent background, or the color box for your own color.</p>
+          </li>
+          <li>
+            <h3>Adjust the frame</h3>
+            <p>Drag <span class="path">Padding</span> for more or less space around the snip and <span class="path">Radius</span> for rounder corners. Untick <span class="path">Shadow</span> to remove the shadow.</p>
+          </li>
+          <li>
+            <h3>Or turn it off</h3>
+            <p>Untick <span class="path">Background</span> to save the plain screenshot.</p>
+          </li>
+        </ol>
+        <img src="../../assets/img/catsnip/03-frame.jpg" alt="A snip on a gradient background with rounded corners" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <div class="callout">
+          <p><strong>Tip:</strong> Catsnip remembers your background choices for the next snip.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="save">
+      <div class="wrap">
+        <h2>Copy and save</h2>
+        <p class="sub">The buttons on the right of the toolbar.</p>
+        <ol class="steps">
+          <li>
+            <h3>Copy it</h3>
+            <p>Click <span class="path">Copy</span> or press <kbd>⌘</kbd><kbd>C</kbd> (<kbd>Ctrl</kbd><kbd>C</kbd>) to put the snip on your clipboard as a PNG, then paste it into a chat, email or document.</p>
+          </li>
+          <li>
+            <h3>Choose PNG or JPEG</h3>
+            <p>Pick the format for saved files next to the <span class="path">Copy</span> button. PNG keeps every pixel sharp. JPEG makes smaller files.</p>
+          </li>
+          <li>
+            <h3>Save it</h3>
+            <p>Click <span class="path">Save</span> or press <kbd>⌘</kbd><kbd>S</kbd> (<kbd>Ctrl</kbd><kbd>S</kbd>). The file goes to your Downloads folder, named after the website it came from and the time.</p>
+          </li>
+          <li>
+            <h3>Save several snips at once</h3>
+            <p>When an editor tab holds more than one snip, they&rsquo;re listed on the left. Click one to work on it, or click its <span class="path">×</span> to remove it. Click <span class="path">Save all (ZIP)</span> to save them all in one ZIP file.</p>
+          </li>
+        </ol>
+        <div class="callout warn">
+          <p><strong>Save before you close the editor tab.</strong> Catsnip doesn&rsquo;t keep snips. Closing or reloading the tab removes them.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="shortcuts">
+      <div class="wrap">
+        <h2>Keyboard shortcuts</h2>
+        <p class="sub">On Windows and Linux, press <kbd>Ctrl</kbd> instead of <kbd>⌘</kbd>.</p>
+        <h3>Anywhere in the browser</h3>
+        <ul>
+          <li><kbd>⌘</kbd><kbd>⇧</kbd><kbd>S</kbd>: snip a region of the page you&rsquo;re on</li>
+          <li><kbd>Esc</kbd>: cancel a region snip</li>
+        </ul>
+        <h3 style="margin-top:20px">In the editor</h3>
+        <ul>
+          <li><kbd>V</kbd> Select, <kbd>C</kbd> Crop, <kbd>A</kbd> Arrow, <kbd>R</kbd> Rectangle, <kbd>O</kbd> Ellipse</li>
+          <li><kbd>P</kbd> Pen, <kbd>H</kbd> Highlighter, <kbd>T</kbd> Text, <kbd>B</kbd> Blur, <kbd>N</kbd> Numbered step</li>
+          <li><kbd>Delete</kbd> or <kbd>Backspace</kbd>: delete what&rsquo;s selected</li>
+          <li><kbd>Esc</kbd>: deselect, or leave Grab text</li>
+          <li><kbd>[</kbd> and <kbd>]</kbd>: select the previous or next step marker</li>
+          <li><kbd>⌘</kbd><kbd>Z</kbd>: undo · <kbd>⌘</kbd><kbd>⇧</kbd><kbd>Z</kbd> or <kbd>⌘</kbd><kbd>Y</kbd>: redo</li>
+          <li><kbd>⌘</kbd><kbd>C</kbd>: copy the snip · <kbd>⌘</kbd><kbd>S</kbd>: save it</li>
+        </ul>
+        <div class="callout">
+          <p><strong>Change the region shortcut:</strong> open <code>chrome://extensions/shortcuts</code> and set a new one for Catsnip. The popup shows whichever shortcut you set next to <span class="path">Snip region</span>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="privacy">
+      <div class="wrap">
+        <h2>Your snips, your settings and updates</h2>
+        <p class="sub">&nbsp;</p>
+        <ol class="steps">
+          <li>
+            <h3>Everything stays on your computer</h3>
+            <p>Catsnip makes no network calls and has no analytics. Text recognition runs with an engine that comes inside the extension. Your snips only leave the editor when you copy or save them.</p>
+          </li>
+          <li>
+            <h3>What Catsnip remembers</h3>
+            <p>Your last color, size, image format and background settings. Nothing else.</p>
+          </li>
+          <li>
+            <h3>Updates</h3>
+            <p>If you installed Catsnip from the Chrome Web Store, your browser updates it by itself. If you loaded the .zip by hand, check the <a href="../">Catsnip page</a> for new versions. To see which version you have, click the Catsnip icon and then <span class="path">About</span> at the bottom of the popup.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block" id="help">
+      <div class="wrap">
+        <h2>Something not working?</h2>
+        <p class="sub">Look through the questions on the <a href="../#questions">Catsnip page</a>, or <a href="https://github.com/artfred16/catsnip/issues">report a bug</a> and say what you did and what happened.</p>
+      </div>
+    </section>
+
+    <section class="block support" id="support">
+      <div class="wrap">
+        <div class="coffee-card">
+          <div class="cup" aria-hidden="true">☕</div>
+          <div>
+            <h2>Enjoying Catsnip?</h2>
+            <p>Catsnip is free, with no ads and no tracking, and I build it in my spare time. If it saved you some time, a coffee helps me keep it updated and make the next app.</p>
+          </div>
+          <a class="btn coffee" href="https://buymeacoffee.com/artfred16">Buy me a coffee</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Catsnip · © 2026 Artfred · <a href="https://artfred16.github.io/">Portfolio</a></span>
+      <span><a href="https://github.com/artfred16/catsnip">Source code</a> · <a href="https://github.com/artfred16/catsnip/issues">Report a bug</a> · <a href="https://github.com/artfred16/releases/releases?q=catsnip">All versions</a></span>
+    </div>
+  </footer>
+  <script src="../../assets/site.js?v=10"></script>
+</body>
+</html>
