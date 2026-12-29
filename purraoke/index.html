@@ -157,6 +157,17 @@
             </div>
           </div>
           </details>
+          <details class="dl-more" id="linux-more">
+            <summary>Linux: install with one command</summary>
+          <div class="dl-cmd" id="linux-command">
+            <div class="os" aria-hidden="true">&gt;_</div>
+            <div>
+              <strong>Linux: install the download in one step</strong>
+              <span>After you download the <code>.deb</code>, open a terminal, paste this and press Enter. It finds the Purraoke <code>.deb</code> you downloaded last in Downloads and installs it with apt, with the video player it needs, so it asks for your password. For Ubuntu 24.04, Debian 12 or newer.</span>
+              <div class="cmd-code"><code>f=$(find ~/Downloads -name 'Purraoke-*.deb' -printf '%T@ %p\n' | sort -n | tail -n 1 | cut -d' ' -f2-); if [ -n "$f" ]; then sudo apt install -y "$f"; else echo "No Purraoke .deb in Downloads. Download it from the Drive folder first."; fi</code><button type="button" class="btn primary" data-copy>Copy</button></div>
+            </div>
+          </div>
+          </details>
         </div>
         <p class="sub" style="margin-top:14px">By downloading, you agree to the <a href="#terms">terms of use</a>. The Windows, Linux and Intel Mac versions haven't been tested on real computers yet.</p>
       </div>
