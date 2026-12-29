@@ -193,7 +193,9 @@
             </li>
             <li>
               <h3>Open Purraoke the first time</h3>
-              <p>Double-click Purraoke in <span class="path">Applications</span>. macOS will block it because it isn't from an identified developer. That's expected:</p>
+              <p>Quickest: open <span class="path">Terminal</span> (Applications &rarr; Utilities), paste this and press Return. Then double-click Purraoke in <span class="path">Applications</span> and it opens without the warning.</p>
+              <div class="cmd-code" style="margin:10px 0"><code>xattr -dr com.apple.quarantine /Applications/Purraoke.app</code><button type="button" class="btn primary" data-copy>Copy</button></div>
+              <p>Without Terminal: double-click Purraoke in <span class="path">Applications</span>. macOS will block it because it isn't from an identified developer. That's expected:</p>
               <ul>
                 <li><strong>macOS 15 Sequoia or newer:</strong> click <span class="path">Done</span> on the warning. Open <span class="path">System Settings → Privacy &amp; Security</span>, scroll down to <em>"Purraoke was blocked"</em> and click <span class="path">Open Anyway</span>.</li>
                 <li><strong>macOS 11 to 14:</strong> right-click Purraoke in Applications, choose <span class="path">Open</span>, then click <span class="path">Open</span> in the dialog.</li>
@@ -204,10 +206,6 @@
               <p>Choose <span class="path">Search for a song</span>. To let friends add songs, choose <span class="path">Connect a phone</span> and have them scan the code on the same Wi-Fi. If macOS asks about the network, allow it, or phones can't connect.</p>
             </li>
           </ol>
-          <div class="callout warn">
-            <p><strong>Prefer the Terminal?</strong> After dragging Purraoke to Applications, this removes the download quarantine so it opens normally:</p>
-            <pre><code>xattr -dr com.apple.quarantine /Applications/Purraoke.app</code></pre>
-          </div>
           <div class="callout">
             <p><strong>Updating:</strong> get the new version from the same Drive folder, drag it to Applications and replace the old one. Your queue and settings are kept.</p>
           </div>
@@ -217,11 +215,13 @@
           <ol class="steps">
             <li>
               <h3>Run the installer</h3>
-              <p>Double-click <code>Purraoke-1.1.1-windows-x64.exe</code> in your Downloads.</p>
+              <p>So Windows doesn&rsquo;t warn about it, first open <span class="path">Command Prompt</span> or <span class="path">PowerShell</span> from the Start menu, paste this and press Enter. It unblocks the Purraoke installers in your Downloads and lists each one.</p>
+              <div class="cmd-code" style="margin:10px 0"><code>powershell -c "Get-ChildItem ~\Downloads -Recurse -Filter Purraoke*.exe | Unblock-File -Verbose"</code><button type="button" class="btn primary" data-copy>Copy</button></div>
+              <p>Then double-click <code>Purraoke-1.1.1-windows-x64.exe</code> in your Downloads.</p>
             </li>
             <li>
-              <h3>Get past SmartScreen</h3>
-              <p>Windows may show <em>"Windows protected your PC"</em>. Click <span class="path">More info</span>, then <span class="path">Run anyway</span>. Windows shows this for new apps that aren't signed yet. To skip it, use the <a href="#windows-command">one-line command</a> before you run the installer.</p>
+              <h3>Warned by SmartScreen?</h3>
+              <p>Without the command, Windows may show <em>"Windows protected your PC"</em>. Click <span class="path">More info</span>, then <span class="path">Run anyway</span>. Windows shows this for new apps that aren't signed yet.</p>
             </li>
             <li>
               <h3>Sing</h3>
