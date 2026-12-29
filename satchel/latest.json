@@ -1,23 +1,23 @@
 {
-  "version": "0.2.0",
-  "notes": "Old items can delete themselves after 30 days, 7 days, 8 hours or 30 minutes. Off until you choose a time in Settings; pinned items always stay.",
-  "pub_date": "2026-12-29T02:54:30.805Z",
+  "version": "0.2.1",
+  "notes": "Fixes a bug where copying something while Satchel was open could make Enter or delete use the wrong item, and the window closing by itself.",
+  "pub_date": "2026-12-29T03:47:20.402Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSXVlVHJCc3p6MEZpbCs1YjhrM1VUMFhiVEFUdnNZN1V3Rm5kVm5FcnRUdEJIbFZsMlgzQlpwYXJUSXBTQ2lncENOU1pqWjVlc284cFBadFYwMTVhN1dvTUZaWjVDUVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEyNzY5CWZpbGU6U2F0Y2hlbC5hcHAudGFyLmd6CXZlcnNpb246MC4yLjAKT1RpSGhldms4LzU4VUVGYWMvTXJkdTNVdGI1YVlwcVpNV1hKZ0hoMjNwMmJDZSs2MUVDa2RTUDFITis1YzhBREpyVzBrdzdlU1UwVGM3VDNVL2JxQ2c9PQo=",
-      "url": "https://github.com/artfred16/releases/releases/download/satchel-v0.2.0/Satchel.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSXVlVHJCc3p6MEFmaVRIQkZPSS9EcUlpTWUzdGkzSlFUKzMzOW9qUHpHQmlJYXRaUEw3a2o3MmRTRUIzdW5QaDlDYmc0KzJ6ZDdoZ0lqWm9yWnBhVlJLdjNhaXIzVmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE1OTI0CWZpbGU6U2F0Y2hlbC5hcHAudGFyLmd6CXZlcnNpb246MC4yLjEKSmsreTVVMllsYjBPcUtGOFBnckxXNktnb2VKbEhmZnVIcjEzZzFqaTJWQkp2SkhmSmFxcDYwYzY4VFhSL3c5WDZaZXVVWFJQK0phYlJid1ZPNE4yRFE9PQo=",
+      "url": "https://github.com/artfred16/releases/releases/download/satchel-v0.2.1/Satchel.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSXVlVHJCc3p6MEZpbCs1YjhrM1VUMFhiVEFUdnNZN1V3Rm5kVm5FcnRUdEJIbFZsMlgzQlpwYXJUSXBTQ2lncENOU1pqWjVlc284cFBadFYwMTVhN1dvTUZaWjVDUVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEyNzY5CWZpbGU6U2F0Y2hlbC5hcHAudGFyLmd6CXZlcnNpb246MC4yLjAKT1RpSGhldms4LzU4VUVGYWMvTXJkdTNVdGI1YVlwcVpNV1hKZ0hoMjNwMmJDZSs2MUVDa2RTUDFITis1YzhBREpyVzBrdzdlU1UwVGM3VDNVL2JxQ2c9PQo=",
-      "url": "https://github.com/artfred16/releases/releases/download/satchel-v0.2.0/Satchel.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSXVlVHJCc3p6MEFmaVRIQkZPSS9EcUlpTWUzdGkzSlFUKzMzOW9qUHpHQmlJYXRaUEw3a2o3MmRTRUIzdW5QaDlDYmc0KzJ6ZDdoZ0lqWm9yWnBhVlJLdjNhaXIzVmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE1OTI0CWZpbGU6U2F0Y2hlbC5hcHAudGFyLmd6CXZlcnNpb246MC4yLjEKSmsreTVVMllsYjBPcUtGOFBnckxXNktnb2VKbEhmZnVIcjEzZzFqaTJWQkp2SkhmSmFxcDYwYzY4VFhSL3c5WDZaZXVVWFJQK0phYlJid1ZPNE4yRFE9PQo=",
+      "url": "https://github.com/artfred16/releases/releases/download/satchel-v0.2.1/Satchel.app.tar.gz"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSXVlVHJCc3p6MERqcllkK2RmelBTdEFJSXhhbWc3VGx1SVNRQStmcnRLTFNHRWFBdUNoYVF4YStwNjllZ0RaaE1WOWU3bjh2Tm8xMlE3OG1TSFZ5dEdlNjNnUFpURGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEyODQ0CWZpbGU6U2F0Y2hlbF8wLjIuMF9hbWQ2NC5BcHBJbWFnZQp1YmhZZWJCb3RmMFNUK1d1NGRWdHFQUDUxZFdFZ3pZazBCclkvRkFFdnFJSnQyWDh2N1FyOUJaOGE3Z1pCdWpRbS90NHdFMDFYa0I2a1ZuM2tUZDFCUT09Cg==",
-      "url": "https://github.com/artfred16/releases/releases/download/satchel-v0.2.0/Satchel_0.2.0_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSXVlVHJCc3p6MEdqcnZsTzl4Z0pYYnFwLzJsdGFmaUozYUhKcmY2NG9UUWZ3Y2Rrek1ZZEFsdUpyQU5PYTB5QlRPcmtGZko3bDlhSGNxZkRHVi8zTU5qcGRFYUN3ZkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE1OTk4CWZpbGU6U2F0Y2hlbF8wLjIuMV9hbWQ2NC5BcHBJbWFnZQpPb0orSEFkSTMzVDhQNFpUbG1wL1MzaVVrN0dGcUlsckEvSXhYNXhTUU8xc2c1OHcxSkpOSm0yTFNSeG9XWWI5Mnk2TFhraHlCRzlrTFlhQ2o3c2FEZz09Cg==",
+      "url": "https://github.com/artfred16/releases/releases/download/satchel-v0.2.1/Satchel_0.2.1_amd64.AppImage"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSXVlVHJCc3p6ME1OR1JHODhRb2E3UGV4UGJORlU1OWZ3VkFURUpBT0lacHV3ZjA4K1lRLzhpWFlFaDJQZ09PekZTMUM3OVRKNENCK21vejdNTFlDZW1XOWVsaFBKeXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEyODQzCWZpbGU6U2F0Y2hlbF8wLjIuMF94NjQtc2V0dXAuZXhlCjgrbTFsUmxYV3Q4M01MNkQ4cU1zcmV4TldzWTFmemovOUFpYnA1L0s2QXZBRVFHVmNzQ2J1dUhNUDJMaWlYRktkRm5KQmdOWWx2dDF3ekdjWjhVTUJRPT0K",
-      "url": "https://github.com/artfred16/releases/releases/download/satchel-v0.2.0/Satchel_0.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSXVlVHJCc3p6MERhR0FsNkpoZmNYa2labHNsN3BwVUtwaTdvNm9HcittVlJ4RldOaDU3WDRmMkx1VnhSOExIYnlVVkhHWnVJcjdZWDRadlBSRVZ1aE5QdHR0UVpXL2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE1OTk4CWZpbGU6U2F0Y2hlbF8wLjIuMV94NjQtc2V0dXAuZXhlClozSHRVUTZ6SzROWHdCVlVjTXNIN0RpaWE1dDlvSEF5ckFWN3RDUEorRkhYM3hVRTUzNTNBeWswV0JMVThqcDJSTTBwWEtLTnI2RWZPdG9ZQys0L0JRPT0K",
+      "url": "https://github.com/artfred16/releases/releases/download/satchel-v0.2.1/Satchel_0.2.1_x64-setup.exe"
     }
   }
 }
