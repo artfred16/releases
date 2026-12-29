@@ -39,18 +39,30 @@ document.querySelectorAll('[data-copy]').forEach((button) => {
 })
 
 // Version history: show the two newest versions and fold the rest into "Older versions".
+// When entries name their platforms (<h3 data-platform="mac windows">), the newest entry
+// for each platform stays instead, and untagged ones (such as gallery news) fold too.
 document.querySelectorAll('.changelog .wrap').forEach((wrap) => {
   const versions = [...wrap.querySelectorAll(':scope > h3')]
-  if (versions.length <= 2) return
+  const seen = new Set()
+  const keep = versions.some((h) => h.dataset.platform)
+    ? versions.filter((h) => {
+        const platforms = (h.dataset.platform || '').split(/\s+/).filter(Boolean)
+        const newest = platforms.some((p) => !seen.has(p))
+        platforms.forEach((p) => seen.add(p))
+        return newest
+      })
+    : versions.slice(0, 2)
+  const fold = versions.filter((h) => !keep.includes(h))
+  if (!fold.length) return
   const box = document.createElement('details')
   box.className = 'older'
   const summary = document.createElement('summary')
-  summary.textContent = `Older versions (${versions.length - 2})`
+  summary.textContent = `Older versions (${fold.length})`
   box.append(summary)
-  for (let node = versions[2]; node; ) {
-    const next = node.nextElementSibling
-    box.append(node)
-    node = next
+  for (const head of fold) {
+    const entry = [head]
+    for (let node = head.nextElementSibling; node && node.tagName !== 'H3' && node !== box; node = node.nextElementSibling) entry.push(node)
+    box.append(...entry)
   }
   wrap.append(box)
 })

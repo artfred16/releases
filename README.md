@@ -68,7 +68,7 @@ A new app needs a line in the list at the top of `mac/install.sh`, `windows/inst
    ```sh
    scripts/publish.sh whisker 1.0.3 path/to/Whisker-Shutter-1.0.3.apk
    ```
-3. Update the version, file names and "What's new" on the app's page, then commit and push. Pages redeploys on its own. Put the new version at the top of "What's new": the page shows the two newest and folds the rest into "Older versions" by itself.
+3. Update the version, file names and "What's new" on the app's page, then commit and push. Pages redeploys on its own. Put the new version at the top of "What's new": the page shows the two newest and folds the rest into "Older versions" by itself. On a page whose entries are tagged with platforms, such as Pawnorama's `<h3 data-platform="mac windows linux">`, it keeps the newest entry for each platform instead, so tag new entries there too.
 
 File names the pages expect for the current versions:
 
