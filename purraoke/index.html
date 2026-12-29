@@ -109,7 +109,15 @@
             <a class="btn primary" href="https://drive.google.com/drive/folders/1djVJHfObSu0Z9HgOX0YHICi3-7nPSBwt">Request access</a>
           </div>
           <details class="dl-more" id="mac-more">
-            <summary>Blocked by macOS?</summary>
+            <summary>Mac: skip the warning with one command &middot; Blocked by macOS?</summary>
+          <div class="dl-cmd" id="mac-command">
+            <div class="os" aria-hidden="true">&gt;_</div>
+            <div>
+              <strong>Mac: skip the &ldquo;could not verify&rdquo; warning</strong>
+              <span>After you drag Purraoke to Applications, open <b>Terminal</b> (Applications &rarr; Utilities), paste this and press Return. It removes the mark your browser put on the download, so Purraoke opens without the warning. Do it again after each update.</span>
+              <div class="cmd-code"><code>xattr -dr com.apple.quarantine /Applications/Purraoke.app</code><button type="button" class="btn primary" data-copy>Copy</button></div>
+            </div>
+          </div>
           <div class="mac-blocked" id="mac-blocked">
             <div>
               <h3>Blocked by macOS?</h3>
@@ -135,6 +143,17 @@
                 <b>Privacy &amp; Security</b>
                 <div class="mb-row"><span>&ldquo;Purraoke&rdquo; was blocked to protect your Mac.</span><span class="mb-btn anyway">Open Anyway</span></div>
               </div>
+            </div>
+          </div>
+          </details>
+          <details class="dl-more" id="windows-more">
+            <summary>Windows: skip the warning with one command</summary>
+          <div class="dl-cmd" id="windows-command">
+            <div class="os" aria-hidden="true">&gt;_</div>
+            <div>
+              <strong>Windows: skip &ldquo;Windows protected your PC&rdquo;</strong>
+              <span>After you download the installer, open <b>Command Prompt</b> or <b>PowerShell</b> from the Start menu, paste this and press Enter. It unblocks the Purraoke installers in your Downloads and lists each one. Then double-click the installer and it runs without the warning.</span>
+              <div class="cmd-code"><code>powershell -c "Get-ChildItem ~\Downloads -Recurse -Filter Purraoke*.exe | Unblock-File -Verbose"</code><button type="button" class="btn primary" data-copy>Copy</button></div>
             </div>
           </div>
           </details>
@@ -191,7 +210,7 @@
             </li>
             <li>
               <h3>Get past SmartScreen</h3>
-              <p>Windows may show <em>"Windows protected your PC"</em>. Click <span class="path">More info</span>, then <span class="path">Run anyway</span>. Windows shows this for new apps that aren't signed yet.</p>
+              <p>Windows may show <em>"Windows protected your PC"</em>. Click <span class="path">More info</span>, then <span class="path">Run anyway</span>. Windows shows this for new apps that aren't signed yet. To skip it, use the <a href="#windows-command">one-line command</a> before you run the installer.</p>
             </li>
             <li>
               <h3>Sing</h3>
