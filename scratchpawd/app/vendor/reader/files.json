@@ -1,0 +1,1 @@
+{"version":"94caa3ea69b2","files":[{"name":"encoder.onnx","size":26462705},{"name":"decoder.onnx","size":40527613},{"name":"words.json","size":798551},{"name":"ort-wasm-simd-threaded.wasm","size":14848852}]}
