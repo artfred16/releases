@@ -67,6 +67,7 @@ File names the pages expect for the current versions:
 | `monieover-v1.1.0` | `Monieover-1.1.0.ipa` (unsigned, for Sideloadly; `scripts/build-ipa.sh` in the app's repo) |
 | `scratchpawd-v0.2.0` | `Scratchpawd-0.2.0.apk` |
 | `scratchpawd-v0.3.0` | `Scratchpawd-0.3.0.apk`, `Scratchpawd-0.3.0.ipa` (iPad and iPhone, unsigned, for Sideloadly) |
+| `scratchpawd-v0.3.3` | `Scratchpawd-0.3.3.apk`, `Scratchpawd-0.3.3.ipa` (iPad and iPhone, unsigned, for Sideloadly) |
 | `satchel-v0.1.0` | `Satchel_0.1.0_universal.dmg`, `Satchel_0.1.0_x64-setup.exe`, `Satchel_0.1.0_amd64.AppImage`, `Satchel_0.1.0_amd64.deb` |
 | `chatabby-v0.1.6` | `Chatabby-0.1.6-mac-universal.dmg`, `Chatabby-0.1.6-win-x64.exe`, `Chatabby-0.1.6-linux-x86_64.AppImage`, `Chatabby-0.1.6-linux-amd64.deb` |
 | `pawnorama-v0.2.0` | `Pawnorama-0.2.0-universal.dmg`, `Pawnorama-0.2.0-windows-setup.exe`, `Pawnorama-0.2.0-linux-amd64.deb`, `Pawnorama-0.2.0.apk` |
