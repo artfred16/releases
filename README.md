@@ -85,6 +85,7 @@ File names the pages expect for the current versions:
 | `scratchpawd-v0.2.0` | `Scratchpawd-0.2.0.apk` |
 | `scratchpawd-v0.3.0` | `Scratchpawd-0.3.0.apk`, `Scratchpawd-0.3.0.ipa` (iPad and iPhone, unsigned, for Sideloadly) |
 | `scratchpawd-v0.3.3` | `Scratchpawd-0.3.3.apk`, `Scratchpawd-0.3.3.ipa` (iPad and iPhone, unsigned, for Sideloadly) |
+| `scratchpawd-v0.3.5` | `Scratchpawd-0.3.5.apk`, `Scratchpawd-0.3.5.ipa` (iPad and iPhone, unsigned, for Sideloadly) |
 | `satchel-v0.2.1` | `Satchel_0.2.1_universal.dmg`, `Satchel_0.2.1_x64-setup.exe`, `Satchel_0.2.1_amd64.AppImage`, `Satchel_0.2.1_amd64.deb`, `Satchel.app.tar.gz` |
 | `chatabby-v0.1.6` | `Chatabby-0.1.6-mac-universal.dmg`, `Chatabby-0.1.6-win-x64.exe`, `Chatabby-0.1.6-linux-x86_64.AppImage`, `Chatabby-0.1.6-linux-amd64.deb` |
 | `pawnorama-v0.2.0` | `Pawnorama-0.2.0-universal.dmg`, `Pawnorama-0.2.0-windows-setup.exe`, `Pawnorama-0.2.0-linux-amd64.deb`, `Pawnorama-0.2.0.apk` |
