@@ -77,8 +77,8 @@ document.addEventListener('click', (e) => openFor(e.target.closest('a[href^="#"]
 addEventListener('hashchange', () => openFor(location.hash))
 if (location.hash) openFor(location.hash)
 
-// Page navigation: a row under the top bar with a link to each <section data-nav="Label">,
-// plus "How to use" after the section that links to the guide. The section you're
+// Page navigation: a row with a link to each <section data-nav="Label">, plus "How to use"
+// at the far right when the page links to its guide. The section you're
 // reading is marked, and on phones the row scrolls to keep its link in view.
 const navSections = [...document.querySelectorAll('main > section[id][data-nav]')]
 const topBar = document.querySelector('header.top')
@@ -97,14 +97,21 @@ if (topBar && navSections.length > 1) {
     a.innerHTML = section.dataset.nav
     row.append(a)
     links.set(section, a)
-    if (section.querySelector('a[href="guide/"]')) {
-      const guide = document.createElement('a')
-      guide.href = 'guide/'
-      guide.textContent = 'How to use'
-      row.append(guide)
-    }
   }
-  topBar.append(bar)
+  // The guide is another page, so its link stands apart at the far right of the bar.
+  if (document.querySelector('main a[href="guide/"]')) {
+    const guide = document.createElement('a')
+    guide.href = 'guide/'
+    guide.className = 'pn-guide'
+    guide.innerHTML = 'How to use <span aria-hidden="true">→</span>'
+    row.append(guide)
+  }
+  // With a colored hero, the bar goes right under it and sticks once you scroll past (see site.css).
+  const band = document.querySelector('main > .hero.band')
+  if (band) { bar.classList.add('below-hero'); band.after(bar) } else topBar.append(bar)
+  const stickUnder = () => { if (band) bar.style.top = topBar.offsetHeight + 'px' }
+  stickUnder()
+  addEventListener('resize', stickUnder)
   let current = null
   const mark = () => {
     const line = bar.getBoundingClientRect().bottom + 48

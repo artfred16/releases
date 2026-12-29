@@ -7,7 +7,7 @@
   <meta name="description" content="Karaoke on your Google TV, Android phone, Mac, Windows or Linux computer. Search while a song plays, and let friends add songs from their phones by scanning a QR code. Free.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="../assets/img/purraoke/icon.svg">
-  <link rel="stylesheet" href="../assets/css/site.css?v=11">
+  <link rel="stylesheet" href="../assets/css/site.css?v=13">
   <style>
     #ask { width: min(460px, calc(100vw - 32px)); padding: 26px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); color: inherit; }
     #ask::backdrop { background: rgb(0 0 0 / .55); }
@@ -20,7 +20,7 @@
     #goOn:disabled { opacity: .45; cursor: not-allowed; }
   </style>
 </head>
-<body style="--accent:#8a2bab;--accent-ink:#ffffff;--tint:color-mix(in srgb,#8a2bab 9%,var(--surface))">
+<body style="--hero-from:#b439d2;--hero-to:#450c65;--accent:#8a2bab;--accent-ink:#ffffff;--tint:color-mix(in srgb,#8a2bab 9%,var(--surface))">
   <header class="top">
     <div class="wrap">
       <a class="brand" href="../"><span class="dot"></span>Apps by Artfred</a>
@@ -46,7 +46,7 @@
         <p>If you don't agree with this, please don't download or use Purraoke.</p>
       </details>
     </div>
-    <div class="wrap hero">
+    <div class="wrap hero band">
       <div>
         <img class="icon" src="../assets/img/purraoke/icon.png" alt="Purraoke icon">
         <h1>Purraoke</h1>
@@ -61,13 +61,8 @@
         </div>
         <p class="fine">Free · macOS 11+ · Windows 10+ · Linux · Android 9+ · No tracking</p>
       </div>
+      <div class="hero-media"><video src="../assets/video/purraoke.mp4" poster="../assets/video/purraoke.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Purraoke promo video"></video></div>
     </div>
-
-    <section class="block promo">
-      <div class="wrap">
-        <video src="../assets/video/purraoke.mp4" poster="../assets/video/purraoke.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Purraoke promo video"></video>
-      </div>
-    </section>
 
     <section class="block" id="screenshots" data-nav="Screenshots">
       <div class="wrap">
@@ -379,7 +374,7 @@
       <button class="btn ghost" id="cancel" type="button">Cancel</button>
     </div>
   </dialog>
-  <script src="../assets/site.js?v=10"></script>
+  <script src="../assets/site.js?v=13"></script>
 <script>
     // A link to the terms also opens them.
     document.querySelectorAll('a[href="#terms"]').forEach((a) => a.addEventListener('click', () => { document.getElementById('terms').open = true; }));

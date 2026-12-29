@@ -63,7 +63,7 @@ A new app needs a line in the list at the top of `mac/install.sh`, `windows/inst
 
 ## Page navigation and guides
 
-The bar under the header is made by `assets/site.js` from every `<section id="…" data-nav="Label">` in `<main>`, in page order; "How to use" goes after the section that links to `guide/`. A new section shows up in the bar once it has `id` and `data-nav`.
+The section bar is made by `assets/site.js` from every `<section id="…" data-nav="Label">` in `<main>`, in page order; "How to use" goes at the far right when the page links to `guide/`. A new section shows up in the bar once it has `id` and `data-nav`. On a page with a colored hero it sits under the hero and, once you scroll past, sticks under the top bar.
 
 Each app has a "How to use" guide at `<app>/guide/index.html`, linked from under its install steps and from its footer. When a version changes what people see or do, update the guide with the app page.
 
@@ -98,7 +98,7 @@ For an extension, also update the Chrome Web Store version on its page. The stor
 
 ## Promo videos
 
-Each app page opens with a short promo (`assets/video/<app>.mp4`, 1280×720, about 1 MB, plus a `.jpg` poster). They are made with [Remotion](https://www.remotion.dev) in [promo/](promo/), built from the same screenshots the pages use.
+Each app page opens with a short promo (`assets/video/<app>.mp4`, 1280×720, about 1 MB, plus a `.jpg` poster), on the right of the colored hero. The hero (`.hero.band`) uses the app's two colors from its portfolio entry, set as `--hero-from` and `--hero-to` on `<body>`. They are made with [Remotion](https://www.remotion.dev) in [promo/](promo/), built from the same screenshots the pages use.
 
 ```sh
 cd promo
