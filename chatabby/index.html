@@ -169,6 +169,11 @@
         </div>
 
         <div class="panel" data-panel="macos" id="macos" style="scroll-margin-top:230px">
+          <div class="callout" style="margin-bottom:14px">
+            <p><strong>Quickest: one command.</strong> Open <b>Terminal</b> (Applications &rarr; Utilities), paste this and press Return. It downloads Chatabby, puts it in Applications and opens it, and macOS won&rsquo;t block it. <a href="https://github.com/artfred16/releases/blob/main/mac/install.sh">See what it does</a></p>
+            <div class="cmd-code" style="margin:10px 0 4px"><code>curl -fsSL https://artfred16.github.io/releases/mac/install.sh | bash -s chatabby</code><button type="button" class="btn primary" data-copy>Copy</button></div>
+            <p>Or follow the steps below.</p>
+          </div>
           <ol class="steps">
             <li>
               <h3>Open the .dmg and drag Chatabby to Applications</h3>
@@ -194,7 +199,7 @@
           </ol>
           <div class="callout warn">
             <p><strong>Prefer the Terminal?</strong> After dragging Chatabby to Applications, this removes the download quarantine so it opens normally:</p>
-            <pre><code>xattr -dr com.apple.quarantine /Applications/Chatabby.app</code></pre>
+            <div class="cmd-code" style="margin-top:10px"><code>xattr -dr com.apple.quarantine /Applications/Chatabby.app</code><button type="button" class="btn primary" data-copy>Copy</button></div>
           </div>
           <div class="callout">
             <p><strong>Updating:</strong> Chatabby tells you when a new version is out. Download it here, drag it to Applications and replace the old one. Your accounts stay signed in. Coming from 0.1.1, macOS asks for the camera, microphone and screen permissions one more time.</p>
@@ -202,6 +207,11 @@
         </div>
 
         <div class="panel" data-panel="windows" hidden>
+          <div class="callout" style="margin-bottom:14px">
+            <p><strong>Quickest: one command.</strong> Open <b>Command Prompt</b> or <b>PowerShell</b> from the Start menu, paste this and press Enter. It downloads Chatabby and starts its installer, without the &ldquo;Windows protected your PC&rdquo; warning. <a href="https://github.com/artfred16/releases/blob/main/windows/install.ps1">See what it does</a></p>
+            <div class="cmd-code" style="margin:10px 0 4px"><code>powershell -c "&amp; ([scriptblock]::Create((irm https://artfred16.github.io/releases/windows/install.ps1))) chatabby"</code><button type="button" class="btn primary" data-copy>Copy</button></div>
+            <p>Or follow the steps below.</p>
+          </div>
           <ol class="steps">
             <li>
               <h3>Run the installer</h3>
@@ -225,6 +235,11 @@
         </div>
 
         <div class="panel" data-panel="linux" hidden>
+          <div class="callout" style="margin-bottom:14px">
+            <p><strong>Quickest: one command.</strong> Open a terminal, paste this and press Enter. On Debian, Ubuntu and Linux Mint it installs the <code>.deb</code> with apt and asks for your password. On other distros it puts the AppImage in <code>~/Applications</code> and adds Chatabby to your app menu. <a href="https://github.com/artfred16/releases/blob/main/linux/install.sh">See what it does</a></p>
+            <div class="cmd-code" style="margin:10px 0 4px"><code>curl -fsSL https://artfred16.github.io/releases/linux/install.sh | bash -s chatabby</code><button type="button" class="btn primary" data-copy>Copy</button></div>
+            <p>Or follow the steps below.</p>
+          </div>
           <ol class="steps">
             <li>
               <h3>Install</h3>

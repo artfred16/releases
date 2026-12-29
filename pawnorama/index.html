@@ -216,6 +216,11 @@
           <button role="tab" data-tab="ipad">iPad</button>
         </div>
         <div class="panel" data-panel="macos" id="macos" style="scroll-margin-top:230px">
+          <div class="callout" style="margin-bottom:14px">
+            <p><strong>Quickest: one command.</strong> Open <b>Terminal</b> (Applications &rarr; Utilities), paste this and press Return. It downloads Pawnorama, puts it in Applications and opens it, and macOS won&rsquo;t block it. <a href="https://github.com/artfred16/releases/blob/main/mac/install.sh">See what it does</a></p>
+            <div class="cmd-code" style="margin:10px 0 4px"><code>curl -fsSL https://artfred16.github.io/releases/mac/install.sh | bash -s pawnorama</code><button type="button" class="btn primary" data-copy>Copy</button></div>
+            <p>Or follow the steps below.</p>
+          </div>
           <ol class="steps">
             <li>
               <h3>Open the .dmg and drag Pawnorama to Applications</h3>
@@ -241,13 +246,18 @@
           </ol>
           <div class="callout warn">
             <p><strong>Prefer the Terminal?</strong> After dragging Pawnorama to Applications, this removes the download quarantine so it opens normally:</p>
-            <pre><code>xattr -dr com.apple.quarantine /Applications/Pawnorama.app</code></pre>
+            <div class="cmd-code" style="margin-top:10px"><code>xattr -dr com.apple.quarantine /Applications/Pawnorama.app</code><button type="button" class="btn primary" data-copy>Copy</button></div>
           </div>
           <div class="callout">
             <p><strong>Updating:</strong> Pawnorama tells you when a new version is out. Quit it, download the new one here, drag it to Applications and replace the old one. Your wallpapers and settings stay.</p>
           </div>
         </div>
         <div class="panel" data-panel="windows" id="windows" style="scroll-margin-top:230px" hidden>
+          <div class="callout" style="margin-bottom:14px">
+            <p><strong>Quickest: one command.</strong> Open <b>Command Prompt</b> or <b>PowerShell</b> from the Start menu, paste this and press Enter. It downloads Pawnorama and starts its installer, without the &ldquo;Windows protected your PC&rdquo; warning. <a href="https://github.com/artfred16/releases/blob/main/windows/install.ps1">See what it does</a></p>
+            <div class="cmd-code" style="margin:10px 0 4px"><code>powershell -c "&amp; ([scriptblock]::Create((irm https://artfred16.github.io/releases/windows/install.ps1))) pawnorama"</code><button type="button" class="btn primary" data-copy>Copy</button></div>
+            <p>Or follow the steps below.</p>
+          </div>
           <ol class="steps">
             <li>
               <h3>Download the installer</h3>
@@ -278,6 +288,11 @@
           </div>
         </div>
         <div class="panel" data-panel="linux" id="linux" style="scroll-margin-top:230px" hidden>
+          <div class="callout" style="margin-bottom:14px">
+            <p><strong>Quickest: one command.</strong> Open a terminal, paste this and press Enter. It downloads Pawnorama and installs it with apt, so it asks for your password. For Debian, Ubuntu, Linux Mint and others with apt. <a href="https://github.com/artfred16/releases/blob/main/linux/install.sh">See what it does</a></p>
+            <div class="cmd-code" style="margin:10px 0 4px"><code>curl -fsSL https://artfred16.github.io/releases/linux/install.sh | bash -s pawnorama</code><button type="button" class="btn primary" data-copy>Copy</button></div>
+            <p>Or follow the steps below.</p>
+          </div>
           <ol class="steps">
             <li>
               <h3>Download the .deb</h3>
