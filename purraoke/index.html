@@ -240,8 +240,10 @@
           <ol class="steps">
             <li>
               <h3>Install</h3>
-              <pre><code>sudo apt install ~/Downloads/Purraoke-1.1.1-linux-x64.deb</code></pre>
-              <p>This also installs the video player it needs, <code>libmpv2</code>. Then open Purraoke from your app menu.</p>
+              <p>Download <code>Purraoke-1.1.1-linux-x64.deb</code> from the Drive folder. Then open a terminal, paste this and press Enter:</p>
+              <div class="cmd-code" style="margin:10px 0"><code>f=$(find ~/Downloads -name 'Purraoke-*.deb' -printf '%T@ %p\n' | sort -n | tail -n 1 | cut -d' ' -f2-); if [ -n "$f" ]; then sudo apt install -y "$f"; else echo "No Purraoke .deb in Downloads. Download it from the Drive folder first."; fi</code><button type="button" class="btn primary" data-copy>Copy</button></div>
+              <p>It finds the Purraoke <code>.deb</code> you downloaded last in Downloads and installs it with apt, with the video player it needs, <code>libmpv2</code>. Enter your password when it asks. Then open Purraoke from your app menu.</p>
+              <p>Saved it somewhere else? Run <code>sudo apt install</code> followed by the file&rsquo;s full path.</p>
             </li>
             <li>
               <h3>Sing</h3>
