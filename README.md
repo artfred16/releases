@@ -98,7 +98,7 @@ For an extension, also update the Chrome Web Store version on its page. The stor
 
 ## Promo videos
 
-Each app page opens with a short promo (`assets/video/<app>.mp4`, 1280×720, about 1 MB, plus a `.jpg` poster), on the right of the colored hero. The hero (`.hero.band`) uses the app's two colors from its portfolio entry, set as `--hero-from` and `--hero-to` on `<body>`. They are made with [Remotion](https://www.remotion.dev) in [promo/](promo/), built from the same screenshots the pages use.
+Each app page opens with a short promo (`assets/video/<app>.mp4`, 1280×720, about 1 MB, plus a `.jpg` poster), on the right of the colored hero. The hero (`.hero.band`) uses the app's two colors from its portfolio entry, set as `--hero-from` and `--hero-to` on `<body>`. The guides use the same band, in one column with no video. They are made with [Remotion](https://www.remotion.dev) in [promo/](promo/), built from the same screenshots the pages use.
 
 ```sh
 cd promo
