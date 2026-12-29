@@ -305,9 +305,9 @@ body:has(.hero.band) .top {
   border-bottom-color: rgba(255, 255, 255, 0.16);
   color: #fff;
 }
-body:has(.hero.band) .top nav a:not(.coffee) { color: rgba(255, 255, 255, 0.88); border-color: rgba(255, 255, 255, 0.3); }
-body:has(.hero.band) .top nav a:not(.coffee):hover { color: #fff; background: rgba(255, 255, 255, 0.16); }
-body:has(.hero.band) .top a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+body:has(.hero.band, .home-hero.band) .top nav a:not(.coffee) { color: rgba(255, 255, 255, 0.88); border-color: rgba(255, 255, 255, 0.3); }
+body:has(.hero.band, .home-hero.band) .top nav a:not(.coffee):hover { color: #fff; background: rgba(255, 255, 255, 0.16); }
+body:has(.hero.band, .home-hero.band) .top a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 .hero.band { margin-bottom: 0; }
 .page-nav.below-hero {
   position: sticky; top: 60px; z-index: 9; border-top: 0;
@@ -406,3 +406,19 @@ section.support.home > .wrap { padding: 0; max-width: none; }
 .dl-more[open] > summary { margin-bottom: 10px; }
 .dl-more > .dl-cmd + .mac-blocked { margin-top: 12px; }
 @media (max-width: 620px) { .dl-more > summary { margin-left: 0; } }
+
+/* The landing page's hero, in the colors of the Artfred "A" mark (assets/img/artfred/mark.svg). */
+body:has(.home-hero.band) { --site-gradient: linear-gradient(135deg, #0ea5e9, #6d5df6 55%, #c0398f); }
+/* Here <main> is the narrow column itself, so the page as a whole clips the full-width band. */
+html:has(.home-hero.band) { overflow-x: clip; }
+.home-hero.band { position: relative; isolation: isolate; color: #fff; padding: 84px 0 76px; margin-bottom: 44px; }
+.home-hero.band::before {
+  content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: calc(50% - 50vw); right: calc(50% - 50vw);
+  background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), linear-gradient(to bottom, transparent 70%, rgba(0, 0, 0, 0.16)), var(--site-gradient);
+}
+.home-hero.band p { color: rgba(255, 255, 255, 0.92); }
+body:has(.home-hero.band) .top {
+  background: linear-gradient(rgba(0, 0, 0, 0.34), rgba(0, 0, 0, 0.34)), var(--site-gradient);
+  border-bottom-color: rgba(255, 255, 255, 0.16); color: #fff;
+}
+@media (max-width: 620px) { .home-hero.band { padding: 52px 0 48px; margin-bottom: 32px; } }
