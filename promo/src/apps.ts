@@ -74,13 +74,13 @@ export const APPS: AppPromo[] = [
     muted: '#BFD0A6',
     accent: '#FFCF3F',
     accentInk: '#17260A',
-    platforms: 'Free for Android tablets',
+    platforms: 'Free for Android, iPad and browser',
     shots: [
       { src: 'scratchpawd/01-notes.jpg', title: 'Write it your way', sub: 'Pens, highlighter, shapes and layers.' },
       { src: 'scratchpawd/02-worksheet.jpg', title: 'Write on PDF and Word', sub: 'Open the worksheet and answer right on it.' },
       { src: 'scratchpawd/05-text.jpg', title: 'Handwriting into text', sub: 'Search what you wrote, or turn it into typing.' },
       { src: 'scratchpawd/03-library.jpg', title: 'A place for everything', sub: 'Folders, covers and paper for every subject.' },
-      { src: 'scratchpawd/06-export.jpg', title: 'Take it anywhere', sub: 'Export as PDF, pictures or text.' },
+      { src: 'scratchpawd/06-export.jpg', title: 'Take it anywhere', sub: 'Print it, or export as PDF, pictures or text.' },
     ],
   },
   {
