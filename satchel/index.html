@@ -26,7 +26,7 @@
         <div class="cta">
           <a class="btn primary" href="#download">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
-            <span class="lbl">Download<small>version 0.1.0 beta</small></span>
+            <span class="lbl">Download<small>version 0.2.0 beta</small></span>
           </a>
           <a class="btn ghost" href="#install">How to install</a>
         </div>
@@ -70,12 +70,12 @@
     <section class="block" id="download">
       <div class="wrap">
         <h2>Download</h2>
-        <p class="sub">Version 0.1.0 beta. Pick the file for your computer, then follow the install guide below.</p>
+        <p class="sub">Version 0.2.0 beta. Pick the file for your computer, then follow the install guide below.</p>
         <div class="downloads">
           <div class="dl">
             <div class="os"></div>
             <div><strong>macOS</strong><span>Apple Silicon and Intel in one app · macOS 12 Monterey or newer · <code>.dmg</code></span></div>
-            <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/satchel-v0.1.0/Satchel_0.1.0_universal.dmg">Download for Mac</a>
+            <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/satchel-v0.2.0/Satchel_0.2.0_universal.dmg">Download for Mac</a>
           </div>
           <div class="mac-blocked" id="mac-blocked">
             <div>
@@ -107,17 +107,17 @@
           <div class="dl">
             <div class="os">🪟</div>
             <div><strong>Windows</strong><span>Windows 10 (1809) or newer · installer <code>.exe</code></span></div>
-            <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/satchel-v0.1.0/Satchel_0.1.0_x64-setup.exe">Download for Windows</a>
+            <a class="btn primary" href="https://github.com/artfred16/releases/releases/download/satchel-v0.2.0/Satchel_0.2.0_x64-setup.exe">Download for Windows</a>
           </div>
           <div class="dl">
             <div class="os">🐧</div>
             <div><strong>Linux (any distro)</strong><span>Ubuntu 22.04, Debian 12, Fedora 38 or newer · <code>.AppImage</code></span></div>
-            <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/satchel-v0.1.0/Satchel_0.1.0_amd64.AppImage">Download AppImage</a>
+            <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/satchel-v0.2.0/Satchel_0.2.0_amd64.AppImage">Download AppImage</a>
           </div>
           <div class="dl">
             <div class="os">🐧</div>
             <div><strong>Linux (Debian, Ubuntu)</strong><span>Installs system-wide with apt · <code>.deb</code></span></div>
-            <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/satchel-v0.1.0/Satchel_0.1.0_amd64.deb">Download .deb</a>
+            <a class="btn ghost" href="https://github.com/artfred16/releases/releases/download/satchel-v0.2.0/Satchel_0.2.0_amd64.deb">Download .deb</a>
           </div>
         </div>
       </div>
@@ -137,7 +137,7 @@
           <ol class="steps">
             <li>
               <h3>Open the .dmg and drag Satchel to Applications</h3>
-              <p>Double-click <code>Satchel_0.1.0_universal.dmg</code> in your Downloads. In the window that opens, drag the <span class="path">Satchel</span> icon onto the <span class="path">Applications</span> folder. Then eject the disk image.</p>
+              <p>Double-click <code>Satchel_0.2.0_universal.dmg</code> in your Downloads. In the window that opens, drag the <span class="path">Satchel</span> icon onto the <span class="path">Applications</span> folder. Then eject the disk image.</p>
             </li>
             <li>
               <h3>Open Satchel the first time</h3>
@@ -167,7 +167,7 @@
             <pre><code>xattr -dr com.apple.quarantine /Applications/Satchel.app</code></pre>
           </div>
           <div class="callout">
-            <p><strong>Updating on macOS:</strong> Satchel tells you when a new version is out and links to this page. Download it, drag it to Applications and replace the old one. Then turn Satchel's Accessibility switch off and on again (beta builds aren't signed by Apple, so macOS asks again after each update).</p>
+            <p><strong>Updating on macOS:</strong> Satchel tells you when a new version is out and links to this page. Download it, drag it to Applications and replace the old one. Your Accessibility permission stays. If pasting stops anyway, turn Satchel's Accessibility switch off and on again.</p>
           </div>
         </div>
 
@@ -175,7 +175,7 @@
           <ol class="steps">
             <li>
               <h3>Run the installer</h3>
-              <p>Double-click <code>Satchel_0.1.0_x64-setup.exe</code> in your Downloads.</p>
+              <p>Double-click <code>Satchel_0.2.0_x64-setup.exe</code> in your Downloads.</p>
             </li>
             <li>
               <h3>Get past SmartScreen</h3>
@@ -201,12 +201,12 @@
               <h3>Install</h3>
               <p><strong>AppImage (any distro):</strong> make it executable and run it. Moving it to <code>~/Applications</code> first keeps things tidy.</p>
               <pre><code>mkdir -p ~/Applications
-mv ~/Downloads/Satchel_0.1.0_amd64.AppImage ~/Applications/
-chmod +x ~/Applications/Satchel_0.1.0_amd64.AppImage
-~/Applications/Satchel_0.1.0_amd64.AppImage</code></pre>
+mv ~/Downloads/Satchel_0.2.0_amd64.AppImage ~/Applications/
+chmod +x ~/Applications/Satchel_0.2.0_amd64.AppImage
+~/Applications/Satchel_0.2.0_amd64.AppImage</code></pre>
               <p>If it says <em>libfuse.so.2</em> is missing, install FUSE 2: <code>sudo apt install libfuse2</code> (Ubuntu 24.04: <code>libfuse2t64</code>), or <code>sudo dnf install fuse-libs</code> on Fedora.</p>
               <p><strong>.deb (Debian, Ubuntu):</strong></p>
-              <pre><code>sudo apt install ~/Downloads/Satchel_0.1.0_amd64.deb</code></pre>
+              <pre><code>sudo apt install ~/Downloads/Satchel_0.2.0_amd64.deb</code></pre>
               <p>Then open Satchel from your app menu.</p>
             </li>
             <li>
@@ -218,7 +218,7 @@ chmod +x ~/Applications/Satchel_0.1.0_amd64.AppImage
               <p>Wayland doesn't let apps grab global shortcuts, so add one in your desktop's keyboard settings. In GNOME: <span class="path">Settings → Keyboard → View and Customize Shortcuts → Custom Shortcuts → +</span>.</p>
               <ul>
                 <li>Command for the <code>.deb</code>: <code>/usr/bin/satchel --toggle</code></li>
-                <li>Command for the AppImage: the full path, e.g. <code>/home/you/Applications/Satchel_0.1.0_amd64.AppImage --toggle</code></li>
+                <li>Command for the AppImage: the full path, e.g. <code>/home/you/Applications/Satchel_0.2.0_amd64.AppImage --toggle</code></li>
                 <li>Shortcut: <kbd>Ctrl+Shift+V</kbd> (or anything you like)</li>
               </ul>
             </li>
@@ -244,7 +244,7 @@ chmod +x ~/Applications/Satchel_0.1.0_amd64.AppImage
           </ul>
           <p>To clear it, use <span class="path">Settings → History → Clear history</span>. Untick <span class="path">Keep pinned</span> to remove everything.</p>
         </details>
-        <details><summary>Clicking an item copies it but doesn't paste (macOS)</summary><p>Satchel needs the Accessibility permission to paste for you. Check <span class="path">System Settings → Privacy &amp; Security → Accessibility</span>. If Satchel is already on, switch it off and on again (needed after each update).</p></details>
+        <details><summary>Clicking an item copies it but doesn't paste (macOS)</summary><p>Satchel needs the Accessibility permission to paste for you. Check <span class="path">System Settings → Privacy &amp; Security → Accessibility</span>. If Satchel is already on, switch it off and on again.</p></details>
         <details><summary>Why is Satchel "unsigned"?</summary><p>Code signing certificates from Apple and Microsoft cost money every year, and Satchel is a free beta.</p></details>
       </div>
     </section>
@@ -253,7 +253,14 @@ chmod +x ~/Applications/Satchel_0.1.0_amd64.AppImage
       <div class="wrap">
         <h2>What's new</h2>
         <p class="sub">&nbsp;</p>
-        <h3>Version 0.1.0 beta</h3>
+        <h3>Version 0.2.0 beta</h3>
+        <p class="date">December 29, 2026</p>
+        <ul>
+          <li>Old items can delete themselves after 30 days, 7 days, 8 hours or 30 minutes: <span class="path">Settings → History → Delete items after</span>. It is off until you choose a time, and pinned items always stay</li>
+          <li>A new About page in Settings</li>
+          <li><strong>Using 0.1.0?</strong> It can't find this update by itself, so download it here once. Your history and settings stay. From 0.2.0 on, Satchel tells you about new versions</li>
+        </ul>
+        <h3 style="margin-top:24px">Version 0.1.0 beta</h3>
         <p class="date">December 2026</p>
         <ul>
           <li>First public beta for macOS, Windows and Linux</li>
