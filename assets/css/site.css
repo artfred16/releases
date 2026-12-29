@@ -65,8 +65,8 @@ pre code { background: none; border: 0; padding: 0; color: inherit; overflow-wra
 }
 .top .wrap { display: flex; align-items: center; gap: 20px; height: 60px; }
 .brand { font-weight: 700; text-decoration: none; letter-spacing: -0.01em; display: flex; align-items: center; gap: 10px; }
-/* Artfred's "A_" mark, the same as the portfolio's (assets/img/artfred/mark.svg). */
-.brand .dot { width: 24px; height: 24px; border-radius: 6px; background: url("../img/artfred/mark.svg") center / cover no-repeat; flex: none; }
+/* Artfred's "A_" mark with its blinking cursor, the same as the portfolio's logo (assets/img/artfred/mark-blink.svg). */
+.brand .dot { width: 28px; height: 28px; border-radius: 22%; background: url("../img/artfred/mark-blink.svg") center / cover no-repeat; flex: none; box-shadow: 0 6px 18px -6px rgba(109, 93, 246, 0.8); }
 .top nav { margin-left: auto; display: flex; gap: 6px; flex-wrap: wrap; }
 .top nav a { text-decoration: none; color: var(--muted); padding: 6px 14px; border-radius: 999px; font-size: 0.95rem; border: 1px solid var(--line); white-space: nowrap; }
 .top nav a:hover, .top nav a[aria-current='page'] { color: var(--ink); background: var(--tint); }

@@ -98,7 +98,9 @@ For an extension, also update the Chrome Web Store version on its page. The stor
 
 ## Promo videos
 
-Each app page opens with a short promo (`assets/video/<app>.mp4`, 1280×720, about 1 MB, plus a `.jpg` poster), on the right of the colored hero. The hero (`.hero.band`) uses the app's two colors from its portfolio entry, set as `--hero-from` and `--hero-to` on `<body>`. The guides use the same band, in one column with no video. The landing page's band uses the colors of the Artfred "A" mark. They are made with [Remotion](https://www.remotion.dev) in [promo/](promo/), built from the same screenshots the pages use.
+Each app page opens with a short promo (`assets/video/<app>.mp4`, 1280×720, about 1 MB, plus a `.jpg` poster), on the right of the colored hero. The hero (`.hero.band`) uses the app's two colors from its portfolio entry, set as `--hero-from` and `--hero-to` on `<body>`. The guides use the same band, in one column with no video. The landing page's band uses the colors of the Artfred "A" mark.
+
+Every page has link preview tags (`og:` and `twitter:card`) under its description, so chat apps and social sites show the right picture: the app's `feature.jpg` on its page and guide, and `assets/img/artfred/share.jpg` (1200×630) on the landing page. After changing a picture, raise its `?v=` in those tags, because chat apps keep old previews. The top bar's logo is `assets/img/artfred/mark-blink.svg`, with the portfolio's blinking cursor; `mark.svg` is the still one for favicons. They are made with [Remotion](https://www.remotion.dev) in [promo/](promo/), built from the same screenshots the pages use.
 
 ```sh
 cd promo
