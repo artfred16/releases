@@ -9,7 +9,7 @@
 #   - Debian, Ubuntu, Linux Mint and others with apt: the .deb, installed with apt, which also
 #     gets anything it needs. Asks for your password (sudo).
 #   - Other distros: the AppImage, put in ~/Applications and added to your app menu with its icon.
-#     Pawnorama has no AppImage, so it needs a distro with apt.
+#     Pawnorama has no AppImage. For Fedora and Arch Linux its page has a package to download.
 # The file is checked against the SHA-256 that GitHub records for it before anything is installed.
 #
 # For testing: PREFER=appimage takes the AppImage even where apt is available.
