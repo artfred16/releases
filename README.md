@@ -81,7 +81,7 @@ File names the pages expect for the current versions:
 | Tag | Files |
 | --- | --- |
 | `whisker-v1.0.3` | `Whisker-Shutter-1.0.3.apk`, `Whisker-Shutter-1.0.3.ipa` |
-| `monieover-v1.1.0` | `Monieover-1.1.0-android.apk`, `Monieover-1.1.0.ipa` (unsigned, for Sideloadly; `scripts/build-ipa.sh` in the app's repo) |
+| `monieover-v1.2.0` | `Monieover-1.2.0-android.apk`, `Monieover-1.2.0.ipa` (unsigned, for Sideloadly; `scripts/build-ipa.sh` in the app's repo) |
 | `scratchpawd-v0.2.0` | `Scratchpawd-0.2.0.apk` |
 | `scratchpawd-v0.3.0` | `Scratchpawd-0.3.0.apk`, `Scratchpawd-0.3.0.ipa` (iPad and iPhone, unsigned, for Sideloadly) |
 | `scratchpawd-v0.3.3` | `Scratchpawd-0.3.3.apk`, `Scratchpawd-0.3.3.ipa` (iPad and iPhone, unsigned, for Sideloadly) |
