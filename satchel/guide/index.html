@@ -32,7 +32,7 @@
         <img class="icon" src="../../assets/img/satchel/icon.png?v=2" alt="Satchel icon">
         <h1>How to use Satchel</h1>
         <p class="tagline">Everything you copy, one shortcut away.</p>
-        <p class="lede">This guide is for Satchel 0.2.1 beta on Mac, Windows and Linux. It shows you how to get set up, paste something you copied earlier, and keep your history the way you like it.</p>
+        <p class="lede">This guide is for Satchel 0.3.0 beta on Mac, Windows and Linux. It shows you how to get set up, paste something you copied earlier, and keep your history the way you like it.</p>
         <div class="cta"><a class="btn ghost" href="../">Download and install</a></div>
       </div>
     </div>
@@ -45,6 +45,8 @@
           <li><a href="#paste">Paste something you copied earlier</a></li>
           <li><a href="#find">Find an item</a></li>
           <li><a href="#pin">Pin or delete an item</a></li>
+          <li><a href="#more">Change a text, or paste several items</a></li>
+          <li><a href="#snippets">Save texts as snippets</a></li>
           <li><a href="#layout">Change how Satchel looks and opens</a></li>
           <li><a href="#privacy">Keep private things out of your history</a></li>
           <li><a href="#shortcuts">Keyboard shortcuts</a></li>
@@ -116,12 +118,12 @@
             </li>
             <li>
               <h3>On Wayland, set a shortcut</h3>
-              <p>Wayland doesn&rsquo;t let apps listen for shortcuts, so Satchel shows a <em>Set a shortcut</em> step. Click <span class="path">Copy command</span>, then add a custom shortcut in your desktop&rsquo;s settings that runs <code>satchel --toggle</code>:</p>
+              <p>On KDE and GNOME 48 or newer, click <span class="path">Set up shortcut</span> and allow it if your desktop asks. On other desktops, click <span class="path">Copy command</span>, then add a shortcut in the desktop&rsquo;s settings that runs that command:</p>
               <ul>
                 <li>GNOME: <span class="path">Settings &rarr; Keyboard &rarr; Custom Shortcuts</span></li>
-                <li>KDE: <span class="path">System Settings &rarr; Shortcuts &rarr; Custom Shortcuts</span></li>
+                <li>Sway: <code>bindsym Ctrl+Shift+v exec</code> and the command, in its config</li>
               </ul>
-              <p>If you use the AppImage, put its full path in front of <code>--toggle</code> instead of <code>satchel</code>. On X11 you don&rsquo;t see this step: the shortcut works right away.</p>
+              <p>The command is <code>satchel --toggle</code> for the <code>.deb</code>, and the full path of the AppImage with <code>--toggle</code> otherwise. On X11 you don&rsquo;t see this step: the shortcut works right away.</p>
             </li>
             <li>
               <h3>Click Done</h3>
@@ -129,7 +131,7 @@
             </li>
           </ol>
           <div class="callout warn">
-            <p><strong>On Wayland,</strong> Satchel can&rsquo;t paste for you. When you pick an item, it copies it and shows <em>Copied &mdash; press Ctrl+V</em>, so you press <kbd>Ctrl</kbd><kbd>V</kbd> yourself.</p>
+            <p><strong>On Wayland with KDE or GNOME,</strong> Satchel can&rsquo;t paste for you. When you pick an item, it copies it and shows <em>Copied &mdash; press Ctrl+V</em>, so you press <kbd>Ctrl</kbd><kbd>V</kbd> yourself. On Sway and labwc it pastes by itself.</p>
           </div>
         </div>
 
@@ -208,8 +210,54 @@
             <p>A ★ appears on the item. Press <kbd>⌘</kbd><kbd>P</kbd> again to unpin it. Click <span class="path">★ Pinned</span> to see only your pinned items.</p>
           </li>
           <li>
+            <h3>Put your pins in order</h3>
+            <p>Click <span class="path">★ Pinned</span>, then drag a pin to its place, or press <kbd>⌥</kbd> (<kbd>Alt</kbd> on Windows and Linux) with an arrow key.</p>
+          </li>
+          <li>
             <h3>Or delete it</h3>
             <p>Press <kbd>⌘</kbd><kbd>⌫</kbd> on a Mac, or <kbd>Ctrl</kbd><kbd>Delete</kbd> on Windows and Linux, to remove the selected item from your history.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block" id="more">
+      <div class="wrap">
+        <h2>Change a text, or paste several items</h2>
+        <p class="sub">On Windows and Linux, press Ctrl instead of ⌘.</p>
+        <ol class="steps">
+          <li>
+            <h3>Paste a text in another form</h3>
+            <p>Right-click an item, or press <kbd>⌘</kbd><kbd>K</kbd>, and choose <span class="path">UPPER CASE</span>, <span class="path">lower case</span>, <span class="path">Title Case</span>, <span class="path">Trimmed spaces</span> or <span class="path">One line</span>. The item in your history stays as it was.</p>
+          </li>
+          <li>
+            <h3>Select several items</h3>
+            <p>Hold <kbd>⇧</kbd> and press the arrow keys, or <kbd>⌘</kbd>-click the items you want.</p>
+          </li>
+          <li>
+            <h3>Paste, pin or delete them together</h3>
+            <p>Press <kbd>↵</kbd> to paste the texts together, <kbd>⌘</kbd><kbd>P</kbd> to pin them all, or <kbd>⌘</kbd><kbd>⌫</kbd> to delete them. Satchel asks before it deletes several.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block" id="snippets">
+      <div class="wrap">
+        <h2>Save texts as snippets</h2>
+        <p class="sub">A snippet is a text with a name, such as an address or a reply. It stays until you delete it.</p>
+        <ol class="steps">
+          <li>
+            <h3>Save one</h3>
+            <p>Select a text and press <kbd>⌘</kbd><kbd>S</kbd>. Or click <span class="path">Snippets</span> and press <kbd>⌘</kbd><kbd>N</kbd> to write a new one.</p>
+          </li>
+          <li>
+            <h3>Let Satchel fill in parts</h3>
+            <p>Write <code>{date}</code>, <code>{time}</code> or <code>{clipboard}</code> in the text. When you paste it, they become today&rsquo;s date, the time and the text you copied last.</p>
+          </li>
+          <li>
+            <h3>Paste it</h3>
+            <p>Click <span class="path">Snippets</span>, move to the one you want and press <kbd>↵</kbd>. <kbd>⌘</kbd><kbd>E</kbd> changes it.</p>
           </li>
         </ol>
       </div>
@@ -290,6 +338,9 @@
           <li><kbd>⌘</kbd><kbd>1</kbd> to <kbd>⌘</kbd><kbd>9</kbd>: paste one of the first nine items</li>
           <li><kbd>⌘</kbd><kbd>P</kbd>: pin or unpin the selected item</li>
           <li><kbd>⌘</kbd><kbd>⌫</kbd> (<kbd>Ctrl</kbd><kbd>Delete</kbd> on Windows and Linux): delete the selected item</li>
+          <li><kbd>⌘</kbd><kbd>K</kbd>, or right-click: open the item&rsquo;s menu</li>
+          <li><kbd>⇧</kbd> with an arrow key, or <kbd>⌘</kbd>-click: select several items</li>
+          <li><kbd>⌘</kbd><kbd>S</kbd>: save the selected text as a snippet</li>
           <li><kbd>Space</kbd>: show the selected item larger, when the search box is empty</li>
           <li><kbd>Esc</kbd>: close the larger view, or close Satchel</li>
         </ul>
