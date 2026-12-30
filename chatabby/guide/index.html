@@ -32,7 +32,7 @@
         <img class="icon" src="../../assets/img/chatabby/icon.png" alt="Chatabby icon">
         <h1>How to use Chatabby</h1>
         <p class="tagline">All your chats and calls, one cozy app.</p>
-        <p class="lede">This guide is for Chatabby 0.1.6 beta on Mac, Windows and Linux. It walks you through adding your accounts, taking calls in the floating window and finding the settings worth knowing.</p>
+        <p class="lede">This guide is for Chatabby 0.1.7 beta on Mac, Windows and Linux. It walks you through adding your accounts, taking calls in the floating window and finding the settings worth knowing.</p>
         <div class="cta"><a class="btn ghost" href="../">Download and install</a></div>
       </div>
     </div>
@@ -113,8 +113,8 @@
           </li>
           <li>
             <h3>Rename, mute or remove an account</h3>
-            <p>Right-click the account in the rail. The menu has <span class="path">Mute notifications</span>, <span class="path">Sleep when idle</span>, <span class="path">Reload</span>, <span class="path">Rename…</span> and <span class="path">Remove…</span>.</p>
-            <p><span class="path">Rename…</span> opens <span class="path">Edit account</span>, where you can also change the other two switches. Click <span class="path">Done</span> when you&rsquo;re finished.</p>
+            <p>Click <span class="path">…</span> on the account you&rsquo;re in, or right-click any account in the rail. The menu has <span class="path">Mute notifications</span>, <span class="path">Work hours…</span>, <span class="path">Sleep when idle</span>, <span class="path">Color label</span>, <span class="path">Reload</span>, <span class="path">Move up</span>, <span class="path">Move down</span>, <span class="path">Rename…</span> and <span class="path">Remove…</span>.</p>
+            <p><span class="path">Rename…</span> opens <span class="path">Edit account</span>, where you can also change its other options, such as a color label that helps you tell two accounts apart. Click <span class="path">Done</span> when you&rsquo;re finished.</p>
             <p><span class="path">Remove…</span> signs the account out of Chatabby and deletes its data from this computer. Your chats stay on the service.</p>
           </li>
         </ol>
@@ -139,11 +139,15 @@
         <ol class="steps">
           <li>
             <h3>Mute one account</h3>
-            <p>Right-click it in the rail and choose <span class="path">Mute notifications</span>. Its unread count still shows in the rail, but not on the app icon.</p>
+            <p>Right-click it in the rail and choose <span class="path">Mute notifications</span>. Its message sounds stop too. Its unread count still shows in the rail, but not on the app icon. A call can still ring.</p>
+          </li>
+          <li>
+            <h3>Give an account work hours</h3>
+            <p>Choose <span class="path">Work hours…</span> in the same menu, then turn on <span class="path">Work hours</span>. Choose the days and the times. Outside them the account is quiet, the same as muted, and shows a small moon in the rail. It comes back by itself.</p>
           </li>
           <li>
             <h3>Turn on Do not disturb</h3>
-            <p>Click the bell at the bottom of the side rail. A line through it means Do not disturb is on and no notifications appear. Click it again to turn it off. You can also use <span class="path">Do not disturb</span> in the cat&rsquo;s menu or under <span class="path">Settings → General</span>.</p>
+            <p>Click the bell at the bottom of the side rail. A line through it means Do not disturb is on and no notifications or message sounds come through. Calls can still ring. Click it again to turn it off. You can also use <span class="path">Do not disturb</span> in the cat&rsquo;s menu or under <span class="path">Settings → General</span>.</p>
           </li>
         </ol>
         <div class="callout">
@@ -201,7 +205,7 @@
           <p><strong>Slow internet?</strong> Under <span class="path">Settings → Camera and sound</span>, set <span class="path">Video you send</span> to <span class="path">Medium</span> or <span class="path">Low</span>. Changes apply right away, even during a call, and so do changes to your camera, microphone and speaker.</p>
         </div>
         <div class="callout warn">
-          <p><strong>Which calls float:</strong> calls that open in their own window, as Messenger&rsquo;s do. WhatsApp calls don&rsquo;t float reliably yet. On Linux with Wayland, the desktop may not let the floating video stay on top; sign in with an X11 session if it gets covered.</p>
+          <p><strong>Which calls float:</strong> calls that open in their own window, as Messenger&rsquo;s do. For calls inside the chat page, such as WhatsApp, Telegram and Discord, turn on <span class="path">Also float calls inside the chat page</span> under Settings → Floating video. It&rsquo;s new and off at first. While a call floats, an open chat may be marked as read. Turn it off if a call misbehaves. On Linux with Wayland, the desktop may not let the floating video stay on top; sign in with an X11 session if it gets covered.</p>
         </div>
         <img src="../../assets/img/chatabby/03-settings.jpg?v=0.1.6" alt="Chatabby settings: camera, microphone and speaker menus, test buttons, video quality, and the floating video size and own video choices" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
       </div>
@@ -260,7 +264,7 @@
         <ul>
           <li><strong>Light or dark:</strong> click the moon (or the sun) in the side rail to switch. Under <span class="path">Settings → General → Appearance</span> you can also choose <span class="path">Same as system</span>.</li>
           <li><strong>Messenger in dark mode:</strong> Messenger has its own dark mode in your Facebook display settings. Set it to Automatic to follow Chatabby.</li>
-          <li><span class="path">Open Chatabby when I log in</span> starts Chatabby when you log in to your computer. This works on Mac and Windows.</li>
+          <li><span class="path">Open Chatabby when I log in</span> starts Chatabby when you log in to your computer.</li>
           <li><span class="path">Check for new versions once a day</span> lets Chatabby tell you about updates. It&rsquo;s on unless you turn it off.</li>
           <li><strong>Your own shortcuts:</strong> under <span class="path">Shortcuts</span>, click <span class="path">Mute or unmute a call</span> or <span class="path">Take a screenshot</span> and press the keys you want. They need <kbd>⌘</kbd>, <kbd>⌥</kbd> or <kbd>⌃</kbd> (<kbd>Ctrl</kbd> or <kbd>Alt</kbd> on Windows and Linux) with a letter or number, or a function key. Press <kbd>Delete</kbd> (<kbd>Backspace</kbd> on Windows and Linux) to turn one off. If it says <span class="path">Another app is using this one</span>, pick different keys.</li>
           <li><strong>About:</strong> <span class="path">About Chatabby</span> at the bottom of Settings shows your version and links to this site and to report a problem.</li>
@@ -310,11 +314,11 @@
       <div class="wrap">
         <h2>Something not working?</h2>
         <ul>
-          <li><strong>An account shows &ldquo;Can&rsquo;t open&rdquo;:</strong> check your internet, then click <span class="path">Try again</span>. You can also right-click the account and choose <span class="path">Reload</span>.</li>
+          <li><strong>An account shows &ldquo;Can&rsquo;t open&rdquo;:</strong> Chatabby tries again by itself, and when your internet comes back. To try right away, click <span class="path">Try again</span>. You can also right-click the account and choose <span class="path">Reload</span>.</li>
           <li><strong>Camera or microphone don&rsquo;t work on a Mac:</strong> allow Chatabby under <span class="path">Camera</span> and <span class="path">Microphone</span> in <span class="path">System Settings → Privacy &amp; Security</span>, then reopen it.</li>
           <li><strong>A link opened in your browser:</strong> that&rsquo;s on purpose. Links to other sites open in your normal browser. Right-click a link and choose <span class="path">Open link in browser</span> to do it yourself.</li>
         </ul>
-        <p>The <a href="../#questions">Chatabby page</a> has answers to common questions. Instagram, Threads, Telegram and Discord are new and less tested than Messenger and WhatsApp. If something is off, please <a href="https://github.com/artfred16/releases/issues">report a bug</a>.</p>
+        <p>The <a href="../#questions">Chatabby page</a> has answers to common questions. Instagram, Threads, Telegram and Discord are newer and less tested than Messenger and WhatsApp. If something is off, please <a href="https://github.com/artfred16/releases/issues">report a bug</a>.</p>
       </div>
     </section>
 

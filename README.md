@@ -87,7 +87,7 @@ File names the pages expect for the current versions:
 | `scratchpawd-v0.3.3` | `Scratchpawd-0.3.3.apk`, `Scratchpawd-0.3.3.ipa` (iPad and iPhone, unsigned, for Sideloadly) |
 | `scratchpawd-v0.3.5` | `Scratchpawd-0.3.5.apk`, `Scratchpawd-0.3.5.ipa` (iPad and iPhone, unsigned, for Sideloadly) |
 | `satchel-v0.3.0` | `Satchel_0.3.0_universal.dmg`, `Satchel_0.3.0_x64-setup.exe`, `Satchel_0.3.0_amd64.AppImage`, `Satchel_0.3.0_amd64.deb`, `Satchel.app.tar.gz` |
-| `chatabby-v0.1.6` | `Chatabby-0.1.6-mac-universal.dmg`, `Chatabby-0.1.6-win-x64.exe`, `Chatabby-0.1.6-linux-x86_64.AppImage`, `Chatabby-0.1.6-linux-amd64.deb` |
+| `chatabby-v0.1.7` | `Chatabby-0.1.7-mac-universal.dmg`, `Chatabby-0.1.7-win-x64.exe`, `Chatabby-0.1.7-linux-x86_64.AppImage`, `Chatabby-0.1.7-linux-amd64.deb` |
 | `pawnorama-v0.2.0` | `Pawnorama-0.2.0-universal.dmg`, `Pawnorama-0.2.0-windows-setup.exe`, `Pawnorama-0.2.0-linux-amd64.deb`, `Pawnorama-0.2.0.apk` |
 | `pawnorama-v0.2.1` | `Pawnorama-0.2.1-universal.dmg`, `Pawnorama-0.2.1-windows-setup.exe`, `Pawnorama-0.2.1-linux-amd64.deb`, `Pawnorama-0.2.1.apk`, `Pawnorama-0.2.1.ipa` |
 | `pawnorama-v0.3.0` | `Pawnorama-0.3.0-universal.dmg`, `Pawnorama-0.3.0-windows-setup.exe`, `Pawnorama-0.3.0-linux-amd64.deb`, `Pawnorama-0.3.0-linux-x86_64.rpm`, `Pawnorama-0.3.0-linux-x86_64.pkg.tar.zst`, `Pawnorama-0.3.0.apk`, `Pawnorama-0.3.0.ipa` |
