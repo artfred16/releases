@@ -65,7 +65,7 @@
         <div class="cta">
           <a class="btn primary" href="#download">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
-            <span class="lbl">Get Purraoke<small>version 1.1.1, by request</small></span>
+            <span class="lbl">Get Purraoke<small>version 1.1.2, by request</small></span>
           </a>
           <a class="btn ghost" href="#install">How to install</a>
         </div>
@@ -106,7 +106,7 @@
     <section class="block" id="download" data-nav="Download">
       <div class="wrap">
         <h2>Download</h2>
-        <p class="sub">Version 1.1.1. Purraoke is shared with friends on Google Drive. Ask for access with your Google account, and I'll approve people I know. I will see your name and email address.</p>
+        <p class="sub">Version 1.1.2. Purraoke is shared with friends on Google Drive. Ask for access with your Google account, and I'll approve people I know. I will see your name and email address.</p>
         <div class="downloads">
           <div class="dl">
             <div class="os">🔒</div>
@@ -194,7 +194,7 @@
           <ol class="steps">
             <li>
               <h3>Open the .dmg and drag Purraoke to Applications</h3>
-              <p>Double-click <code>Purraoke-1.1.1-mac-arm64.dmg</code> in your Downloads (<code>Purraoke-1.1.1-mac-x64.dmg</code> on an Intel Mac), then drag the <span class="path">Purraoke</span> icon onto the <span class="path">Applications</span> folder.</p>
+              <p>Double-click <code>Purraoke-1.1.2-mac-arm64.dmg</code> in your Downloads (<code>Purraoke-1.1.2-mac-x64.dmg</code> on an Intel Mac), then drag the <span class="path">Purraoke</span> icon onto the <span class="path">Applications</span> folder.</p>
             </li>
             <li>
               <h3>Open Purraoke the first time</h3>
@@ -222,7 +222,7 @@
               <h3>Run the installer</h3>
               <p>So Windows doesn&rsquo;t warn about it, first open <span class="path">Command Prompt</span> or <span class="path">PowerShell</span> from the Start menu, paste this and press Enter. It unblocks the Purraoke installers in your Downloads and lists each one.</p>
               <div class="cmd-code" style="margin:10px 0"><code>powershell -c "Get-ChildItem ~\Downloads -Recurse -Filter Purraoke*.exe | Unblock-File -Verbose"</code><button type="button" class="btn primary" data-copy>Copy</button></div>
-              <p>Then double-click <code>Purraoke-1.1.1-windows-x64.exe</code> in your Downloads.</p>
+              <p>Then double-click <code>Purraoke-1.1.2-windows-x64.exe</code> in your Downloads.</p>
             </li>
             <li>
               <h3>Warned by SmartScreen?</h3>
@@ -245,7 +245,7 @@
           <ol class="steps">
             <li>
               <h3>Install</h3>
-              <p>Download <code>Purraoke-1.1.1-linux-x64.deb</code> from the Drive folder. Then open a terminal, paste this and press Enter:</p>
+              <p>Download <code>Purraoke-1.1.2-linux-x64.deb</code> from the Drive folder. Then open a terminal, paste this and press Enter:</p>
               <div class="cmd-code" style="margin:10px 0"><code>f=$(find ~/Downloads -name 'Purraoke-*.deb' -printf '%T@ %p\n' | sort -n | tail -n 1 | cut -d' ' -f2-); if [ -n "$f" ]; then sudo apt install -y "$f"; else echo "No Purraoke .deb in Downloads. Download it from the Drive folder first."; fi</code><button type="button" class="btn primary" data-copy>Copy</button></div>
               <p>It finds the Purraoke <code>.deb</code> you downloaded last in Downloads and installs it with apt, with the video player it needs, <code>libmpv2</code>. Enter your password when it asks. Then open Purraoke from your app menu.</p>
               <p>Saved it somewhere else? Run <code>sudo apt install</code> followed by the file&rsquo;s full path.</p>
@@ -267,7 +267,7 @@
           <ol class="steps">
             <li>
               <h3>Download the APK on your phone or tablet</h3>
-              <p>Open the Drive folder on the device and download <code>Purraoke-1.1.1-android.apk</code>. You need Android 9 or newer.</p>
+              <p>Open the Drive folder on the device and download <code>Purraoke-1.1.2-android.apk</code>. You need Android 9 or newer.</p>
             </li>
             <li>
               <h3>Allow the install</h3>
@@ -290,7 +290,7 @@
           <ol class="steps">
             <li>
               <h3>Get the APK onto the TV</h3>
-              <p>It's the same file as for phones: <code>Purraoke-1.1.1-android.apk</code>. Download it on a phone or computer, then either copy it to a USB stick, or send it over Wi-Fi with an app such as <em>Send files to TV</em>, installed on both devices.</p>
+              <p>It's the same file as for phones: <code>Purraoke-1.1.2-android.apk</code>. Download it on a phone or computer, then either copy it to a USB stick, or send it over Wi-Fi with an app such as <em>Send files to TV</em>, installed on both devices.</p>
             </li>
             <li>
               <h3>Open it with a file manager</h3>
@@ -332,6 +332,16 @@
       <div class="wrap">
         <h2>What's new</h2>
         <p class="sub">&nbsp;</p>
+        <h3>Version 1.1.2</h3>
+        <p class="date">December 30, 2026</p>
+        <ul>
+          <li><strong>Too high or too low?</strong> Change the key of a song from the queue, up to 6 half steps each way. It is remembered for that song. On Android, Google TV, Windows and Linux, not on the Mac yet</li>
+          <li><strong>Recent searches</strong> are listed when you open the search, and you can clear them</li>
+          <li><strong>Choose the speakers or headphones</strong> on a computer, in Settings. When they are unplugged, the song goes on with the others</li>
+          <li>A song YouTube refuses for a moment stays in the queue</li>
+          <li>Linux: fixed a crash at the start on computers with many programs open</li>
+          <li>Messages no longer cover the song's title</li>
+        </ul>
         <h3>Version 1.1.1</h3>
         <p class="date">December 2026</p>
         <ul>
