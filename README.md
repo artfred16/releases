@@ -90,9 +90,9 @@ File names the pages expect for the current versions:
 | `chatabby-v0.1.6` | `Chatabby-0.1.6-mac-universal.dmg`, `Chatabby-0.1.6-win-x64.exe`, `Chatabby-0.1.6-linux-x86_64.AppImage`, `Chatabby-0.1.6-linux-amd64.deb` |
 | `pawnorama-v0.2.0` | `Pawnorama-0.2.0-universal.dmg`, `Pawnorama-0.2.0-windows-setup.exe`, `Pawnorama-0.2.0-linux-amd64.deb`, `Pawnorama-0.2.0.apk` |
 | `pawnorama-v0.2.1` | `Pawnorama-0.2.1-universal.dmg`, `Pawnorama-0.2.1-windows-setup.exe`, `Pawnorama-0.2.1-linux-amd64.deb`, `Pawnorama-0.2.1.apk`, `Pawnorama-0.2.1.ipa` |
-| `meowdo-v1.2.0` | `meowdo-v1.2.0.zip` |
-| `catsnip-v1.2.0` | `catsnip-v1.2.0.zip` |
-| `tabbyshot-v1.2.1` | `tabbyshot-v1.2.1.zip` |
+| `meowdo-v1.3.0` | `meowdo-v1.3.0.zip` |
+| `catsnip-v1.3.0` | `catsnip-v1.3.0.zip` |
+| `tabbyshot-v1.3.0` | `tabbyshot-v1.3.0.zip` |
 
 For an extension, also update the Chrome Web Store version on its page. The store itself is updated from the extension's own repo.
 
