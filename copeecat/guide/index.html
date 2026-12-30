@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to use Copeecat: coffee chats in Slack</title>
+  <meta name="description" content="Learn Copeecat step by step: meet your match, pick a time, set up rounds, approve pairs and import past pairings.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Apps by Artfred">
+  <meta property="og:title" content="How to use Copeecat: coffee chats in Slack">
+  <meta property="og:description" content="Learn Copeecat step by step: meet your match, pick a time, set up rounds, approve pairs and import past pairings.">
+  <meta property="og:url" content="https://artfred16.github.io/releases/copeecat/guide/">
+  <meta property="og:image" content="https://artfred16.github.io/releases/assets/img/copeecat/feature.jpg?v=1">
+  <meta property="og:image:width" content="2048">
+  <meta property="og:image:height" content="1000">
+  <meta property="og:image:alt" content="Copeecat: its icon, name and tagline">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../assets/img/copeecat/icon.svg">
+  <link rel="stylesheet" href="../../assets/css/site.css?v=16">
+</head>
+<body style="--hero-from:#d97c42;--hero-to:#8f3a14;--accent:#a8431a;--accent-ink:#ffffff;--tint:color-mix(in srgb,#a8431a 9%,var(--surface))">
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="../../"><span class="dot"></span>Apps by Artfred</a>
+      <nav><a class="coffee" href="https://buymeacoffee.com/artfred16">☕ Buy me a coffee</a><a href="https://artfred16.github.io/">Portfolio ↗</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero band">
+      <div>
+        <img class="icon" src="../../assets/img/copeecat/icon.png" alt="Copeecat icon">
+        <h1>How to use Copeecat</h1>
+        <p class="tagline">Coffee chats for your team, paired up in Slack.</p>
+        <p class="lede">This guide is for Copeecat 0.1.0. The first part is for everyone who takes part, in Slack. The rest is for admins, on <a href="https://copeecat.pages.dev/">copeecat.pages.dev</a>.</p>
+        <div class="cta"><a class="btn ghost" href="../#open">How to get it</a></div>
+      </div>
+    </div>
+
+    <section class="block">
+      <div class="wrap">
+        <h2>In this guide</h2>
+        <ul>
+          <li><a href="#coworkers">For coworkers: your coffee chats</a></li>
+          <li><a href="#setup">For admins: set it up</a></li>
+          <li><a href="#rounds">Check, change and send pairs</a></li>
+          <li><a href="#history">History</a></li>
+          <li><a href="#import">Import past pairings</a></li>
+          <li><a href="#settings">Settings</a></li>
+          <li><a href="#help">Something not working?</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="coworkers">
+      <div class="wrap">
+        <h2>For coworkers: your coffee chats</h2>
+        <p class="sub">Everything happens in Slack, with no account to make.</p>
+        <ol class="steps">
+          <li>
+            <h3>Join the coffee channel</h3>
+            <p>Your admin tells you which one it is. Everyone in it takes part from the next round.</p>
+          </li>
+          <li>
+            <h3>Meet your match</h3>
+            <p>When a round goes out, you and one coworker get a group message with a question to start with.</p>
+          </li>
+          <li>
+            <h3>Pick a time</h3>
+            <p>Press <span class="path">Pick a time</span>, choose a day and time and press <span class="path">Save</span>. Either of you can do it, and change it later. Then add it to your calendar with <span class="path">Add to Google Calendar</span> or <span class="path">Add to Outlook or Apple</span>.</p>
+          </li>
+          <li>
+            <h3>Say how it went</h3>
+            <p>Later, Copeecat asks <em>"Did you get to meet?"</em>. Press <span class="path">Yes</span>, <span class="path">Not yet</span> or <span class="path">It didn&#39;t happen</span>.</p>
+          </li>
+        </ol>
+        <img src="../../assets/img/copeecat/01-message.jpg" alt="The messages a pair gets: the introduction, the chosen time and the question whether they met" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <h3>Busy?</h3>
+        <ul>
+          <li>Press <span class="path">Sit this one out</span> under the reminder in the channel to skip one round.</li>
+          <li>Already matched? Press <span class="path">Can&#39;t this round</span> in the group message. Your partner is told, and is first in line next time.</li>
+          <li>For a longer break, open Copeecat under Apps in Slack. Its <span class="path">Home</span> tab can pause you for 1, 2 or 3 rounds, or until you return. Your past matches are there too.</li>
+          <li>To stop for good, leave the channel.</li>
+        </ul>
+        <div class="callout"><p><strong>No match this time?</strong> With an odd number of people, one person has no match. Copeecat tells them privately, and they are first in line for the next round.</p></div>
+      </div>
+    </section>
+
+    <section class="block" id="setup">
+      <div class="wrap">
+        <h2>For admins: set it up</h2>
+        <p class="sub">You need an invite link. It works once, for 14 days.</p>
+        <ol class="steps">
+          <li>
+            <h3>Add it to Slack</h3>
+            <p>Open your invite link and press <span class="path">Add to Slack</span>. Then sign in with Slack. You are now the admin.</p>
+          </li>
+          <li>
+            <h3>Pick your coffee channel</h3>
+            <p>Everyone in it takes part, so tell them, and don&#39;t choose a channel people have to be in for other reasons. For a private channel, type <span class="path">/invite @Copeecat</span> there first.</p>
+          </li>
+          <li>
+            <h3>Choose a schedule</h3>
+            <p>Every one to four weeks, on the day and at the time you like. Every two weeks suits most teams.</p>
+          </li>
+          <li>
+            <h3>Bring your past pairings</h3>
+            <p>Optional. See <a href="#import">Import past pairings</a>.</p>
+          </li>
+          <li>
+            <h3>Turn it on</h3>
+            <p>You see the date of the first round and how many people take part. Press <span class="path">Turn on</span>. Nothing is sent to anyone before that.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block" id="rounds">
+      <div class="wrap">
+        <h2>Check, change and send pairs</h2>
+        <p class="sub">The <span class="path">Rounds</span> page shows the next round and how the last one went.</p>
+        <ol class="steps">
+          <li>
+            <h3>Look at the pairs</h3>
+            <p>The pairs are made when the reminder goes out. To make them earlier, press <span class="path">Arrange pairs now</span>.</p>
+          </li>
+          <li>
+            <h3>Change them</h3>
+            <p>Pick two people and press <span class="path">Swap</span>: they trade places. <span class="path">Pair everyone again</span> makes new pairs.</p>
+          </li>
+          <li>
+            <h3>Approve or send</h3>
+            <p>If you chose to approve pairs, press <span class="path">Approve these pairs</span> and they go out on time. <span class="path">Send now</span> sends the round right away.</p>
+          </li>
+        </ol>
+        <img src="../../assets/img/copeecat/02-pairs.jpg" alt="The next round with two people picked to trade places" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <div class="callout"><p><strong>If nobody approves:</strong> the round waits for 3 days and is then skipped. Admins get a message in Slack when the pairs are ready.</p></div>
+      </div>
+    </section>
+
+    <section class="block" id="history">
+      <div class="wrap">
+        <h2>History</h2>
+        <p class="sub">Every round, newest first, with how each pair went.</p>
+        <ul>
+          <li>Open a round to see its pairs. Imported lists are there too, by date.</li>
+          <li>Type a name or email to see everyone that person was paired with.</li>
+          <li><span class="path">Download CSV</span> saves the whole list.</li>
+        </ul>
+        <img src="../../assets/img/copeecat/03-history.jpg" alt="The history page with a round opened" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+      </div>
+    </section>
+
+    <section class="block" id="import">
+      <div class="wrap">
+        <h2>Import past pairings</h2>
+        <p class="sub">In <span class="path">Settings → Import</span>, or during setup.</p>
+        <ol class="steps">
+          <li>
+            <h3>Make the list</h3>
+            <p>A CSV file, or rows copied from a spreadsheet. The first line holds the headings: <code>date</code>, <code>person_1</code>, <code>person_2</code> and <code>met</code>. There is a template to download.</p>
+          </li>
+          <li>
+            <h3>Fill it in</h3>
+            <p>Use work emails, or names exactly as shown in Slack. The date looks like 2026-11-02 and may be empty. <code>met</code> is yes or no, and empty counts as yes.</p>
+          </li>
+          <li>
+            <h3>Check and import</h3>
+            <p>Copeecat shows what it understood before anything is saved, and asks when a name could be more than one person. An import can be undone later.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block" id="settings">
+      <div class="wrap">
+        <h2>Settings</h2>
+        <p class="sub">Each part has its own tab.</p>
+        <ul>
+          <li><strong>Schedule:</strong> how often, which day and time, whether pairs need your approval, and pausing all rounds.</li>
+          <li><strong>People:</strong> the coffee channel, whether Slack guests take part, and who is in or paused.</li>
+          <li><strong>Admins:</strong> who can open the website. Owners and admins of your Slack workspace always can.</li>
+          <li><strong>Import:</strong> past pairings and earlier imports.</li>
+          <li><strong>Account:</strong> sign out, or delete everything your company has in Copeecat.</li>
+        </ul>
+        <img src="../../assets/img/copeecat/04-schedule.jpg" alt="The schedule in Settings" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+      </div>
+    </section>
+
+    <section class="block" id="help">
+      <div class="wrap">
+        <h2>Something not working?</h2>
+        <p class="sub">&nbsp;</p>
+        <ul>
+          <li><strong>The invite link doesn&#39;t work.</strong> It may have been used already, or be older than 14 days. Ask for a new one.</li>
+          <li><strong>Slack says an admin has to approve the app.</strong> That is your company&#39;s own Slack setting. Ask one of your Slack admins.</li>
+          <li><strong>"Only admins can sign in".</strong> Ask one of the admins named there to add you. Taking part needs no sign-in.</li>
+          <li><strong>Messages come a little late.</strong> They go out within about 15 minutes of the chosen time.</li>
+        </ul>
+        <p>Still stuck? <a href="https://github.com/artfred16/releases/issues">Report a bug</a>. Please leave out names and other details of your coworkers, because everyone can read it.</p>
+      </div>
+    </section>
+
+    <section class="block support" id="support">
+      <div class="wrap">
+        <div class="coffee-card">
+          <div class="cup" aria-hidden="true">☕</div>
+          <div>
+            <h2>Enjoying Copeecat?</h2>
+            <p>Copeecat is free, and I build it in my spare time. If your team enjoys its coffee chats, a coffee helps me keep it updated and make the next app.</p>
+          </div>
+          <a class="btn coffee" href="https://buymeacoffee.com/artfred16">Buy me a coffee</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Copeecat · © 2026 Artfred · <a href="https://artfred16.github.io/">Portfolio</a></span>
+      <span><a href="https://copeecat.pages.dev/privacy">Privacy</a> · <a href="https://github.com/artfred16/releases/issues">Report a bug</a></span>
+    </div>
+  </footer>
+  <script src="../../assets/site.js?v=13"></script>
+</body>
+</html>

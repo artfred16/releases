@@ -11,6 +11,7 @@ Download page and release files for my apps:
 | **Chatabby** | Messenger, WhatsApp, Instagram, Threads, Telegram and Discord accounts side by side, with floating calls | macOS, Windows, Linux | [chatabby/](chatabby/) |
 | **Pawnorama** | Live wallpapers with a gallery of painted scenes: city, nature and cats | macOS, Windows, Linux, Android, iPad (early beta) | [pawnorama/](pawnorama/) |
 | **Purraoke Web** | Karaoke with a shared queue and phones as remotes | Any browser | [purraoke-web/](purraoke-web/) |
+| **Copeecat** | Coffee chats that pair coworkers two at a time | Slack, by invitation, with a website for admins | [copeecat/](copeecat/) |
 | **Meowdo** | To-dos and reminders in the browser toolbar | Chrome extension (Edge, Brave) | [meowdo/](meowdo/) |
 | **Catsnip** | Snip, annotate and OCR screenshots | Chrome extension (Edge, Brave) | [catsnip/](catsnip/) |
 | **Tabbyshot** | Screenshots at many viewport sizes in one click | Chrome extension (Edge, Brave) | [tabbyshot/](tabbyshot/) |
@@ -23,6 +24,7 @@ The site is served with GitHub Pages at **https://artfred16.github.io/releases/*
 - The Chrome extensions install from the Chrome Web Store. Their `.zip` packages are also attached here for manual installs.
 - Built files are attached to GitHub Releases in this repo, one release per app version, tagged `<app>-v<version>`, for example `whisker-v1.0.3`.
 - Purraoke Web has no files here. It runs on Cloudflare at https://purraoke.pages.dev, and its page links there.
+- Copeecat has no files here either. It is a Slack app with a website for admins, on Cloudflare at https://copeecat.pages.dev. Companies add it with an invite link from the owner.
 - `pawnorama-gallery` is not an app version. It holds the full videos listed in `pawnorama/gallery/index.json`. Never delete it.
 - Download buttons link straight to `https://github.com/artfred16/releases/releases/download/<tag>/<file>`.
 
@@ -40,6 +42,7 @@ chatabby/index.html
 pawnorama/index.html    Also holds the online gallery the app reads, in pawnorama/gallery/
 pawnorama/web/          The first address of the preview in the browser, now at https://pawnorama.pages.dev. Both use the wallpapers here. Copied from web/ in the app's repo. It plays web.mp4 and web-tall.mp4 in pawnorama/gallery/<id>/
 purraoke-web/index.html Links to the live site
+copeecat/index.html     Links to the live site
 meowdo/index.html       Chrome extensions
 catsnip/index.html
 tabbyshot/index.html
@@ -111,12 +114,12 @@ npm run render            # render all the videos and posters
 npm run render -- satchel # just one
 ```
 
-The Purraoke Web and extension promos (Meowdo, Catsnip, Tabbyshot) render at about 2 MB, so after rendering they were re-encoded to about 1 MB with `ffmpeg -i in.mp4 -c:v libx264 -crf 27 -preset slow -pix_fmt yuv420p -movflags +faststart -an out.mp4`.
+The Purraoke Web, Copeecat and extension promos (Meowdo, Catsnip, Tabbyshot) render at about 2 MB, so after rendering they were re-encoded to about 1 MB with `ffmpeg -i in.mp4 -c:v libx264 -crf 27 -preset slow -pix_fmt yuv420p -movflags +faststart -an out.mp4`.
 
 Captions, colors and which screenshots appear are set in `promo/src/apps.ts`; the animation is in `promo/src/Promo.tsx`. Remotion is free for individuals and companies of up to three people.
 
 ## Screenshots
 
-Phone screenshots come from each app's store folder. The Scratchpawd shots are the real app in an Android tablet emulator with sample notes. The Satchel shots are the real Svelte UI rendered in a browser with sample clipboard items on a mock desktop. The Chatabby shots are the real interface with sample chats (`npm run demo` in its repo); its floating call picture is an illustration. The Pawnorama shots are the real window drawn by the app's own code, placed on its wallpapers with a sample menu bar. The Android ones are plain screenshots from an emulator, the Windows and Linux ones from Windows 11 and Ubuntu 26.04 in virtual machines, and the browser preview's from its own test (`tools/web-try.mjs`). The Purraoke Web shots are the live site in Chrome with sample songs and a sample video, placed on its purple gradient.
+Phone screenshots come from each app's store folder. The Scratchpawd shots are the real app in an Android tablet emulator with sample notes. The Satchel shots are the real Svelte UI rendered in a browser with sample clipboard items on a mock desktop. The Chatabby shots are the real interface with sample chats (`npm run demo` in its repo); its floating call picture is an illustration. The Pawnorama shots are the real window drawn by the app's own code, placed on its wallpapers with a sample menu bar. The Android ones are plain screenshots from an emulator, the Windows and Linux ones from Windows 11 and Ubuntu 26.04 in virtual machines, and the browser preview's from its own test (`tools/web-try.mjs`). The Purraoke Web shots are the live site in Chrome with sample songs and a sample video, placed on its purple gradient. The Copeecat shots are the real dashboard from `npm run dev` in its repo, with sample people, on its orange gradient; its message picture is an illustration with the bot's real text.
 
 The extension shots are 1600×1000 with no captions, since the pages and promos add their own. Meowdo and Catsnip are rendered from the mockups in each repo's `promo/` folder with the headline hidden. Tabbyshot's are the raw captures in its `promo-src/` folder, placed on its indigo gradient. Icons are 512px renders of each repo's `icons/icon.svg` in headless Chrome.
