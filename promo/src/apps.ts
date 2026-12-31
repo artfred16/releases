@@ -179,10 +179,10 @@ export const APPS: AppPromo[] = [
     accentInk: '#2A130A',
     platforms: 'Free for Slack · By invitation',
     shots: [
-      { src: 'copeecat/01-message.jpg', title: 'Two coworkers, one coffee', sub: 'Each pair gets a group message with a question to start with.' },
-      { src: 'copeecat/02-pairs.jpg', title: 'Check the pairs first', sub: 'Swap two people, pair everyone again, or just approve.' },
+      { src: 'copeecat/01-message.jpg', title: 'Two coworkers, one coffee', sub: 'Everyone gets a message with a question to start with.' },
+      { src: 'copeecat/04-groupings.jpg', title: 'Pairs, groups or everyone', sub: 'Each with its own name, channel and schedule.' },
+      { src: 'copeecat/02-pairs.jpg', title: 'Check it before it goes out', sub: 'Swap two people, match everyone again, or just approve.' },
       { src: 'copeecat/03-history.jpg', title: 'It remembers who met', sub: 'Every round is kept, so it can avoid repeats.' },
-      { src: 'copeecat/04-schedule.jpg', title: 'Set it once', sub: 'Every one to four weeks, on the day and time you choose.' },
     ],
   },
   {

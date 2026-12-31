@@ -10,7 +10,7 @@
   <meta property="og:title" content="How to use Copeecat: coffee chats in Slack">
   <meta property="og:description" content="Learn Copeecat step by step: meet your match, pick a time, set up rounds, approve pairs and import past pairings.">
   <meta property="og:url" content="https://artfred16.github.io/releases/copeecat/guide/">
-  <meta property="og:image" content="https://artfred16.github.io/releases/assets/img/copeecat/feature.jpg?v=1">
+  <meta property="og:image" content="https://artfred16.github.io/releases/assets/img/copeecat/feature.jpg?v=2">
   <meta property="og:image:width" content="2048">
   <meta property="og:image:height" content="1000">
   <meta property="og:image:alt" content="Copeecat: its icon, name and tagline">
@@ -32,7 +32,7 @@
         <img class="icon" src="../../assets/img/copeecat/icon.png" alt="Copeecat icon">
         <h1>How to use Copeecat</h1>
         <p class="tagline">Coffee chats for your team, paired up in Slack.</p>
-        <p class="lede">This guide is for Copeecat 0.1.0. The first part is for everyone who takes part, in Slack. The rest is for admins, on <a href="https://copeecat.pages.dev/">copeecat.pages.dev</a>.</p>
+        <p class="lede">This guide is for Copeecat 0.2.0. The first part is for everyone who takes part, in Slack. The rest is for admins, on <a href="https://copeecat.pages.dev/">copeecat.pages.dev</a>.</p>
         <div class="cta"><a class="btn ghost" href="../#open">How to get it</a></div>
       </div>
     </div>
@@ -43,7 +43,8 @@
         <ul>
           <li><a href="#coworkers">For coworkers: your coffee chats</a></li>
           <li><a href="#setup">For admins: set it up</a></li>
-          <li><a href="#rounds">Check, change and send pairs</a></li>
+          <li><a href="#groupings">Groupings: pairs, groups or everyone</a></li>
+          <li><a href="#rounds">Check, change and send a round</a></li>
           <li><a href="#history">History</a></li>
           <li><a href="#import">Import past pairings</a></li>
           <li><a href="#settings">Settings</a></li>
@@ -59,30 +60,30 @@
         <ol class="steps">
           <li>
             <h3>Join the coffee channel</h3>
-            <p>Your admin tells you which one it is. Everyone in it takes part from the next round.</p>
+            <p>Your admin tells you which one it is. Everyone in it takes part from the next round, unless its messages have a <span class="path">Join</span> button. Then only people who press it do.</p>
           </li>
           <li>
             <h3>Meet your match</h3>
-            <p>When a round goes out, you and one coworker get a group message with a question to start with.</p>
+            <p>When a round goes out, you and one or more coworkers get a group message with a question to start with. If everyone meets together, there is one invitation in the channel instead.</p>
           </li>
           <li>
             <h3>Pick a time</h3>
-            <p>Press <span class="path">Pick a time</span>, choose a day and time and press <span class="path">Save</span>. Either of you can do it, and change it later. Then add it to your calendar with <span class="path">Add to Google Calendar</span> or <span class="path">Add to Outlook or Apple</span>.</p>
+            <p>Press <span class="path">Pick a time</span>, choose a day and time and press <span class="path">Save</span>. Anyone in the chat can do it, and change it later. Then add it to your calendar with <span class="path">Add to Google Calendar</span> or <span class="path">Add to Outlook or Apple</span>.</p>
           </li>
           <li>
             <h3>Say how it went</h3>
-            <p>Later, Copeecat asks <em>"Did you get to meet?"</em>. Press <span class="path">Yes</span>, <span class="path">Not yet</span> or <span class="path">It didn&#39;t happen</span>.</p>
+            <p>Later, Copeecat asks <em>"Did you get to meet?"</em>. Press <span class="path">Yes</span>, <span class="path">Not yet</span> or <span class="path">It didn&#39;t happen</span>. In a group, one answer counts for everyone.</p>
           </li>
         </ol>
-        <img src="../../assets/img/copeecat/01-message.jpg" alt="The messages a pair gets: the introduction, the chosen time and the question whether they met" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <img src="../../assets/img/copeecat/01-message.jpg?v=0.2.0" alt="The messages a pair gets: the introduction, the chosen time and the question whether they met" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
         <h3>Busy?</h3>
         <ul>
           <li>Press <span class="path">Sit this one out</span> under the reminder in the channel to skip one round.</li>
-          <li>Already matched? Press <span class="path">Can&#39;t this round</span> in the group message. Your partner is told, and is first in line next time.</li>
-          <li>For a longer break, open Copeecat under Apps in Slack. Its <span class="path">Home</span> tab can pause you for 1, 2 or 3 rounds, or until you return. Your past matches are there too.</li>
+          <li>Already matched? Press <span class="path">Can&#39;t this round</span> in the group message. The others are told, and can still meet if there are two or more of them.</li>
+          <li>For a longer break, open Copeecat under Apps in Slack. Its <span class="path">Home</span> tab lists each grouping, and can pause you for 1, 2 or 3 rounds or until you return. Your past chats are there too.</li>
           <li>To stop for good, leave the channel.</li>
         </ul>
-        <div class="callout"><p><strong>No match this time?</strong> With an odd number of people, one person has no match. Copeecat tells them privately, and they are first in line for the next round.</p></div>
+        <div class="callout"><p><strong>Three in a pair?</strong> With an odd number of people, one pair becomes a group of three, so that nobody is left out. Being the third takes turns.</p></div>
       </div>
     </section>
 
@@ -100,8 +101,8 @@
             <p>Everyone in it takes part, so tell them, and don&#39;t choose a channel people have to be in for other reasons. For a private channel, type <span class="path">/invite @Copeecat</span> there first.</p>
           </li>
           <li>
-            <h3>Choose a schedule</h3>
-            <p>Every one to four weeks, on the day and at the time you like. Every two weeks suits most teams.</p>
+            <h3>Choose who meets and when</h3>
+            <p>Pairs, groups or everyone together, every one to four weeks, on the day and at the time you like. Every two weeks suits most teams.</p>
           </li>
           <li>
             <h3>Bring your past pairings</h3>
@@ -115,39 +116,68 @@
       </div>
     </section>
 
-    <section class="block" id="rounds">
+    <section class="block" id="groupings">
       <div class="wrap">
-        <h2>Check, change and send pairs</h2>
-        <p class="sub">The <span class="path">Rounds</span> page shows the next round and how the last one went.</p>
+        <h2>Groupings: pairs, groups or everyone</h2>
+        <p class="sub">A grouping is one kind of coffee chat, with its own name, people, channel and schedule. You can have up to ten.</p>
         <ol class="steps">
           <li>
-            <h3>Look at the pairs</h3>
-            <p>The pairs are made when the reminder goes out. To make them earlier, press <span class="path">Arrange pairs now</span>.</p>
+            <h3>Add one</h3>
+            <p>Open <span class="path">Groupings</span> and press <span class="path">Add a grouping</span>. Give it a name: its Slack messages start with it.</p>
+          </li>
+          <li>
+            <h3>Choose who meets</h3>
+            <p><span class="path">Pairs</span>, <span class="path">Groups, by people in each</span> (3 to 8), <span class="path">Groups, by number of groups</span>, or <span class="path">Everyone together</span>, which is one invitation in the channel the working day before.</p>
+          </li>
+          <li>
+            <h3>Choose who takes part</h3>
+            <p>Everyone in the channel, or only people who press <span class="path">Join</span>. Two groupings can use the same channel.</p>
+          </li>
+          <li>
+            <h3>Turn it on</h3>
+            <p>Set its schedule, add it, then press <span class="path">Turn on</span>. Nothing is sent before that.</p>
+          </li>
+        </ol>
+        <img src="../../assets/img/copeecat/04-groupings.jpg?v=0.2.0" alt="The Groupings page with four groupings and their Edit, Pause and Remove buttons" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <p style="margin-top:18px">In the list, <span class="path">Edit</span> changes everything about a grouping, <span class="path">Pause</span> stops it for a while, and <span class="path">Remove</span> ends it. Its past rounds stay in the history.</p>
+        <img src="../../assets/img/copeecat/06-grouping.jpg?v=0.2.0" alt="Editing a grouping: 25 people divided into 5 groups of 5" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <div class="callout"><p><strong>If the number doesn't fit:</strong> a group has 2 to 8 people, because Slack allows at most 8 in a group message. So 25 people can't be 3 groups, and become 4. When you edit a grouping, the page says what your number of groups comes to.</p></div>
+      </div>
+    </section>
+
+    <section class="block" id="rounds">
+      <div class="wrap">
+        <h2>Check, change and send a round</h2>
+        <p class="sub">The <span class="path">Rounds</span> page shows the next round and how the last one went. With several groupings, choose one at the top.</p>
+        <ol class="steps">
+          <li>
+            <h3>Look at who meets</h3>
+            <p>People are matched when the reminder goes out. To do it earlier, press <span class="path">Arrange pairs now</span> or <span class="path">Arrange groups now</span>.</p>
           </li>
           <li>
             <h3>Change them</h3>
-            <p>Pick two people and press <span class="path">Swap</span>: they trade places. <span class="path">Pair everyone again</span> makes new pairs.</p>
+            <p>Pick two people and press <span class="path">Swap</span>: they trade places. <span class="path">Match everyone again</span> starts over.</p>
           </li>
           <li>
             <h3>Approve or send</h3>
-            <p>If you chose to approve pairs, press <span class="path">Approve these pairs</span> and they go out on time. <span class="path">Send now</span> sends the round right away.</p>
+            <p>If you chose to approve rounds, press <span class="path">Approve these pairs</span> or <span class="path">Approve these groups</span> and they go out on time. <span class="path">Send now</span> sends the round right away.</p>
           </li>
         </ol>
-        <img src="../../assets/img/copeecat/02-pairs.jpg" alt="The next round with two people picked to trade places" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
-        <div class="callout"><p><strong>If nobody approves:</strong> the round waits for 3 days and is then skipped. Admins get a message in Slack when the pairs are ready.</p></div>
+        <img src="../../assets/img/copeecat/02-pairs.jpg?v=0.2.0" alt="The next round with two people picked to trade places" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <div class="callout"><p><strong>If nobody approves:</strong> the round waits for 3 days and is then skipped. Admins get a message in Slack when everyone is matched.</p></div>
       </div>
     </section>
 
     <section class="block" id="history">
       <div class="wrap">
         <h2>History</h2>
-        <p class="sub">Every round, newest first, with how each pair went.</p>
+        <p class="sub">Every round, newest first, with how each chat went.</p>
         <ul>
-          <li>Open a round to see its pairs. Imported lists are there too, by date.</li>
-          <li>Type a name or email to see everyone that person was paired with.</li>
+          <li>Choose a grouping, or see all of them. Open a round to see who met. Imported lists are there too, by date.</li>
+          <li>Type a name or email to see everyone that person was matched with.</li>
           <li><span class="path">Download CSV</span> saves the whole list.</li>
         </ul>
-        <img src="../../assets/img/copeecat/03-history.jpg" alt="The history page with a round opened" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <img src="../../assets/img/copeecat/03-history.jpg?v=0.2.0" alt="The history page with a round opened" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
       </div>
     </section>
 
@@ -158,7 +188,7 @@
         <ol class="steps">
           <li>
             <h3>Make the list</h3>
-            <p>A CSV file, or rows copied from a spreadsheet. The first line holds the headings: <code>date</code>, <code>person_1</code>, <code>person_2</code> and <code>met</code>. There is a template to download.</p>
+            <p>A CSV file, or rows copied from a spreadsheet. The first line holds the headings: <code>date</code>, <code>person_1</code>, <code>person_2</code> and <code>met</code>. For groups, add <code>person_3</code> up to <code>person_8</code>. There is a template to download.</p>
           </li>
           <li>
             <h3>Fill it in</h3>
@@ -177,13 +207,12 @@
         <h2>Settings</h2>
         <p class="sub">Each part has its own tab.</p>
         <ul>
-          <li><strong>Schedule:</strong> how often, which day and time, whether pairs need your approval, and pausing all rounds.</li>
-          <li><strong>People:</strong> the coffee channel, whether Slack guests take part, and who is in or paused.</li>
+          <li><strong>People:</strong> who is in which grouping, and who is paused.</li>
           <li><strong>Admins:</strong> who can open the website. Owners and admins of your Slack workspace always can.</li>
           <li><strong>Import:</strong> past pairings and earlier imports.</li>
           <li><strong>Account:</strong> sign out, or delete everything your company has in Copeecat.</li>
         </ul>
-        <img src="../../assets/img/copeecat/04-schedule.jpg" alt="The schedule in Settings" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <p style="margin-top:14px">Schedules, channels, approval and Slack guests are set for each grouping, under <a href="#groupings">Groupings</a>.</p>
       </div>
     </section>
 

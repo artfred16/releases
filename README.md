@@ -11,7 +11,7 @@ Download page and release files for my apps:
 | **Chatabby** | Messenger, WhatsApp, Instagram, Threads, Telegram and Discord accounts side by side, with floating calls | macOS, Windows, Linux | [chatabby/](chatabby/) |
 | **Pawnorama** | Live wallpapers with a gallery of painted scenes: city, nature and cats | macOS, Windows, Linux, Android, iPad (early beta) | [pawnorama/](pawnorama/) |
 | **Purraoke Web** | Karaoke with a shared queue and phones as remotes | Any browser | [purraoke-web/](purraoke-web/) |
-| **Copeecat** | Coffee chats that pair coworkers two at a time | Slack, by invitation, with a website for admins | [copeecat/](copeecat/) |
+| **Copeecat** | Coffee chats that introduce coworkers in pairs or small groups | Slack, by invitation, with a website for admins | [copeecat/](copeecat/) |
 | **Meowdo** | To-dos and reminders in the browser toolbar | Chrome extension (Edge, Brave) | [meowdo/](meowdo/) |
 | **Catsnip** | Snip, annotate and OCR screenshots | Chrome extension (Edge, Brave) | [catsnip/](catsnip/) |
 | **Tabbyshot** | Screenshots at many viewport sizes in one click | Chrome extension (Edge, Brave) | [tabbyshot/](tabbyshot/) |
