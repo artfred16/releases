@@ -362,6 +362,92 @@
         "size": 19203619,
         "sha256": "1d28a6e25cb471f5116a84135a3c719dddcddfdb0544e8625ff37b694a1e2693"
       }
+    },
+    {
+      "id": "birch-wood-snow",
+      "title": "Snow in the birch wood",
+      "author": "Artfred",
+      "licence": "All rights reserved. Made for Pawnorama.",
+      "category": "Cats",
+      "kind": "video",
+      "still": "birch-wood-snow/still.jpg",
+      "preview": "birch-wood-snow/preview.mp4",
+      "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/birch-wood-snow.mp4",
+      "size": 16694434,
+      "sha256": "ffe5bc8e26dffc59f218e2c3d70051c916659a5c098090580545478f98fa7dcb",
+      "minAppVersion": "0.1.0",
+      "tall": {
+        "still": "birch-wood-snow/tall.jpg",
+        "preview": "birch-wood-snow/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/birch-wood-snow-tall.mp4",
+        "size": 17145342,
+        "sha256": "e1a0d607865d0ed5c4b80eb4b3267c46710614db41de4a4264078415749c4aa3"
+      }
+    },
+    {
+      "id": "aurora-camp",
+      "title": "Aurora camp",
+      "author": "Artfred",
+      "licence": "All rights reserved. Made for Pawnorama.",
+      "category": "Cats",
+      "kind": "video",
+      "still": "aurora-camp/still.jpg",
+      "preview": "aurora-camp/preview.mp4",
+      "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/aurora-camp.mp4",
+      "size": 13990847,
+      "sha256": "f4668250ab0e9d88900ede22ddc38c164baa1cc7c0af59d2fffceba66cc9417a",
+      "minAppVersion": "0.1.0",
+      "focusX": 0.6,
+      "tall": {
+        "still": "aurora-camp/tall.jpg",
+        "preview": "aurora-camp/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/aurora-camp-tall.mp4",
+        "size": 14789360,
+        "sha256": "658f5912a260b862df06640e219adf21f94e7d3027ff49167cf0810044c5cea3"
+      }
+    },
+    {
+      "id": "blue-hour-train",
+      "title": "Blue hour train",
+      "author": "Artfred",
+      "licence": "All rights reserved. Made for Pawnorama.",
+      "category": "Cats",
+      "kind": "video",
+      "still": "blue-hour-train/still.jpg",
+      "preview": "blue-hour-train/preview.mp4",
+      "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/blue-hour-train.mp4",
+      "size": 10157314,
+      "sha256": "741ea62ce70d80234966c7ff472fa36c199aa59683d617577b6bd27e91251d99",
+      "minAppVersion": "0.1.0",
+      "tall": {
+        "still": "blue-hour-train/tall.jpg",
+        "preview": "blue-hour-train/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/blue-hour-train-tall.mp4",
+        "size": 8186934,
+        "sha256": "334d4744149fa1ef12dbe56fd5722a45d638c5c21a8f54aea31b11743b8af52d"
+      }
+    },
+    {
+      "id": "paw-prints-beach",
+      "title": "Paw prints on the beach",
+      "author": "Artfred",
+      "licence": "All rights reserved. Made for Pawnorama.",
+      "category": "Cats",
+      "kind": "video",
+      "still": "paw-prints-beach/still.jpg",
+      "preview": "paw-prints-beach/preview.mp4",
+      "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/paw-prints-beach.mp4",
+      "size": 22609543,
+      "sha256": "f6e695632d1055776a2414ffcd3126f20843218642f906b47280fd04300ceba8",
+      "minAppVersion": "0.1.0",
+      "focusX": 0.6,
+      "tall": {
+        "still": "paw-prints-beach/tall.jpg",
+        "preview": "paw-prints-beach/preview-tall.mp4",
+        "file": "https://github.com/artfred16/releases/releases/download/pawnorama-gallery/paw-prints-beach-tall.mp4",
+        "size": 22791908,
+        "sha256": "c99869723288842894e1a42e0c77165ce4b499903d67b816ec7e60227b6e0beb"
+      }
     }
   ]
 }
