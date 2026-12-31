@@ -183,6 +183,7 @@ export const APPS: AppPromo[] = [
       { src: 'copeecat/04-groupings.jpg', title: 'Pairs, groups or everyone', sub: 'Each with its own name, channel and schedule.' },
       { src: 'copeecat/02-pairs.jpg', title: 'Check it before it goes out', sub: 'Swap two people, match everyone again, or just approve.' },
       { src: 'copeecat/03-history.jpg', title: 'It remembers who met', sub: 'Every round is kept, so it can avoid repeats.' },
+      { src: 'copeecat/07-insights.jpg', title: 'New: see how it\'s going', sub: 'How many chats met, round by round.' },
     ],
   },
   {

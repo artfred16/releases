@@ -32,7 +32,7 @@
         <img class="icon" src="../../assets/img/copeecat/icon.png" alt="Copeecat icon">
         <h1>How to use Copeecat</h1>
         <p class="tagline">Coffee chats for your team, paired up in Slack.</p>
-        <p class="lede">This guide is for Copeecat 0.2.0. The first part is for everyone who takes part, in Slack. The rest is for admins, on <a href="https://copeecat.pages.dev/">copeecat.pages.dev</a>.</p>
+        <p class="lede">This guide is for Copeecat 0.3.0. The first part is for everyone who takes part, in Slack. The rest is for admins, on <a href="https://copeecat.pages.dev/">copeecat.pages.dev</a>.</p>
         <div class="cta"><a class="btn ghost" href="../#open">How to get it</a></div>
       </div>
     </div>
@@ -46,6 +46,7 @@
           <li><a href="#groupings">Groupings: pairs, groups or everyone</a></li>
           <li><a href="#rounds">Check, change and send a round</a></li>
           <li><a href="#history">History</a></li>
+          <li><a href="#insights">Insights</a></li>
           <li><a href="#import">Import past pairings</a></li>
           <li><a href="#settings">Settings</a></li>
           <li><a href="#help">Something not working?</a></li>
@@ -75,7 +76,7 @@
             <p>Later, Copeecat asks <em>"Did you get to meet?"</em>. Press <span class="path">Yes</span>, <span class="path">Not yet</span> or <span class="path">It didn&#39;t happen</span>. In a group, one answer counts for everyone.</p>
           </li>
         </ol>
-        <img src="../../assets/img/copeecat/01-message.jpg?v=0.2.0" alt="The messages a pair gets: the introduction, the chosen time and the question whether they met" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <img src="../../assets/img/copeecat/01-message.jpg?v=0.3.0" alt="The messages a pair gets: the introduction, the chosen time and the question whether they met" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
         <h3>Busy?</h3>
         <ul>
           <li>Press <span class="path">Sit this one out</span> under the reminder in the channel to skip one round.</li>
@@ -138,9 +139,9 @@
             <p>Set its schedule, add it, then press <span class="path">Turn on</span>. Nothing is sent before that.</p>
           </li>
         </ol>
-        <img src="../../assets/img/copeecat/04-groupings.jpg?v=0.2.0" alt="The Groupings page with four groupings and their Edit, Pause and Remove buttons" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <img src="../../assets/img/copeecat/04-groupings.jpg?v=0.3.0" alt="The Groupings page with four groupings and their Edit, Pause and Remove buttons" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
         <p style="margin-top:18px">In the list, <span class="path">Edit</span> changes everything about a grouping, <span class="path">Pause</span> stops it for a while, and <span class="path">Remove</span> ends it. Its past rounds stay in the history.</p>
-        <img src="../../assets/img/copeecat/06-grouping.jpg?v=0.2.0" alt="Editing a grouping: 25 people divided into 5 groups of 5" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <img src="../../assets/img/copeecat/06-grouping.jpg?v=0.3.0" alt="Editing a grouping: 25 people divided into 5 groups of 5" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
         <div class="callout"><p><strong>If the number doesn't fit:</strong> a group has 2 to 8 people, because Slack allows at most 8 in a group message. So 25 people can't be 3 groups, and become 4. When you edit a grouping, the page says what your number of groups comes to.</p></div>
       </div>
     </section>
@@ -163,7 +164,7 @@
             <p>If you chose to approve rounds, press <span class="path">Approve these pairs</span> or <span class="path">Approve these groups</span> and they go out on time. <span class="path">Send now</span> sends the round right away.</p>
           </li>
         </ol>
-        <img src="../../assets/img/copeecat/02-pairs.jpg?v=0.2.0" alt="The next round with two people picked to trade places" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <img src="../../assets/img/copeecat/02-pairs.jpg?v=0.3.0" alt="The next round with two people picked to trade places" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
         <div class="callout"><p><strong>If nobody approves:</strong> the round waits for 3 days and is then skipped. Admins get a message in Slack when everyone is matched.</p></div>
       </div>
     </section>
@@ -177,7 +178,22 @@
           <li>Type a name or email to see everyone that person was matched with.</li>
           <li><span class="path">Download CSV</span> saves the whole list.</li>
         </ul>
-        <img src="../../assets/img/copeecat/03-history.jpg?v=0.2.0" alt="The history page with a round opened" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+        <img src="../../assets/img/copeecat/03-history.jpg?v=0.3.0" alt="The history page with a round opened" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
+      </div>
+    </section>
+
+    <section class="block" id="insights">
+      <div class="wrap">
+        <h2>Insights</h2>
+        <p class="sub">How the coffee chats are going, in totals and without names. The tab appears once a grouping is turned on.</p>
+        <ul>
+          <li><strong>Chats that met</strong> and <strong>No answer:</strong> the share of all chats, from the answers people gave in Slack. Rounds that weren't asked yet are left out.</li>
+          <li><strong>People matched:</strong> how many different people were in a chat, and how many take part now or are paused.</li>
+          <li><strong>New introductions:</strong> how many times two people were matched who had never been matched before, imported pairings included.</li>
+          <li><strong>By round:</strong> a bar for each round shows the share of chats that met. Everyone together has no bar, because nobody is asked.</li>
+        </ul>
+        <p style="margin-top:14px">Use <span class="path">How often</span> to see only what meets every week, every 2 weeks and so on, <span class="path">Grouping</span> for a single one, and <span class="path">Period</span> for the last 3, 6 or 12 months or all time. Changing a grouping's schedule moves its past rounds to the new frequency too.</p>
+        <img src="../../assets/img/copeecat/07-insights.jpg?v=0.3.0" alt="The Insights page, showing only groupings that meet every 2 weeks" style="width:100%;border-radius:14px;border:1px solid var(--line);margin-top:14px" loading="lazy">
       </div>
     </section>
 
