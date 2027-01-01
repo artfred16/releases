@@ -146,10 +146,10 @@ export const APPS: AppPromo[] = [
     ],
   },
   {
-    id: 'purraoke-web',
-    name: 'Purraoke Web',
+    id: 'calicroon-web',
+    name: 'Calicroon Web',
     slogan: 'Everyone gets a turn.',
-    icon: 'purraoke-web/icon.png',
+    icon: 'calicroon-web/icon.png',
     device: 'desktop',
     bezel: false,
     bg: '#1D0730',
@@ -159,10 +159,10 @@ export const APPS: AppPromo[] = [
     accentInk: '#3B0A33',
     platforms: 'Free in your browser',
     shots: [
-      { src: 'purraoke-web/01-search.jpg', title: 'Search while you sing', sub: 'Find the next song without stopping this one.' },
-      { src: 'purraoke-web/02-phones.jpg', title: 'Every phone is a remote', sub: 'Scan the code and add your song. Nothing to install.' },
-      { src: 'purraoke-web/03-suggestions.jpg', title: 'Just start typing', sub: 'Songs and singers show up as you go.' },
-      { src: 'purraoke-web/05-colors.jpg', title: 'Pick your colors', sub: 'Five themes, on the big screen and on every phone.' },
+      { src: 'calicroon-web/01-search.jpg', title: 'Search while you sing', sub: 'Find the next song without stopping this one.' },
+      { src: 'calicroon-web/02-phones.jpg', title: 'Every phone is a remote', sub: 'Scan the code and add your song. Nothing to install.' },
+      { src: 'calicroon-web/03-suggestions.jpg', title: 'Just start typing', sub: 'Songs and singers show up as you go.' },
+      { src: 'calicroon-web/05-colors.jpg', title: 'Pick your colors', sub: 'Five themes, on the big screen and on every phone.' },
     ],
   },
   {
