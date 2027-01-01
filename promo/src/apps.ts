@@ -262,11 +262,11 @@ export const APPS: AppPromo[] = [
     platforms: 'Free in your browser',
     shots: [
       { src: 'pawtluck/01-games.jpg', title: 'One link, lots of games', sub: 'Send it to your team and play next to your call.' },
-      { src: 'pawtluck/02-how-many.jpg', title: 'Count the cats', sub: 'And mind the rats. They only want to confuse you.' },
+      { src: 'pawtluck/02-how-many.jpg', title: 'Count the crowd', sub: 'Robots run by. How many were there?' },
       { src: 'pawtluck/06-big-picture.jpg', title: 'Draw it together', sub: 'Everyone copies one square of a big picture.' },
       { src: 'pawtluck/03-wheres-the-cat.jpg', title: 'Search as a team', sub: 'Talk, split up and find the cat before breakfast.' },
-      { src: 'pawtluck/04-lucky-9.jpg', title: 'Try your luck', sub: 'Stay, or one more card? Beat the bank.' },
-      { src: 'pawtluck/05-slippery-floor.jpg', title: 'Alone or 100 people', sub: 'No account, no ads, and bots can join.' },
+      { src: 'pawtluck/04-lucky-9.jpg', title: 'Try your luck', sub: 'Stay, or one more card? Bots can join too.' },
+      { src: 'pawtluck/05-checkers.jpg', title: 'Classics for two', sub: 'Or for 100 people, all playing at once.' },
     ],
   },
 ]
