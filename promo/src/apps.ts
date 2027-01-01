@@ -247,6 +247,28 @@ export const APPS: AppPromo[] = [
       { src: 'tabbyshot/04-results.jpg', title: 'Review, rename, export', sub: 'Save as images, a ZIP or one PDF.' },
     ],
   },
+  {
+    id: 'pawtluck',
+    name: 'Pawtluck',
+    slogan: 'Little games for teams far apart',
+    icon: 'pawtluck/icon.png',
+    device: 'desktop',
+    bezel: false,
+    bg: '#1B0F4A',
+    fg: '#F4F0FF',
+    muted: '#BDB0EA',
+    accent: '#FFD23F',
+    accentInk: '#1E1405',
+    platforms: 'Free in your browser',
+    shots: [
+      { src: 'pawtluck/01-games.jpg', title: 'One link, lots of games', sub: 'Send it to your team and play next to your call.' },
+      { src: 'pawtluck/02-how-many.jpg', title: 'Count the cats', sub: 'And mind the rats. They only want to confuse you.' },
+      { src: 'pawtluck/06-big-picture.jpg', title: 'Draw it together', sub: 'Everyone copies one square of a big picture.' },
+      { src: 'pawtluck/03-wheres-the-cat.jpg', title: 'Search as a team', sub: 'Talk, split up and find the cat before breakfast.' },
+      { src: 'pawtluck/04-lucky-9.jpg', title: 'Try your luck', sub: 'Stay, or one more card? Beat the bank.' },
+      { src: 'pawtluck/05-slippery-floor.jpg', title: 'Alone or 100 people', sub: 'No account, no ads, and bots can join.' },
+    ],
+  },
 ]
 
 export const FPS = 30

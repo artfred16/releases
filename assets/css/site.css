@@ -422,3 +422,18 @@ body:has(.home-hero.band) .top {
   border-bottom-color: rgba(255, 255, 255, 0.16); color: #fff;
 }
 @media (max-width: 620px) { .home-hero.band { padding: 52px 0 48px; margin-bottom: 32px; } }
+
+/* Home page: groups of cards, such as Apps and Games */
+.group { font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: -0.02em; margin: 0 0 18px; scroll-margin-top: 90px; }
+.group-sub { color: var(--muted); margin: -10px 0 18px; }
+.home-hero.band .jump { display: flex; justify-content: center; gap: 12px; margin-top: 24px; }
+.jump a { color: #fff; font-size: 1rem; font-weight: 600; text-decoration: none; padding: 10px 22px; border: 1px solid rgba(255, 255, 255, 0.45); border-radius: 999px; }
+.jump a:hover { background: rgba(255, 255, 255, 0.16); }
+.jump a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+/* A single game fills the row, with its video at the side. */
+@media (min-width: 760px) {
+  .apps.games > .app-card:only-child { flex-direction: row; }
+  .apps.games > .app-card:only-child .cover { width: 50%; }
+  .apps.games > .app-card:only-child .body { justify-content: center; padding: 32px; }
+  .apps.games > .app-card:only-child .meta { margin-top: 0; }
+}
